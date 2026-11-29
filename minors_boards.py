@@ -42,7 +42,7 @@ CODE = "K7Q2M9XD4P"
 # The words (founder 2026-11-28, "make the screens say preteen too"): under 13 is a preteen, in English and in Khmer (one phrase,
 # PRETEEN_KM, our draft), never "child" or "kid", never កូន or កុមារ. Checked on every board and every title.
 OLD_UNDER13 = r"\bchild|\bkids?\b|កូន|កុមារ"
-PRETEEN_KM = "ក្មេងក្រោម ១៣ ឆ្នាំ"   # a preteen: a young person (ក្មេង, as in ក្មេងជំទង់, a teen) under 13; short enough for a button
+PRETEEN_KM = "ក្មេងអាយុក្រោម ១៣ ឆ្នាំ"   # a preteen: a young person (ក្មេង, as in ក្មេងជំទង់, a teen) under 13, as 333.eco's live keys say it
 
 DT = {
 "en": {
@@ -72,7 +72,7 @@ DT = {
   "yr_h": "Your year", "yr_through": "{0} is held through {1}.",  # yr_h · yr_through
   "cancel": "Cancel",  # cancel
   "kid_h": "A preteen's page",  # kid_h, CHANGED (founder 2026-11-28: under 13 is a preteen): "A child's page"
-  "kid_p": "A preteen, under 13, gets a code on their own phone. Enter it here; they then say yes on theirs.",  # kid_p, CHANGED: "A child under 13 gets"
+  "kid_p": "A preteen (under 13) gets a code on their own phone. Enter it here; they then say yes on theirs.",  # kid_p, CHANGED: "A child under 13 gets"
   "kid_code": "The preteen's code", "scan": "Scan", "ask": "Ask",  # kid_code, CHANGED: "The child's code" · scan · kid_send
   "asked": "Ask them to say yes on their phone.",  # kid_asked
   "kid_rules": "A preteen's page never shows ways to receive money and is never shown to search engines.",  # kid_rules, CHANGED: "A child's page"
@@ -159,7 +159,7 @@ DT = {
   "cancel": "បោះបង់",
   # CHANGED (founder 2026-11-28): under 13 is PRETEEN_KM, one phrase everywhere, our draft (was កូន)
   "kid_h": "ទំព័ររបស់" + PRETEEN_KM,
-  "kid_p": PRETEEN_KM + " ទទួលបានលេខកូដនៅលើទូរសព្ទរបស់ខ្លួន។ បញ្ចូលវានៅទីនេះ បន្ទាប់មកពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។",
+  "kid_p": PRETEEN_KM + "ទទួលបានលេខកូដនៅលើទូរសព្ទរបស់ខ្លួន។ បញ្ចូលវានៅទីនេះ បន្ទាប់មកពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។",
   "kid_code": "លេខកូដរបស់" + PRETEEN_KM, "scan": "ស្កេន", "ask": "ស្នើសុំ",
   "asked": "សូមឲ្យពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។",
   "kid_rules": "ទំព័ររបស់" + PRETEEN_KM + " មិនដែលបង្ហាញវិធីទទួលប្រាក់ ហើយមិនដែលបង្ហាញដល់ម៉ាស៊ីនស្វែងរកឡើយ។",
