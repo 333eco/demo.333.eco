@@ -61,7 +61,7 @@ DT = {
   "share_btn": "Share", "card_btn": "Save the card to print", "copy": "Copy",  # share · addr_card · addr_copy
   "edit": "Edit your page",  # addr_edit
   "shown": "Show my page at this address",  # addr_shown
-  "teen_rules": "Until you are 18, your page never shows ways to receive money and is never shown to search engines.",  # teen_rules, CHANGED: its last clause ("and an @name waits too") goes
+  "teen_rules": "While you're a teen, your page never shows ways to receive money and is never shown to search engines.",  # teen_rules, CHANGED: its last clause ("and an @name waits until you're 18", live 2026-11-28) goes
   "code_p": "Give this code to your parent or guardian. They enter it in their own Settings on 333.eco. It works for 30 minutes.",  # addr_code_p
   "code_scan": "Or let them scan this with their phone:",  # kid_scan
   "yes": "Yes, with my passkey", "no": "No",  # addr_yes · addr_no
@@ -147,7 +147,7 @@ DT = {
   "share_btn": "ចែករំលែក", "card_btn": "រក្សាទុកកាតដើម្បីបោះពុម្ព", "copy": "ចម្លង",
   "edit": "កែទំព័ររបស់អ្នក",
   "shown": "បង្ហាញទំព័ររបស់ខ្ញុំនៅអាសយដ្ឋាននេះ",
-  "teen_rules": "រហូតដល់អ្នកមានអាយុ ១៨ ឆ្នាំ ទំព័ររបស់អ្នកមិនដែលបង្ហាញវិធីទទួលប្រាក់ ហើយមិនដែលបង្ហាញដល់ម៉ាស៊ីនស្វែងរកឡើយ។",
+  "teen_rules": "ពេលអ្នកនៅជាក្មេងជំទង់ ទំព័ររបស់អ្នកមិនដែលបង្ហាញវិធីទទួលប្រាក់ ហើយមិនដែលបង្ហាញដល់ម៉ាស៊ីនស្វែងរកឡើយ។",
   "code_p": "សូមឲ្យលេខកូដនេះទៅឪពុកម្ដាយ ឬអាណាព្យាបាលរបស់អ្នក។ ពួកគេបញ្ចូលវានៅក្នុងការកំណត់ផ្ទាល់ខ្លួននៅ 333.eco។ វាប្រើបានរយៈពេល ៣០ នាទី។",
   "code_scan": "ឬឲ្យពួកគេស្កេននេះដោយទូរសព្ទរបស់ពួកគេ៖",
   "yes": "យល់ព្រម ដោយ passkey របស់ខ្ញុំ", "no": "ទេ",
@@ -319,7 +319,7 @@ def _teen_page_card(d, line=False):
     # The one plain line: a sentence and a quiet button, styled as every other line here (never a callout, a banner or an accent).
     new = ('<p class="y-p" style="margin:14px 0 0">%s</p>%s' % (d["teen_line"], btn(d["teen_btn"], True))) if line else ""
     # As address.ts draws a teen's card: Edit · Show my page · teen_rules · addr_death_p · Replace this address. The new line sits right
-    # after teen_rules, where the clause it replaces ("and an @name waits too") stood.
+    # after teen_rules, where the clause it replaces ("and an @name waits until you're 18", live 2026-11-28) stood.
     return ('<div class="card" style="margin-top:12px">%s%s<p class="fine" style="margin:10px 0 0">%s</p>%s<p class="fine" style="margin-top:10px">%s</p>%s</div>'
             % (btn(d["edit"], True), row(d["shown"], on=True), d["teen_rules"], new, d["death_p"], btn(d["replace"], True)))
 
