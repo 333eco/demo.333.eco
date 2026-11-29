@@ -70,9 +70,9 @@ DT = {
   "p20_ch": "Add it again with a passkey",
   "p20_cp": "A passkey you still have can add it now. A passkey made after the text message can add it after a waiting period, told first to every address linked to your account, so it can be stopped if it wasn't you.",
   "p20_go": "Add this phone again", "p20_fine": "If this wasn't you, someone may be using your phone number. Your records are unchanged.",
-  "p2c_h": "This phone can be added on 2 Dec 2026",
-  "p2c_lede": "Your account was opened with a text message on 25 Nov 2026. A passkey made after that adds a phone only after a waiting period, so we told every address linked to your account first.",
-  "p2c_ch": "If this wasn't you", "p2c_cp": "Someone may be using your phone number. The message we sent says how to stop it.",
+  "p2c_h": "This phone can be added on 28 Nov 2026",
+  "p2c_lede": "Your account was opened with a text message on 25 Nov 2026. A passkey made after that adds a phone only after three days, and we emailed every address on your account first.",
+  "p2c_ch": "If this wasn't you", "p2c_cp": "Someone may be using your phone number. Log in to login.333.eco any way you still can, and cancel it there.", "p2c_fine": "An account with no email address is told at its next log-in instead.",
   # P21–P23 a lost or stolen phone, on sign.333.eco (live words: src/app.ts ACCOUNT_TEXT — title, Remove, Added, This one)
   "acct_h": "Your passkeys", "acct_this": "This one", "acct_added": "Added", "acct_remove": "Remove",
   "acct_pk": "My laptop", "acct_pkd": "Added 3 Nov 2026",
@@ -197,9 +197,9 @@ DT = {
   "p20_ch": "បន្ថែមវាម្តងទៀតដោយ passkey",
   "p20_cp": "passkey ដែលអ្នកនៅមាន អាចបន្ថែមវាបានឥឡូវនេះ។ passkey ដែលបង្កើតក្រោយសារជាអក្សរនោះ អាចបន្ថែមវាបានក្រោយរយៈពេលរង់ចាំមួយ ដែលត្រូវបានប្រាប់ជាមុនទៅគ្រប់អាសយដ្ឋានដែលភ្ជាប់នឹងគណនីរបស់អ្នក ដើម្បីឱ្យគេអាចបញ្ឈប់វាបាន ប្រសិនបើវាមិនមែនជាអ្នក។",
   "p20_go": "បន្ថែមទូរស័ព្ទនេះម្តងទៀត", "p20_fine": "ប្រសិនបើនេះមិនមែនជាអ្នកទេ នរណាម្នាក់ប្រហែលជាកំពុងប្រើលេខទូរស័ព្ទរបស់អ្នក។ កំណត់ត្រារបស់អ្នកមិនផ្លាស់ប្តូរទេ។",
-  "p2c_h": "ទូរស័ព្ទ​នេះ​អាច​បន្ថែម​បាន​នៅ​ថ្ងៃ ២ ធ្នូ ២០២៦",
-  "p2c_lede": "គណនីរបស់អ្នកត្រូវបានបើកដោយសារជាអក្សរ នៅថ្ងៃ ២៥ វិច្ឆិកា ២០២៦។ passkey ដែលបង្កើតក្រោយពេលនោះ បន្ថែមទូរស័ព្ទបានតែក្រោយរយៈពេលរង់ចាំមួយប៉ុណ្ណោះ ដូច្នេះយើងបានប្រាប់គ្រប់អាសយដ្ឋានដែលភ្ជាប់នឹងគណនីរបស់អ្នកជាមុនសិន។",
-  "p2c_ch": "ប្រសិនបើនេះមិនមែនជាអ្នកទេ", "p2c_cp": "នរណាម្នាក់ប្រហែលជាកំពុងប្រើលេខទូរស័ព្ទរបស់អ្នក។ សារដែលយើងបានផ្ញើប្រាប់ពីរបៀបបញ្ឈប់វា។",
+  "p2c_h": "ទូរស័ព្ទ​នេះ​អាច​បន្ថែម​បាន​នៅ​ថ្ងៃ ២៨ វិច្ឆិកា ២០២៦",
+  "p2c_lede": "គណនីរបស់អ្នកត្រូវបានបើកដោយសារជាអក្សរ នៅថ្ងៃ ២៥ វិច្ឆិកា ២០២៦។ passkey ដែលបង្កើតក្រោយពេលនោះ អាចបន្ថែមទូរស័ព្ទបានតែក្រោយរយៈពេលបីថ្ងៃ ហើយយើងបានផ្ញើអ៊ីមែលទៅគ្រប់អាសយដ្ឋាននៅលើគណនីរបស់អ្នកជាមុន។",
+  "p2c_ch": "ប្រសិនបើនេះមិនមែនជាអ្នកទេ", "p2c_cp": "នរណាម្នាក់ប្រហែលជាកំពុងប្រើលេខទូរស័ព្ទរបស់អ្នក។ សូមចូលទៅ login.333.eco តាមវិធីណាមួយដែលអ្នកនៅតែអាចធ្វើបាន ហើយបោះបង់វានៅទីនោះ។", "p2c_fine": "គណនីដែលគ្មានអាសយដ្ឋានអ៊ីមែល ត្រូវបានប្រាប់នៅពេលចូលលើកក្រោយជំនួសវិញ។",
   "acct_h": "passkey របស់អ្នក", "acct_this": "ឧបករណ៍នេះ", "acct_added": "បានបន្ថែម", "acct_remove": "លុប",
   "acct_pk": "កុំព្យូទ័រយួរដៃរបស់ខ្ញុំ", "acct_pkd": "បានបន្ថែម ៣ វិច្ឆិកា ២០២៦",
   "acct_ph": "ទូរស័ព្ទដែលមាន B-PoH", "acct_phone": "ទូរស័ព្ទមួយ", "acct_phoned": "បានបន្ថែម ២៥ វិច្ឆិកា ២០២៦ · សោម្រាមដៃ និងសោ PIN",
@@ -447,17 +447,19 @@ def P4b(t, d):
 
 
 def P20(t, d):
-    """After a text-message recovery the app layer drops (SPEC §5.2.4); a NEW passkey re-adds only after a waiting period told first (founder 2026-11-25)."""
+    """⛔ RETIRED 2026-11-29 (founder: "Session never carries it"): a text-message log-in no longer ends the phone's keys; it never carries the
+    B-PoH layer. Kept as the dated record of the 11/25 drawing. (Was: after a text-message recovery the app layer drops, SPEC §5.2.4.)"""
     inner = ('<h1>%s</h1><p class="lede">%s</p>' % (d["p20_h"], d["p20_lede"]) + _card(d["p20_ch"], d["p20_cp"], "key")
              + '<div class="grow"></div>' + _btn(d["p20_go"]) + _link(d["no"]) + '<p class="fine">%s</p>' % d["p20_fine"])
     return _scr(d, _bar(_brand(d)), inner)
 
 
 def P2c(t, d):
-    """sign.333.eco during the waiting period: the date stated ONCE, never counted down (Sig-8). ⚠️ The length (drawn as 7 days) is not ruled."""
+    """sign.333.eco during the waiting period: the date stated ONCE, never counted down (Sig-8). The wait is login's linking pattern (RULED
+    2026-11-29): three days, an email to every address with no link, cancelled at login.333.eco at the next log-in by any way in."""
     wm = ('<span class="wordmark">Heart<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="%s"/></svg>ank<sup>®</sup></span>' % EMBLEM)
     page = ('<div class="ph-web"><header>%s</header><h1>%s</h1><p class="lede">%s</p>' % (wm, d["p2c_h"], d["p2c_lede"])
-            + _card(d["p2c_ch"], d["p2c_cp"], "lock") + '<div class="grow"></div>' + _link(d["no"]) + '<footer><span>%s</span></footer></div>' % d["p2_foot"])
+            + _card(d["p2c_ch"], d["p2c_cp"], "lock") + '<p class="fine">%s</p>' % d["p2c_fine"] + '<div class="grow"></div>' + _link(d["no"]) + '<footer><span>%s</span></footer></div>' % d["p2_foot"])
     return _sb(d) + _tab(d, d["host"]) + page + _gb()
 
 
@@ -658,7 +660,7 @@ SCREENS = [
     ("P2", "poh", "Add this phone: sign.333.eco in a Custom Tab, an existing press first", P2),
     ("P2b", "poh", "Add this phone from another phone already added: the code to scan, in the Custom Tab", P2b),
     ("P19", "poh", "On the phone already added: approve the phone you just scanned (nearness required)", P19),
-    ("P2c", "poh", "Adding a phone with a passkey made after a text-message recovery: the waiting period (its length, drawn as 7 days, is not ruled)", P2c),
+    ("P2c", "poh", "Adding a phone with a passkey made after a text-message recovery: the waiting period (three days, login's linking pattern, ruled 2026-11-29)", P2c),
     ("P3", "poh", "Making the two keys, under the phone's own fingerprint prompt (drawn; its title is ours)", P3),
     ("P4", "poh", "This phone is added: what sign.333.eco read from its proof", P4),
     ("P4b", "poh", "A phone with a PIN but no strong fingerprint or face: added with the PIN key alone", P4b),
@@ -678,7 +680,7 @@ SCREENS = [
     ("P15", "poh", "When the finger key has ended (a new finger or face was added)", P15),
     ("P16", "poh", "Remove this phone", P16),
     ("P17", "poh", "Settings (language and appearance move here once a phone is added)", P17),
-    ("P20", "poh", "After a text-message recovery: this phone needs adding again", P20),
+    ("P20", "poh", "RETIRED 2026-11-29 (a text-message log-in no longer ends the keys; it never carries the B-PoH layer): after a text-message recovery, this phone needs adding again", P20),
     ("P21", "poh", "On sign.333.eco, from any device (the phone is gone): the phone on Your passkeys, with Remove and Lost or stolen?", P21),
     ("P22", "poh", "Report a lost or stolen phone: when you last had it, and what becomes public, said once", P22),
     ("P23", "poh", "Reported: the phone's keys are ended; the public record", P23),

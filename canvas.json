@@ -2425,7 +2425,7 @@
   {
    "file": "P2c.html",
    "page": "poh",
-   "title": "P2c · Adding a phone with a passkey made after a text-message recovery: the waiting period (its length, drawn as 7 days, is not ruled), English",
+   "title": "P2c · Adding a phone with a passkey made after a text-message recovery: the waiting period (three days, login's linking pattern, ruled 2026-11-29), English",
    "w": 390,
    "h": 844,
    "x": 2350,
@@ -2434,7 +2434,7 @@
   {
    "file": "P2cKm.html",
    "page": "poh",
-   "title": "P2c · Adding a phone with a passkey made after a text-message recovery: the waiting period (its length, drawn as 7 days, is not ruled), Khmer",
+   "title": "P2c · Adding a phone with a passkey made after a text-message recovery: the waiting period (three days, login's linking pattern, ruled 2026-11-29), Khmer",
    "w": 390,
    "h": 893,
    "x": 2350,
@@ -2785,7 +2785,7 @@
   {
    "file": "P20.html",
    "page": "poh",
-   "title": "P20 · After a text-message recovery: this phone needs adding again, English",
+   "title": "P20 · RETIRED 2026-11-29 (a text-message log-in no longer ends the keys; it never carries the B-PoH layer): after a text-message recovery, this phone needs adding again, English",
    "w": 390,
    "h": 844,
    "x": 11750,
@@ -2794,7 +2794,7 @@
   {
    "file": "P20Km.html",
    "page": "poh",
-   "title": "P20 · After a text-message recovery: this phone needs adding again, Khmer",
+   "title": "P20 · RETIRED 2026-11-29 (a text-message log-in no longer ends the keys; it never carries the B-PoH layer): after a text-message recovery, this phone needs adding again, Khmer",
    "w": 390,
    "h": 893,
    "x": 11750,
