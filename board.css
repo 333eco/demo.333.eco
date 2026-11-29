@@ -415,6 +415,33 @@ span.btn{box-sizing:border-box}
 .field.area.bmt-ph{color:var(--ink-faint)}
 .bmt-tabs .sm{padding:0}
 .bmt-off{opacity:.45}
+
+.yh .ic{position:relative;display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--line-strong);border-radius:50%;color:var(--ink)}
+.yh .ic .dot{position:absolute;top:4px;right:5px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--bg)}
+.yh .hr{gap:8px}
+.y-h1{font-size:28px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.015em}
+.y-sh{font-size:13px;letter-spacing:.02em;color:var(--ink-dim);margin:24px 0 6px;text-transform:uppercase}
+.km .y-sh{text-transform:none;letter-spacing:0}
+.y-sh:first-child{margin-top:8px}
+.y-t{font-size:15px;font-weight:600;margin:0}.card .y-t{color:var(--ink)}
+.y-s{font-size:12.5px;color:var(--ink-dim);margin:2px 0 0}
+.card .y-p{margin:6px 0 0;color:var(--ink);font-size:14px}
+.y-addr{font-weight:600;letter-spacing:.02em;margin:0;color:var(--ink)}
+.y-code{font:600 20px var(--font-mono);letter-spacing:.08em;margin:0;color:var(--ink)}
+.y-seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:999px;padding:2px;font-size:13px;margin-top:6px}
+.y-seg span{padding:5px 12px;border-radius:999px;color:var(--ink-dim)}
+.y-seg span.on{background:var(--ink);color:var(--bg)}
+.y-inrow{display:flex;gap:8px;align-items:stretch;margin-top:4px}
+.y-inrow .field{flex:1;min-width:0;margin:0}
+.y-inrow .btn{width:auto;margin:0;padding:0 16px;display:inline-flex;align-items:center;gap:6px}
+.y-at{color:var(--ink-dim)}
+.y-qr{display:block;margin:6px auto 0}
+.y-toast{position:absolute;left:20px;right:20px;bottom:118px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.y-ul{list-style:none;margin:12px 0 0;padding:0}
+.y-ul li{display:flex;gap:10px;align-items:flex-start;padding:5px 0;font-size:14px;color:var(--ink-dim)}
+.y-ul i{flex:none;width:6px;height:6px;border-radius:50%;background:var(--ink-faint);margin:9px 6px 0}
+.y-lnk{color:var(--accent);font-weight:600}
+.y-gap{height:6px}
 html{--beat-duration:1.5s;--beat-delay:0s}
 /* ============================================================================
    MOTION — the heartbeat

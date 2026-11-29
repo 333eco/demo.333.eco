@@ -39,6 +39,10 @@
   {
    "id": "bmail",
    "name": "B-Mail thanks"
+  },
+  {
+   "id": "minors",
+   "name": "333.eco · @names paid by a parent (A757)"
   }
  ],
  "artboards": [
@@ -2351,7 +2355,7 @@
    "page": "poh",
    "title": "P1w · First open on a phone never added that holds website passkeys: Your keys and Settings reachable (the provider stands alone), English",
    "w": 390,
-   "h": 844,
+   "h": 1068,
    "x": 470,
    "y": 0
   },
@@ -2360,7 +2364,7 @@
    "page": "poh",
    "title": "P1w · First open on a phone never added that holds website passkeys: Your keys and Settings reachable (the provider stands alone), Khmer",
    "w": 390,
-   "h": 844,
+   "h": 1198,
    "x": 470,
    "y": 2676
   },
@@ -2378,7 +2382,7 @@
    "page": "poh",
    "title": "P2 · Add this phone: sign.333.eco in a Custom Tab, an existing press first, Khmer",
    "w": 390,
-   "h": 893,
+   "h": 898,
    "x": 940,
    "y": 2676
   },
@@ -2675,7 +2679,7 @@
    "page": "poh",
    "title": "P12b · When a website asks the app to MAKE a passkey: what the website receives, said first, English",
    "w": 390,
-   "h": 919,
+   "h": 971,
    "x": 8930,
    "y": 0
   },
@@ -2684,7 +2688,7 @@
    "page": "poh",
    "title": "P12b · When a website asks the app to MAKE a passkey: what the website receives, said first, Khmer",
    "w": 390,
-   "h": 1077,
+   "h": 1133,
    "x": 8930,
    "y": 2676
   },
@@ -2959,6 +2963,384 @@
    "y": 2676
   },
   {
+   "file": "Y1.html",
+   "page": "minors",
+   "title": "Y1 · A teen's Settings (13 to 17), before any link: the one plain line and its button, English",
+   "w": 390,
+   "h": 1365,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "Y1Km.html",
+   "page": "minors",
+   "title": "Y1 · A teen's Settings (13 to 17), before any link: the one plain line and its button, Khmer",
+   "w": 390,
+   "h": 1480,
+   "x": 0,
+   "y": 2676
+  },
+  {
+   "file": "Y2.html",
+   "page": "minors",
+   "title": "Y2 · The teen: the code to give a parent or guardian, English",
+   "w": 390,
+   "h": 969,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "Y2Km.html",
+   "page": "minors",
+   "title": "Y2 · The teen: the code to give a parent or guardian, Khmer",
+   "w": 390,
+   "h": 1040,
+   "x": 470,
+   "y": 2676
+  },
+  {
+   "file": "Y3.html",
+   "page": "minors",
+   "title": "Y3 · The teen: the parent's ask, and Yes, with my passkey (as live: a fresh passkey log-in when one is needed), English",
+   "w": 390,
+   "h": 862,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "Y3Km.html",
+   "page": "minors",
+   "title": "Y3 · The teen: the parent's ask, and Yes, with my passkey (as live: a fresh passkey log-in when one is needed), Khmer",
+   "w": 390,
+   "h": 959,
+   "x": 940,
+   "y": 2676
+  },
+  {
+   "file": "Y4.html",
+   "page": "minors",
+   "title": "Y4 · The teen, linked: write the @name you want, English",
+   "w": 390,
+   "h": 1018,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "Y4Km.html",
+   "page": "minors",
+   "title": "Y4 · The teen, linked: write the @name you want, Khmer",
+   "w": 390,
+   "h": 1080,
+   "x": 1410,
+   "y": 2676
+  },
+  {
+   "file": "Y5.html",
+   "page": "minors",
+   "title": "Y5 · The teen: the request, held while it waits (no clock), English",
+   "w": 390,
+   "h": 844,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "Y5Km.html",
+   "page": "minors",
+   "title": "Y5 · The teen: the request, held while it waits (no clock), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1880,
+   "y": 2676
+  },
+  {
+   "file": "Y6.html",
+   "page": "minors",
+   "title": "Y6 · The teen, paid: the @name is theirs from the first day, English",
+   "w": 390,
+   "h": 927,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "Y6Km.html",
+   "page": "minors",
+   "title": "Y6 · The teen, paid: the @name is theirs from the first day, Khmer",
+   "w": 390,
+   "h": 991,
+   "x": 2350,
+   "y": 2676
+  },
+  {
+   "file": "Y7.html",
+   "page": "minors",
+   "title": "Y7 · The teen: ending the link, the consequence said once, English",
+   "w": 390,
+   "h": 844,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "Y7Km.html",
+   "page": "minors",
+   "title": "Y7 · The teen: ending the link, the consequence said once, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2820,
+   "y": 2676
+  },
+  {
+   "file": "Y8.html",
+   "page": "minors",
+   "title": "Y8 · The parent's Settings: entering the teen's code, English",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "Y8Km.html",
+   "page": "minors",
+   "title": "Y8 · The parent's Settings: entering the teen's code, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3290,
+   "y": 2676
+  },
+  {
+   "file": "Y9.html",
+   "page": "minors",
+   "title": "Y9 · The parent: asked, the teen says yes on their phone, English",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "Y9Km.html",
+   "page": "minors",
+   "title": "Y9 · The parent: asked, the teen says yes on their phone, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3760,
+   "y": 2676
+  },
+  {
+   "file": "Y9b.html",
+   "page": "minors",
+   "title": "Y9b · The parent: linked, before any request (a plain line, nothing drawn missing), English",
+   "w": 390,
+   "h": 867,
+   "x": 4230,
+   "y": 0
+  },
+  {
+   "file": "Y9bKm.html",
+   "page": "minors",
+   "title": "Y9b · The parent: linked, before any request (a plain line, nothing drawn missing), Khmer",
+   "w": 390,
+   "h": 1005,
+   "x": 4230,
+   "y": 2676
+  },
+  {
+   "file": "Y10.html",
+   "page": "minors",
+   "title": "Y10 · The parent: the teen's request, and the switch for 18 (Stop paying, the default), English",
+   "w": 390,
+   "h": 981,
+   "x": 4700,
+   "y": 0
+  },
+  {
+   "file": "Y10Km.html",
+   "page": "minors",
+   "title": "Y10 · The parent: the teen's request, and the switch for 18 (Stop paying, the default), Khmer",
+   "w": 390,
+   "h": 1147,
+   "x": 4700,
+   "y": 2676
+  },
+  {
+   "file": "Y11.html",
+   "page": "minors",
+   "title": "Y11 · The parent pays: the fee by the parent's card country, the terms, [the seller LLC], English",
+   "w": 390,
+   "h": 844,
+   "x": 5170,
+   "y": 0
+  },
+  {
+   "file": "Y11Km.html",
+   "page": "minors",
+   "title": "Y11 · The parent pays: the fee by the parent's card country, the terms, [the seller LLC], Khmer",
+   "w": 390,
+   "h": 895,
+   "x": 5170,
+   "y": 2676
+  },
+  {
+   "file": "Y12.html",
+   "page": "minors",
+   "title": "Y12 · The parent: paid, English",
+   "w": 390,
+   "h": 844,
+   "x": 5640,
+   "y": 0
+  },
+  {
+   "file": "Y12Km.html",
+   "page": "minors",
+   "title": "Y12 · The parent: paid, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 5640,
+   "y": 2676
+  },
+  {
+   "file": "Y13.html",
+   "page": "minors",
+   "title": "Y13 · The parent's Settings afterwards: the year, Renew each year (a link, off), the switch for 18, English",
+   "w": 390,
+   "h": 917,
+   "x": 6110,
+   "y": 0
+  },
+  {
+   "file": "Y13Km.html",
+   "page": "minors",
+   "title": "Y13 · The parent's Settings afterwards: the year, Renew each year (a link, off), the switch for 18, Khmer",
+   "w": 390,
+   "h": 1037,
+   "x": 6110,
+   "y": 2676
+  },
+  {
+   "file": "Y14.html",
+   "page": "minors",
+   "title": "Y14 · Under 13: the child writes the @name they want (the guardian link), English",
+   "w": 390,
+   "h": 844,
+   "x": 6580,
+   "y": 0
+  },
+  {
+   "file": "Y14Km.html",
+   "page": "minors",
+   "title": "Y14 · Under 13: the child writes the @name they want (the guardian link), Khmer",
+   "w": 390,
+   "h": 872,
+   "x": 6580,
+   "y": 2676
+  },
+  {
+   "file": "Y15.html",
+   "page": "minors",
+   "title": "Y15 · Under 13: the guardian's Settings, the request; the page stays off, English",
+   "w": 390,
+   "h": 1168,
+   "x": 7050,
+   "y": 0
+  },
+  {
+   "file": "Y15Km.html",
+   "page": "minors",
+   "title": "Y15 · Under 13: the guardian's Settings, the request; the page stays off, Khmer",
+   "w": 390,
+   "h": 1365,
+   "x": 7050,
+   "y": 2676
+  },
+  {
+   "file": "Y16.html",
+   "page": "minors",
+   "title": "Y16 · Under 13, paid: the page off until the guardian turns it on; the redirect switch is theirs, English",
+   "w": 390,
+   "h": 1219,
+   "x": 7520,
+   "y": 0
+  },
+  {
+   "file": "Y16Km.html",
+   "page": "minors",
+   "title": "Y16 · Under 13, paid: the page off until the guardian turns it on; the redirect switch is theirs, Khmer",
+   "w": 390,
+   "h": 1381,
+   "x": 7520,
+   "y": 2676
+  },
+  {
+   "file": "Y17.html",
+   "page": "minors",
+   "title": "Y17 · Under 13: the child's Settings afterwards, English",
+   "w": 390,
+   "h": 844,
+   "x": 7990,
+   "y": 0
+  },
+  {
+   "file": "Y17Km.html",
+   "page": "minors",
+   "title": "Y17 · Under 13: the child's Settings afterwards, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 7990,
+   "y": 2676
+  },
+  {
+   "file": "Y18.html",
+   "page": "minors",
+   "title": "Y18 · Refused: a minor at the fee step (no card, no pass), English",
+   "w": 390,
+   "h": 844,
+   "x": 8460,
+   "y": 0
+  },
+  {
+   "file": "Y18Km.html",
+   "page": "minors",
+   "title": "Y18 · Refused: a minor at the fee step (no card, no pass), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 8460,
+   "y": 2676
+  },
+  {
+   "file": "Y19.html",
+   "page": "minors",
+   "title": "Y19 · Refused: a minor opens a pass link (the pass is not used), English",
+   "w": 390,
+   "h": 844,
+   "x": 8930,
+   "y": 0
+  },
+  {
+   "file": "Y19Km.html",
+   "page": "minors",
+   "title": "Y19 · Refused: a minor opens a pass link (the pass is not used), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 8930,
+   "y": 2676
+  },
+  {
+   "file": "Y20.html",
+   "page": "minors",
+   "title": "Y20 · Refused: a request sent from a page left open after the link ended, so no parent is linked (a toast), English",
+   "w": 390,
+   "h": 844,
+   "x": 9400,
+   "y": 0
+  },
+  {
+   "file": "Y20Km.html",
+   "page": "minors",
+   "title": "Y20 · Refused: a request sent from a page left open after the link ended, so no parent is linked (a toast), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 9400,
+   "y": 2676
+  },
+  {
    "file": "R1Dark.html",
    "page": "registry",
    "title": "R1 · dark pass, English",
@@ -3063,6 +3445,15 @@
    "title": "CS2 · dark pass, English",
    "w": 390,
    "h": 1304,
+   "x": 0,
+   "y": 5576
+  },
+  {
+   "file": "Y10Dark.html",
+   "page": "minors",
+   "title": "Y10 · dark pass, English",
+   "w": 390,
+   "h": 981,
    "x": 0,
    "y": 5576
   },
