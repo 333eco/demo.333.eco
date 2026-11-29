@@ -8,8 +8,8 @@ Boards (prefix Y), in the order the people walk them:
   name is theirs · Y7 ending the link
   the parent: Y8 entering the teen's code · Y9 asked · Y9b linked, before any request · Y10 the teen's request, with the switch for 18 · Y11 the fee, by the parent's
   card country · Y12 paid · Y13 Settings afterwards
-  under 13, through the guardian link: Y14 the child writes the name · Y15 the guardian's Settings with the request · Y16 paid: the page
-  stays off until the guardian turns it on · Y17 the child's Settings afterwards
+  the preteen (under 13), through the guardian link: Y14 the preteen writes the name · Y15 the guardian's Settings with the request · Y16 paid: the page
+  stays off until the guardian turns it on · Y17 the preteen's Settings afterwards
   refusals: Y18 a minor at the fee step · Y19 a minor opens a pass link · Y20 a request with no linked parent (a toast)
 One dark pass: Y10.
 
@@ -39,6 +39,11 @@ KID, KID_AT, KID_ADDR = "Nita", "@nita.keo", "B:9MXD-4FJ7-NB3Q"
 PARENT = "@dara.keo"
 CODE = "K7Q2M9XD4P"
 
+# The words (founder 2026-11-28, "make the screens say preteen too"): under 13 is a preteen, in English and in Khmer (one phrase,
+# PRETEEN_KM, our draft), never "child" or "kid", never កូន or កុមារ. Checked on every board and every title.
+OLD_UNDER13 = r"\bchild|\bkids?\b|កូន|កុមារ"
+PRETEEN_KM = "ក្មេងអាយុក្រោម ១៣ ឆ្នាំ"   # a preteen: a young person (ក្មេង, as in ក្មេងជំទង់, a teen) under 13, as 333.eco's live keys say it
+
 DT = {
 "en": {
   # ── the frame: src/components/hb-header.ts (logged in: share · bell · menu), hb-footer.ts ──
@@ -66,11 +71,11 @@ DT = {
   "one_name": "One name per person. It can't be sold or passed on.",  # r2_fine, its first two sentences
   "yr_h": "Your year", "yr_through": "{0} is held through {1}.",  # yr_h · yr_through
   "cancel": "Cancel",  # cancel
-  "kid_h": "A child's page",  # kid_h
-  "kid_p": "A child under 13 gets a code on their own phone. Enter it here; they then say yes on theirs.",  # kid_p
-  "kid_code": "The child's code", "scan": "Scan", "ask": "Ask",  # kid_code · scan · kid_send
+  "kid_h": "A preteen's page",  # kid_h, CHANGED (founder 2026-11-28: under 13 is a preteen): "A child's page"
+  "kid_p": "A preteen (under 13) gets a code on their own phone. Enter it here; they then say yes on theirs.",  # kid_p, CHANGED: "A child under 13 gets"
+  "kid_code": "The preteen's code", "scan": "Scan", "ask": "Ask",  # kid_code, CHANGED: "The child's code" · scan · kid_send
   "asked": "Ask them to say yes on their phone.",  # kid_asked
-  "kid_rules": "A child's page never shows ways to receive money and is never shown to search engines.",  # kid_rules
+  "kid_rules": "A preteen's page never shows ways to receive money and is never shown to search engines.",  # kid_rules, CHANGED: "A child's page"
   "kid_shown": "Show this page", "kid_edit": "Edit what it shows",  # kid_shown · kid_edit
   "replace": "Replace this address", "kid_end": "Stop looking after this page",  # addr_replace · kid_end
   "death_p": "With no choice here, your family decides.",  # addr_death_p (shown on a teen's card too)
@@ -152,11 +157,12 @@ DT = {
   "one_name": "ឈ្មោះមួយក្នុងមនុស្សម្នាក់។ មិនអាចលក់ ឬផ្ទេរបានទេ។",
   "yr_h": "ឆ្នាំរបស់អ្នក", "yr_through": "{0} ត្រូវបានកាន់រហូតដល់ {1}។",
   "cancel": "បោះបង់",
-  "kid_h": "ទំព័ររបស់កូន",
-  "kid_p": "កូនអាយុក្រោម ១៣ ឆ្នាំទទួលបានលេខកូដនៅលើទូរសព្ទរបស់ខ្លួន។ បញ្ចូលវានៅទីនេះ បន្ទាប់មកពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។",
-  "kid_code": "លេខកូដរបស់កូន", "scan": "ស្កេន", "ask": "ស្នើសុំ",
+  # CHANGED (founder 2026-11-28): under 13 is PRETEEN_KM, one phrase everywhere, our draft (was កូន)
+  "kid_h": "ទំព័ររបស់" + PRETEEN_KM,
+  "kid_p": PRETEEN_KM + "ទទួលបានលេខកូដនៅលើទូរសព្ទរបស់ខ្លួន។ បញ្ចូលវានៅទីនេះ បន្ទាប់មកពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។",
+  "kid_code": "លេខកូដរបស់" + PRETEEN_KM, "scan": "ស្កេន", "ask": "ស្នើសុំ",
   "asked": "សូមឲ្យពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។",
-  "kid_rules": "ទំព័ររបស់កូនមិនដែលបង្ហាញវិធីទទួលប្រាក់ ហើយមិនដែលបង្ហាញដល់ម៉ាស៊ីនស្វែងរកឡើយ។",
+  "kid_rules": "ទំព័ររបស់" + PRETEEN_KM + " មិនដែលបង្ហាញវិធីទទួលប្រាក់ ហើយមិនដែលបង្ហាញដល់ម៉ាស៊ីនស្វែងរកឡើយ។",
   "kid_shown": "បង្ហាញទំព័រនេះ", "kid_edit": "កែអ្វីដែលវាបង្ហាញ",
   "replace": "ជំនួសអាសយដ្ឋាននេះ", "kid_end": "ឈប់មើលថែទំព័រនេះ",
   "death_p": "បើគ្មានជម្រើសនៅទីនេះ គ្រួសាររបស់អ្នកជាអ្នកសម្រេច។",
@@ -421,7 +427,7 @@ def _guarded_card(d):
             % (_(d, "guarded", PARENT), btn(d["edit"], True), _(d, "own_off", PARENT)))
 
 
-def Y14(t, d):  # the child writes the name they want (no End this link: a child cannot end the link alone)
+def Y14(t, d):  # the preteen writes the name they want (no End this link: a preteen cannot end the link alone)
     return (sh(d["addr_h"]) + '<div class="card"><p class="y-addr">333.eco/%s</p></div>' % KID_ADDR + _guarded_card(d) +
             sh(d["name_h"]) + '<div class="card">%s</div>' % _want(d, PARENT, "nita.keo", end=False))
 
@@ -436,7 +442,7 @@ def _kid_head(d):
     return '<p class="y-t">%s</p><p class="y-s">333.eco/%s</p>' % (KID, KID_ADDR)
 
 
-def Y15(t, d):  # the guardian's Settings: the child's request; the page stays off
+def Y15(t, d):  # the guardian's Settings: the preteen's request; the page stays off
     return (_kid_code_card(d) + '<div class="card" style="margin-top:12px">%s%s%s<p class="y-p">%s</p>%s%s%s%s%s</div>' % (
         _kid_head(d), row(d["kid_shown"]), btn(d["kid_edit"], True), _(d, "req", KID, KID_AT), btn(_(d, "pay_for", KID_AT)), btn(d["say_no"], True),
         t18(d), btn(d["replace"], True), btn(d["kid_end"], True)))
@@ -448,7 +454,7 @@ def Y16(t, d):  # paid: the page stays off until the guardian turns it on; the r
         btn(d["kid_edit"], True), _renew_link(d), t18(d), btn(d["replace"], True), btn(d["kid_end"], True)))
 
 
-def Y17(t, d):  # the child's Settings afterwards
+def Y17(t, d):  # the preteen's Settings afterwards
     return (sh(d["yr_h"]) + '<div class="card"><p class="y-p" style="margin:0">%s</p><p class="fine" style="margin:8px 0 0">%s</p></div>'
             % (_(d, "yr_through", KID_AT, d["date"]), d["quiet"]) +
             sh(d["addr_h"]) + '<div class="card"><p class="y-addr">333.eco/%s</p></div>' % KID_ADDR + _guarded_card(d))
@@ -483,14 +489,16 @@ SCREENS = [  # (id, page, title, render(t, d))
     ("Y11", "minors", "The parent pays: the fee by the parent's card country, the terms, [the seller LLC]", Y11),
     ("Y12", "minors", "The parent: paid", Y12),
     ("Y13", "minors", "The parent's Settings afterwards: the year, Renew each year (a link, off), the switch for 18", Y13),
-    ("Y14", "minors", "Under 13: the child writes the @name they want (the guardian link)", Y14),
-    ("Y15", "minors", "Under 13: the guardian's Settings, the request; the page stays off", Y15),
-    ("Y16", "minors", "Under 13, paid: the page off until the guardian turns it on; the redirect switch is theirs", Y16),
-    ("Y17", "minors", "Under 13: the child's Settings afterwards", Y17),
+    ("Y14", "minors", "The preteen (under 13) writes the @name they want (the guardian link)", Y14),
+    ("Y15", "minors", "The preteen (under 13): the guardian's Settings, the request; the page stays off", Y15),
+    ("Y16", "minors", "The preteen (under 13), paid: the page off until the guardian turns it on; the redirect switch is theirs", Y16),
+    ("Y17", "minors", "The preteen (under 13): their own Settings afterwards", Y17),
     ("Y18", "minors", "Refused: a minor at the fee step (no card, no pass)", Y18),
     ("Y19", "minors", "Refused: a minor opens a pass link (the pass is not used)", Y19),
     ("Y20", "minors", "Refused: a request sent from a page left open after the link ended, so no parent is linked (a toast)", Y20),
 ]
+for _sid, _pg, _title, _f in SCREENS:  # the titles reach canvas.json, the front door and the wall
+    assert not re.search(OLD_UNDER13, _title, re.I), "%s: its title says %r: a person under 13 is a preteen" % (_sid, re.search(OLD_UNDER13, _title, re.I).group(0))
 PUBLIC = set()  # every board is a logged-in person's own Settings: no page share button (the header's share is the person's own page)
 IDS = {s[0] for s in SCREENS}
 
@@ -540,6 +548,7 @@ BARRED = [  # words these boards must never draw (markup stripped first; footer 
     (r"\byou haven.t\b|\bnot yet\b|\bstill no\b|\bno request\b|\bnothing yet\b", "nothing drawn missing (Sig-8)"),
     (r"\bSold by (?!\[the seller LLC\])|លក់ដោយ (?!\[the seller LLC\])", "the seller stays the placeholder [the seller LLC] in public drawings"),
     (r"ធនាគារ", "the regulated word"),
+    (OLD_UNDER13, "a person under 13 is a preteen (founder 2026-11-28: Preteen = under 13 · Teen = 13 to 17 · Adult = 18+)"),
 ]
 PAYWAYS = re.compile(r"Card number|Pass code|Have a pass|លេខកូដសំបុត្រ|មានសំបុត្រ|class=\"price\"|\bPay \$|បង់ \$|Renew each year|បន្តរៀងរាល់ឆ្នាំ|"
                      r"Pay for another year|បង់សម្រាប់មួយឆ្នាំទៀត|Pay for its first year|បង់សម្រាប់ឆ្នាំដំបូង|Your passes|សំបុត្ររបស់អ្នក", re.I)
