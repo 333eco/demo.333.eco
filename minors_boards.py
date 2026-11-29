@@ -6,7 +6,7 @@ Boards (prefix Y), in the order the people walk them:
   the teen (13 to 17), on a PAYER-ONLY link: Y1 the one plain line and its button · Y2 the code to give a parent · Y3 the parent's ask,
   said yes to with the teen's own passkey · Y4 linked: write the @name you want · Y5 the request, held while it waits · Y6 paid: the
   name is theirs · Y7 ending the link
-  the parent: Y8 entering the teen's code · Y9 asked · Y10 the teen's request, with the switch for 18 · Y11 the fee, by the parent's
+  the parent: Y8 entering the teen's code · Y9 asked · Y9b linked, before any request · Y10 the teen's request, with the switch for 18 · Y11 the fee, by the parent's
   card country · Y12 paid · Y13 Settings afterwards
   under 13, through the guardian link: Y14 the child writes the name · Y15 the guardian's Settings with the request · Y16 paid: the page
   stays off until the guardian turns it on · Y17 the child's Settings afterwards
@@ -73,6 +73,9 @@ DT = {
   "kid_rules": "A child's page never shows ways to receive money and is never shown to search engines.",  # kid_rules
   "kid_shown": "Show this page", "kid_edit": "Edit what it shows",  # kid_shown · kid_edit
   "replace": "Replace this address", "kid_end": "Stop looking after this page",  # addr_replace · kid_end
+  "death_p": "With no choice here, your family decides.",  # addr_death_p (shown on a teen's card too)
+  "yr_turn_on": "Renew each year",  # yr_turn_on: a link to the fee page, where a card is saved (Settings draws no switch)
+  "yr_renews": "It renews each year on the card you saved.",  # yr_renews
   # ── the fee step: src/pages/pay.ts ──
   "pay_year": "a year",  # pay_year
   "card_from": "Your card is from {0}. The fee is the same for every card from there.",  # pay_card_from
@@ -94,6 +97,7 @@ DT = {
   "held_wait": "{0} is held for you while {1} looks at it.",  # NEW
   "held_wait_p": "Nobody else can hold it meanwhile.",  # NEW
   "another": "Write another name", "takeback": "Take back the request",  # NEW
+  "send": "Send the request",  # NEW (Y20: the button names no one)
   "paid_by": "{0} pays for its year.",  # NEW (private: the holder's own Settings)
   "quiet": "Who pays is never shown on your page.",  # NEW
   "end_h": "End the link with {0}?",  # NEW
@@ -104,6 +108,7 @@ DT = {
   "teen_p": "A teen, 13 to 17, gets a code in their own Settings. Enter it here; they then say yes on theirs. You can then pay for an @name they choose. Their page stays theirs to run.",  # NEW
   "teen_code": "The teen's code",  # NEW
   "req": "{0} asks for {1}.",  # NEW
+  "req_none": "When {0} asks for an @name, it shows here.",  # NEW (a plain line, as the bell's "Your alerts show here.": never what did not happen)
   "pay_for": "Pay for {0}",  # NEW
   "say_no": "Say no",  # NEW
   "t18": "When they turn 18",  # NEW
@@ -116,7 +121,6 @@ DT = {
   "f_quiet": "That you paid is kept with the payment only: never on {0}'s page, the name or anything public.",  # NEW
   "f_terms": "When you pay, you accept the terms as the person paying.",  # NEW
   "paid_h": "{0} is {1}'s to hold",  # NEW (pay_held_h, "{0} is yours to hold", said of the holder)
-  "renew_on_card": "On your card. Off unless you turn it on.",  # NEW
   # ── NEW (A757): under 13, through the guardian ──
   "kid_off": "{0}'s page, at {1} too, stays off until you turn it on. Anything {0} changes turns it off again.",  # NEW
   "kid_redirect": "Send people who open {0}'s address to {1}",  # NEW (addr_redirect, said by the guardian)
@@ -155,6 +159,9 @@ DT = {
   "kid_rules": "ទំព័ររបស់កូនមិនដែលបង្ហាញវិធីទទួលប្រាក់ ហើយមិនដែលបង្ហាញដល់ម៉ាស៊ីនស្វែងរកឡើយ។",
   "kid_shown": "បង្ហាញទំព័រនេះ", "kid_edit": "កែអ្វីដែលវាបង្ហាញ",
   "replace": "ជំនួសអាសយដ្ឋាននេះ", "kid_end": "ឈប់មើលថែទំព័រនេះ",
+  "death_p": "បើគ្មានជម្រើសនៅទីនេះ គ្រួសាររបស់អ្នកជាអ្នកសម្រេច។",
+  "yr_turn_on": "បន្តរៀងរាល់ឆ្នាំ",
+  "yr_renews": "វាបន្តរៀងរាល់ឆ្នាំ ដោយប្រើប័ណ្ណដែលអ្នកបានរក្សាទុក។",
   "pay_year": "ក្នុងមួយឆ្នាំ",
   "card_from": "ប័ណ្ណរបស់អ្នកមកពី {0}។ ថ្លៃដូចគ្នាសម្រាប់គ្រប់ប័ណ្ណមកពីទីនោះ។",
   "renew": "បន្តរៀងរាល់ឆ្នាំ", "renew_p": "បិទ លុះត្រាអ្នកបើក។ បើបើក ប័ណ្ណរបស់អ្នកត្រូវបានរក្សាទុកជាមួយ Stripe សម្រាប់ថ្លៃឆ្នាំក្រោយ។",
@@ -175,6 +182,7 @@ DT = {
   "held_wait": "{0} ត្រូវបានរក្សាទុកសម្រាប់អ្នក ខណៈដែល {1} ពិនិត្យវា។",
   "held_wait_p": "គ្មាននរណាម្នាក់ផ្សេងអាចកាន់វាបានក្នុងពេលនេះទេ។",
   "another": "សរសេរឈ្មោះផ្សេង", "takeback": "ដកសំណើវិញ",
+  "send": "ផ្ញើសំណើ",
   "paid_by": "{0} បង់ថ្លៃឆ្នាំរបស់វា។",
   "quiet": "អ្នកដែលបង់ មិនដែលត្រូវបានបង្ហាញនៅលើទំព័ររបស់អ្នកទេ។",
   "end_h": "បញ្ចប់ការភ្ជាប់ជាមួយ {0}?",
@@ -184,6 +192,7 @@ DT = {
   "teen_p": "ក្មេងជំទង់អាយុពី ១៣ ដល់ ១៧ ឆ្នាំ ទទួលបានលេខកូដនៅក្នុងការកំណត់ផ្ទាល់ខ្លួន។ បញ្ចូលវានៅទីនេះ បន្ទាប់មកពួកគេឆ្លើយយល់ព្រមនៅលើទូរសព្ទរបស់ពួកគេ។ បន្ទាប់មក អ្នកអាចបង់ថ្លៃ @name ដែលពួកគេជ្រើស។ ទំព័ររបស់ពួកគេនៅតែជារបស់ពួកគេសម្រាប់គ្រប់គ្រង។",
   "teen_code": "លេខកូដរបស់ក្មេងជំទង់",
   "req": "{0} ស្នើសុំ {1}។",
+  "req_none": "ពេល {0} ស្នើសុំ @name មួយ វានឹងបង្ហាញនៅទីនេះ។",
   "pay_for": "បង់ថ្លៃ {0}",
   "say_no": "ឆ្លើយថាទេ",
   "t18": "ពេលពួកគេមានអាយុ ១៨ ឆ្នាំ",
@@ -196,7 +205,6 @@ DT = {
   "f_quiet": "ការដែលអ្នកបានបង់ ត្រូវបានរក្សាទុកតែជាមួយការបង់ប្រាក់ប៉ុណ្ណោះ៖ មិនដែលនៅលើទំព័ររបស់ {0} លើឈ្មោះ ឬកន្លែងសាធារណៈណាមួយឡើយ។",
   "f_terms": "ពេលអ្នកបង់ អ្នកទទួលយកលក្ខខណ្ឌ ក្នុងនាមជាអ្នកបង់។",
   "paid_h": "{0} ជារបស់ {1} សម្រាប់កាន់",
-  "renew_on_card": "ដោយប័ណ្ណរបស់អ្នក។ បិទ លុះត្រាអ្នកបើក។",
   "kid_off": "ទំព័ររបស់ {0} ទាំងនៅ {1} នៅតែបិទ រហូតដល់អ្នកបើកវា។ អ្វីដែល {0} ផ្លាស់ប្តូរ នឹងបិទវាម្តងទៀត។",
   "kid_redirect": "បញ្ជូនអ្នកដែលបើកអាសយដ្ឋានរបស់ {0} ទៅ {1}",
   "minor_fee": "ក្រោមអាយុ ១៨ ឆ្នាំ @name ត្រូវបានបង់ថ្លៃដោយឪពុកម្ដាយ ឬអាណាព្យាបាលដែលអ្នកភ្ជាប់នៅក្នុងការកំណត់។",
@@ -304,8 +312,10 @@ def _teen_page_card(d, line=False):
     """The teen's own page card (address.ts, adult || teen). `line`: the one plain line and its button (Y1 only)."""
     # The one plain line: a sentence and a quiet button, styled as every other line here (never a callout, a banner or an accent).
     new = ('<p class="y-p" style="margin:14px 0 0">%s</p>%s' % (d["teen_line"], btn(d["teen_btn"], True))) if line else ""
-    return ('<div class="card" style="margin-top:12px">%s%s<p class="fine" style="margin:10px 0 0">%s</p>%s</div>'
-            % (btn(d["edit"], True), row(d["shown"], on=True), d["teen_rules"], new))
+    # As address.ts draws a teen's card: Edit · Show my page · teen_rules · addr_death_p · Replace this address. The new line sits right
+    # after teen_rules, where the clause it replaces ("and an @name waits too") stood.
+    return ('<div class="card" style="margin-top:12px">%s%s<p class="fine" style="margin:10px 0 0">%s</p>%s<p class="fine" style="margin-top:10px">%s</p>%s</div>'
+            % (btn(d["edit"], True), row(d["shown"], on=True), d["teen_rules"], new, d["death_p"], btn(d["replace"], True)))
 
 
 def Y1(t, d):   # the teen's Settings, before any link: the one plain line and its button
@@ -391,9 +401,18 @@ def Y12(t, d):  # paid
             facts([_(d, "f_hold", TEEN), _(d, "f_quiet", TEEN), '%s <span class="y-lnk">%s</span>' % (d["seller"], d["terms_link"])]))
 
 
-def Y13(t, d):  # the parent's Settings afterwards: the year, renewing (off), the switch for 18, ending the link
+def _renew_link(d):
+    """Renewing, as Settings' year card offers it (renderYear): a link to the fee page, where a card is saved; never a switch here."""
+    return '<p style="margin:8px 0 0"><span class="y-lnk">%s</span></p>' % d["yr_turn_on"]
+
+
+def Y9b(t, d):  # linked, before any request: a plain line where a request will show, never what did not happen
+    return (_teen_code_card(d) + _teen_row(d, '<p class="y-p">%s</p>%s%s' % (_(d, "req_none", TEEN), t18(d), btn(d["end_btn"], True))))
+
+
+def Y13(t, d):  # the parent's Settings afterwards: the year, renewing (a link, off), the switch for 18, ending the link
     return (_teen_code_card(d) + _teen_row(d, '<p class="y-p">%s</p>%s%s%s' % (
-        _(d, "yr_through", TEEN_AT, d["date"]), row(d["renew"], d["renew_on_card"]), t18(d), btn(d["end_btn"], True))))
+        _(d, "yr_through", TEEN_AT, d["date"]), _renew_link(d), t18(d), btn(d["end_btn"], True))))
 
 
 # ── under 13, through the guardian link ───────────────────────────────────────────────────────────────────────────
@@ -426,7 +445,7 @@ def Y15(t, d):  # the guardian's Settings: the child's request; the page stays o
 def Y16(t, d):  # paid: the page stays off until the guardian turns it on; the redirect switch is the guardian's
     return (_kid_code_card(d) + '<div class="card" style="margin-top:12px">%s<p class="y-p">%s</p>%s<p class="fine" style="margin:6px 0 0">%s</p>%s%s%s%s%s%s</div>' % (
         _kid_head(d), _(d, "yr_through", KID_AT, d["date"]), row(d["kid_shown"]), _(d, "kid_off", KID, KID_AT), row(_(d, "kid_redirect", KID, KID_AT)),
-        btn(d["kid_edit"], True), row(d["renew"], d["renew_on_card"]), t18(d), btn(d["replace"], True), btn(d["kid_end"], True)))
+        btn(d["kid_edit"], True), _renew_link(d), t18(d), btn(d["replace"], True), btn(d["kid_end"], True)))
 
 
 def Y17(t, d):  # the child's Settings afterwards
@@ -445,31 +464,32 @@ def Y19(t, d):  # a minor opens a pass link: the pass is not used
 
 
 def Y20(t, d):  # a request with no linked parent (a page left open after the link ended): a toast, the form stays
-    return (sh(d["name_h"]) + '<div class="card">%s</div>' % (field(d["want"], "sophea.keo", at=True) + btn(_(d, "want_btn", PARENT)) + fine(d["one_name"])) +
+    return (sh(d["name_h"]) + '<div class="card">%s</div>' % (field(d["want"], "sophea.keo", at=True) + btn(d["send"]) + fine(d["one_name"])) +
             '<div class="y-toast" role="status">%s</div>' % d["no_link"])
 
 
 SCREENS = [  # (id, page, title, render(t, d))
     ("Y1", "minors", "A teen's Settings (13 to 17), before any link: the one plain line and its button", Y1),
     ("Y2", "minors", "The teen: the code to give a parent or guardian", Y2),
-    ("Y3", "minors", "The teen: the parent's ask, said yes to with the teen's own passkey (the phone's own sheet opens on the tap)", Y3),
+    ("Y3", "minors", "The teen: the parent's ask, and Yes, with my passkey (as live: a fresh passkey log-in when one is needed)", Y3),
     ("Y4", "minors", "The teen, linked: write the @name you want", Y4),
     ("Y5", "minors", "The teen: the request, held while it waits (no clock)", Y5),
     ("Y6", "minors", "The teen, paid: the @name is theirs from the first day", Y6),
     ("Y7", "minors", "The teen: ending the link, the consequence said once", Y7),
     ("Y8", "minors", "The parent's Settings: entering the teen's code", Y8),
     ("Y9", "minors", "The parent: asked, the teen says yes on their phone", Y9),
+    ("Y9b", "minors", "The parent: linked, before any request (a plain line, nothing drawn missing)", Y9b),
     ("Y10", "minors", "The parent: the teen's request, and the switch for 18 (Stop paying, the default)", Y10),
     ("Y11", "minors", "The parent pays: the fee by the parent's card country, the terms, [the seller LLC]", Y11),
     ("Y12", "minors", "The parent: paid", Y12),
-    ("Y13", "minors", "The parent's Settings afterwards: the year, renewing (off), the switch for 18", Y13),
+    ("Y13", "minors", "The parent's Settings afterwards: the year, Renew each year (a link, off), the switch for 18", Y13),
     ("Y14", "minors", "Under 13: the child writes the @name they want (the guardian link)", Y14),
     ("Y15", "minors", "Under 13: the guardian's Settings, the request; the page stays off", Y15),
     ("Y16", "minors", "Under 13, paid: the page off until the guardian turns it on; the redirect switch is theirs", Y16),
     ("Y17", "minors", "Under 13: the child's Settings afterwards", Y17),
     ("Y18", "minors", "Refused: a minor at the fee step (no card, no pass)", Y18),
     ("Y19", "minors", "Refused: a minor opens a pass link (the pass is not used)", Y19),
-    ("Y20", "minors", "Refused: a request with no linked parent (a toast)", Y20),
+    ("Y20", "minors", "Refused: a request sent from a page left open after the link ended, so no parent is linked (a toast)", Y20),
 ]
 PUBLIC = set()  # every board is a logged-in person's own Settings: no page share button (the header's share is the person's own page)
 IDS = {s[0] for s in SCREENS}
@@ -512,7 +532,7 @@ def page(sid, body, t, lang, dark):
 # ── the rules, checked at build time ──────────────────────────────────────────────────────────────────────────────
 BARRED = [  # words these boards must never draw (markup stripped first; footer included)
     (r"\bgift|\bdonat|\btip\b|អំណោយ", "the fee is an exchange, never a gift"),
-    (r"\bpatrons?\b|\bsupporters?\b|\bsponsor", "no title conferred on anyone (public-launch-5)"),
+    (r"\bpatrons?\b|\bsupporters?\b|\bsponsor", "no title conferred on anyone"),
     (r"\bbuy|\bbought\b|\bpurchas", "a name is held, never bought"),
     (r"\bsign[\s-]?in\b", "Log in authenticates; 'sign in' is barred (Default 10)"),
     (r"\bverified\b|\bunverified\b|បានផ្ទៀងផ្ទាត់", "a passkey shows a key, never a proven person"),
@@ -521,7 +541,8 @@ BARRED = [  # words these boards must never draw (markup stripped first; footer 
     (r"\bSold by (?!\[the seller LLC\])|លក់ដោយ (?!\[the seller LLC\])", "the seller stays the placeholder [the seller LLC] in public drawings"),
     (r"ធនាគារ", "the regulated word"),
 ]
-PAYWAYS = re.compile(r"Card number|Pass code|Have a pass|លេខកូដសំបុត្រ|មានសំបុត្រ|class=\"price\"|\bPay \$|បង់ \$", re.I)
+PAYWAYS = re.compile(r"Card number|Pass code|Have a pass|លេខកូដសំបុត្រ|មានសំបុត្រ|class=\"price\"|\bPay \$|បង់ \$|Renew each year|បន្តរៀងរាល់ឆ្នាំ|"
+                     r"Pay for another year|បង់សម្រាប់មួយឆ្នាំទៀត|Pay for its first year|បង់សម្រាប់ឆ្នាំដំបូង|Your passes|សំបុត្ររបស់អ្នក", re.I)
 CLOCK = re.compile(r"\b\d+\s*(minutes?|hours?|days?|weeks?)\b|[០-៩]+\s*(នាទី|ម៉ោង|ថ្ងៃ|សប្ដាហ៍)")
 
 
@@ -551,4 +572,6 @@ def check(sid, html):
         for lab in (DT["en"]["renew"], DT["km"]["renew"]):
             for m in re.finditer(r'<div class="t">%s</div>(?:<div class="s">[^<]*</div>)?</div><div class="tog on"' % re.escape(lab), html):
                 raise AssertionError("%s: renewing is never on by default" % sid)
+        for on in (DT["en"]["yr_renews"], DT["km"]["yr_renews"]):
+            assert on not in text, "%s: renewing is never on by default (%r)" % (sid, on)
     return text
