@@ -117,6 +117,13 @@ DT = {
   # P9 scan
   "p9_lede": "Point this phone at the code on the screen that asked.",
   "p9_ch": "Keep the two together", "p9_cp": "This phone checks by Bluetooth that it is near that screen, so a code passed along from somewhere else can't be pressed.",
+  # F2 v0 (2026-11-29): the COMPUTER that asks (sign.333.eco on a Chrome-family browser; Safari and Firefox see today's page).
+  "far_go": "Sign with the B-PoH℠ app on your phone", "p9w_h": "Scan this with the B-PoH app",
+  "p9w_lede": "On your phone, open the B-PoH app, tap Scan, and point it at this code.", "p9w_find": "Find my phone",
+  "p9w_fine": "Your browser lists the phones near this computer. Pick the one with no name: the app checks by Bluetooth that it is next to this screen.",
+  "p9w_near": "Your phone is near. Press in the B-PoH app.",
+  "p9w_notfound": "Your phone wasn't found. Keep it next to this computer with Bluetooth on, scan the code again, then Find my phone.",
+  "p9x_h": "sign.333.eco wants to pair", "p9x_dev": "Unknown or unsupported device", "p9x_go": "Pair", "p9x_no": "Cancel",
   # P10 another screen's words
   "p10_from": "On the computer next to you", "near": "Near this phone",
   "p10_sealed": "These words came from that screen, sealed so only this phone could open them.",
@@ -236,6 +243,12 @@ DT = {
   "p8_go": "ត្រឡប់ទៅ origin.333.eco វិញ",
   "p9_lede": "តម្រង់ទូរស័ព្ទនេះទៅកូដនៅលើអេក្រង់ដែលបានស្នើ។",
   "p9_ch": "ទុកឧបករណ៍ទាំងពីរនៅជាមួយគ្នា", "p9_cp": "ទូរស័ព្ទនេះពិនិត្យតាមប៊្លូធូសថាវានៅជិតអេក្រង់នោះ ដូច្នេះកូដដែលគេបញ្ជូនបន្តមកពីកន្លែងផ្សេង មិនអាចចុចបានទេ។",
+  "far_go": "ចុះហត្ថលេខាជាមួយកម្មវិធី B-PoH℠ នៅលើទូរស័ព្ទរបស់អ្នក", "p9w_h": "ស្កេនកូដនេះជាមួយកម្មវិធី B-PoH",
+  "p9w_lede": "នៅលើទូរស័ព្ទរបស់អ្នក បើកកម្មវិធី B-PoH ចុច ស្កេន ហើយតម្រង់វាទៅកូដនេះ។", "p9w_find": "រកទូរស័ព្ទរបស់ខ្ញុំ",
+  "p9w_fine": "កម្មវិធីរុករករបស់អ្នករាយបញ្ជីទូរស័ព្ទនៅជិតកុំព្យូទ័រនេះ។ សូមជ្រើសរើសទូរស័ព្ទដែលគ្មានឈ្មោះ៖ កម្មវិធីពិនិត្យតាមប៊្លូធូសថាវានៅជាប់នឹងអេក្រង់នេះ។",
+  "p9w_near": "ទូរស័ព្ទរបស់អ្នកនៅជិត។ សូមចុចនៅក្នុងកម្មវិធី B-PoH។",
+  "p9w_notfound": "រកមិនឃើញទូរស័ព្ទរបស់អ្នកទេ។ សូមទុកវានៅជាប់កុំព្យូទ័រនេះ ដោយបើកប៊្លូធូស ស្កេនកូដម្តងទៀត បន្ទាប់មកចុច រកទូរស័ព្ទរបស់ខ្ញុំ។",
+  "p9x_h": "sign.333.eco wants to pair", "p9x_dev": "Unknown or unsupported device", "p9x_go": "Pair", "p9x_no": "Cancel",
   "p10_from": "នៅលើកុំព្យូទ័រក្បែរអ្នក", "near": "នៅជិតទូរស័ព្ទនេះ",
   "p10_sealed": "ពាក្យទាំងនេះមកពីអេក្រង់នោះ ដោយបិទជិត ដើម្បីឱ្យមានតែទូរស័ព្ទនេះទេដែលអាចបើកវាបាន។",
   "w2": ("harvest.png", "2.4 MB", "5b0e 91c2 … 44af", "បង្កើតដោយដៃនៅលើឧបករណ៍", "រក្សាសិទ្ធិគ្រប់យ៉ាង"),
@@ -591,6 +604,22 @@ def P11(t, d):
     return _scr(d, _bar('<span aria-label="%s">%s</span>' % (d["close"], _icon(CLOSE)), "", _brand(d)), inner)
 
 
+def P9w(t, d):
+    """F2 v0 (2026-11-29): the computer that asks, sign.333.eco in a Chrome-family browser: the code (it carries a one-time key the page
+    sealed the words with, never sent to sign), then its own click, Find my phone, for the browser's Bluetooth list."""
+    qr = re.sub(r'width="200" height="200"', 'width="150" height="150"', BQR, count=1)
+    body = ('<h1>%s</h1><p class="lede">%s</p><div class="ph-scr" style="margin:10px auto">%s</div>' % (d["p9w_h"], d["p9w_lede"], qr)
+            + _btn(d["p9w_find"]) + '<p class="fine">%s</p>' % d["p9w_fine"])
+    return _webpage(d, body)
+
+
+def P9x(t, d):
+    """The browser's own Bluetooth list over that page (drawn; its words are the browser's, not ours): the phone shows with no name."""
+    sheet = ('<div class="ph-scrim"></div><div class="ph-sys ph-left"><h3>%s</h3><div class="ph-opt on"><i></i><span><b>%s</b></span></div>'
+             '<div class="ph-sysbtn"><span>%s</span><b>%s</b></div></div>' % (d["p9x_h"], d["p9x_dev"], d["p9x_no"], d["p9x_go"]))
+    return P9w(t, d).replace('<div class="ph-web">', '<div class="ph-web ph-ghost">', 1) .replace(_gb(), sheet + _gb(), 1)
+
+
 def P12(t, d):
     tab = ('<div class="ph-ct">%s<span class="ph-ctu">%s<span>%s</span></span><span></span></div>' % (_icon(CLOSE, 20), _icon(LOCK, 14, 2), d["site"]))
     page = ('<div class="ph-web ph-ghost"><h1>%s</h1><div class="field">Lotus</div><div class="field">@lotus</div></div>' % d["p12_page"])
@@ -672,6 +701,8 @@ SCREENS = [
     ("P8", "poh", "Signed: which key pressed (the PIN key's reads Pressed with your PIN key)", P8),
     ("P9", "poh", "Another screen asks: scan its code (with Bluetooth nearness)", P9),
     ("P10", "poh", "The other screen's words, opened on this phone", P10),
+    ("P9w", "poh", "Another screen asks (F2 v0): the computer's page shows the code, then Find my phone", P9w),
+    ("P9x", "poh", "The computer's browser lists the phone, with no name (drawn; its words are the browser's)", P9x),
     ("P11", "poh", "When this phone isn't near the screen that asked", P11),
     ("P12", "poh", "A website asks for a passkey from a phone's chip: the phone's own passkey sheet (Android 14+, drawn)", P12),
     ("P12b", "poh", "When a website asks the app to MAKE a passkey: what the website receives, said first", P12b),
