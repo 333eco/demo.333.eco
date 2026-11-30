@@ -481,7 +481,7 @@ NAV_ON = 4                  # Family
 
 # The strip as theme.js leaves it on this page: scrolled so the current tab, Family, shows (measured in headless Chrome 2026-11-29:
 # English tabs end at 648px, Khmer at 490px).
-SHIFT = {"en": -330, "km": -170}
+SHIFT = {"en": -330, "km": -200}
 
 
 def _strip(d):
