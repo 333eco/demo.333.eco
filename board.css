@@ -442,6 +442,56 @@ span.btn{box-sizing:border-box}
 .y-ul i{flex:none;width:6px;height:6px;border-radius:50%;background:var(--ink-faint);margin:9px 6px 0}
 .y-lnk{color:var(--accent);font-weight:600}
 .y-gap{height:6px}
+
+.nh{display:flex;align-items:center;justify-content:space-between;padding:18px 0 8px}
+.nh .hr{gap:8px}
+.n-bell{position:relative;display:grid;place-items:center;width:30px;height:28px;color:var(--ink)}
+.n-bell .dot{position:absolute;top:2px;right:4px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--bg)}
+.n-out{display:inline-flex;align-items:center;height:28px;padding:0 11px;font-size:12px;border:1px solid var(--line-strong);border-radius:999px;color:var(--ink);white-space:nowrap}
+.n-strip{position:relative;display:flex;gap:2px;margin:2px -20px 10px;padding:0 20px;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
+.n-strip .in{display:flex;gap:2px;transform:translateX(var(--shift,0px))}
+.n-strip span{padding:8px 11px;font-size:14px;font-weight:600;color:var(--ink-dim);border-bottom:2px solid transparent;margin-bottom:-1px}
+.n-strip span.name{color:var(--ink);font-weight:650}
+.n-strip span.on{color:var(--ink);border-bottom-color:var(--accent)}
+.n-strip .more{position:absolute;right:0;top:0;bottom:0;width:48px;display:flex;align-items:center;justify-content:flex-end;padding-right:22px;
+  font:600 20px/1 var(--font-text);color:var(--ink-dim);background:linear-gradient(to right,transparent,var(--bg) 55%)}
+.n-h1{font-size:28px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.015em}
+.n-sh{font-size:13px;letter-spacing:.02em;color:var(--ink-dim);margin:22px 0 6px;text-transform:uppercase}
+.km .n-sh{text-transform:none;letter-spacing:0}
+.n-t{font-size:15px;font-weight:600;margin:0;color:var(--ink)}
+.card .n-t{color:var(--ink)}
+.n-s{font-size:12.5px;color:var(--ink-dim);margin:2px 0 0}
+.n-s .n-addr{font-weight:500}
+.card .n-p{margin:6px 0 0;color:var(--ink);font-size:14px}
+.n-addr{font-family:var(--font-mono);font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.n-code{font:600 22px var(--font-mono);letter-spacing:.12em;margin:4px 0 0;color:var(--ink)}
+.n-inrow{display:flex;gap:8px;align-items:stretch;margin-top:8px}
+.n-inrow .field{flex:1;min-width:0;margin:0;font-family:var(--font-mono);font-size:16px;letter-spacing:.08em}
+.n-inrow .btn{width:auto;margin:0;padding:0 16px;display:inline-flex;align-items:center}
+.n-radio{display:flex;align-items:center;gap:10px;padding:10px 0;font-size:15px;border-top:1px solid var(--line)}
+.n-radio:first-of-type{border-top:0}
+.n-radio i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--line-strong)}
+.n-toast{position:absolute;left:20px;right:20px;bottom:150px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.n-toasts .n-toast{position:static;margin:0 0 10px}
+.n-toasts .n-k{font:11px var(--font-mono);color:var(--ink-faint);margin:12px 0 4px}
+.n-what{color:var(--ink);font-size:15px}
+.n-what strong{font-weight:650}
+.n-more{display:block;text-align:center;margin:14px 0 0;color:var(--accent);font-weight:600;font-size:15px}
+.n-tag{display:inline-block;font-size:12.5px;border:1px solid var(--line-strong);border-radius:999px;padding:2px 10px;color:var(--ink-dim)}
+.n-row{padding:12px 0;border-top:1px solid var(--line)}
+.n-row:first-child{border-top:0}
+.n-row .t{font-size:14px}.n-row .s{font-size:12.5px;color:var(--ink-dim)}
+.n-sheet{position:absolute;left:0;right:0;top:120px;bottom:0;padding:10px 20px 28px;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.n-sheet .top{display:flex;align-items:center;justify-content:space-between;margin:6px 0 8px}
+.n-sheet h2{font-size:18px;margin:0}
+.n-sheet .clr{font-size:14px;color:var(--accent);font-weight:600}
+.n-item{padding:12px 0;border-top:1px solid var(--line)}
+.n-item .t{font-size:15px}.n-item .s{font-size:12.5px;color:var(--ink-dim);margin-top:2px}
+footer.nf{display:block}
+footer.nf p{margin:0 0 8px}
+.nf .frow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.nf .frow p{margin:0}
+.nf .lnk{color:var(--ink-dim);text-decoration:underline}
 html{--beat-duration:1.5s;--beat-delay:0s}
 /* ============================================================================
    MOTION — the heartbeat

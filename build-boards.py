@@ -25,6 +25,7 @@ import legal_boards as LG
 import poh_boards as PH
 import bmail_thanks_boards as BT
 import minors_boards as Y
+import kinship_boards as N
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 390, 844
@@ -1030,12 +1031,24 @@ def _y(f):
     return lambda t: f(t, Y.DT["km" if t is T["km"] else "en"])
 SCREENS += [(i, p, n, _y(f)) for i, p, n, f in Y.SCREENS]
 PUBLIC |= Y.PUBLIC
+# The kinship layer at login.333.eco (A759 phase 2): login's live frame (N.page: the bell, Log out, EN | ខ្មែរ, the page strip with Family,
+# the live footer; sign.333.eco's Confirm frame on the press boards); the same (t, d) shape. Its own rules (N.check) run on every board.
+N.heart, N.person, N.MARK = heart, person, mark()
+N.selftest()
+def _n(f):
+    return lambda t: f(t, N.DT["km" if t is T["km"] else "en"])
+SCREENS += [(i, p, n, _n(f)) for i, p, n, f in N.SCREENS]
+PUBLIC |= N.PUBLIC
 
 
 def page(sid, render, lang, dark=False, desk=False):
     t = T[lang]
     if sid in PHIDS:
         return PH.page(sid, render(t), t, "km" if lang == "km" else "en", dark)
+    if sid in N.IDS:
+        body = render(t)
+        assert "notar" not in body.lower(), "%s: 'notary' is barred in public copy" % sid
+        return N.page(sid, body, t, "km" if lang == "km" else "en", dark)
     if sid in Y.IDS:
         body = render(t)
         R.check(sid, body)
@@ -1101,7 +1114,7 @@ def page(sid, render, lang, dark=False, desk=False):
 
 
 def main():
-    css = brand_css(CSS + R.CSS + DV.CSS + BL.CSS + KP.CSS + GV.CSS + MK.CSS + LG.CSS + PH.CSS + BT.CSS + Y.CSS) + motion()
+    css = brand_css(CSS + R.CSS + DV.CSS + BL.CSS + KP.CSS + GV.CSS + MK.CSS + LG.CSS + PH.CSS + BT.CSS + Y.CSS + N.CSS) + motion()
     io.open(os.path.join(HERE, "board.css"), "w", encoding="utf-8").write(css)
     import hashlib
     cssv = hashlib.sha256(css.encode()).hexdigest()[:8]
@@ -1110,8 +1123,8 @@ def main():
     def hh(f): return max(H, int(hts.get(f, H)))
     tall_en = max([H] + [int(v) for k, v in hts.items() if not k.endswith("Km.html")])
     tall_km = max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html")])
-    boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0}
-    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}]
+    boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0}
+    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}]
     rowy = {"en": 0, "km": tall_en + 160}
     for sid, pg, title, render in SCREENS:
         for lang in ("en", "km"):
@@ -1121,7 +1134,7 @@ def main():
                            "w": W, "h": hh(f), "x": col[pg] * (W + 80), "y": rowy[lang]})
         col[pg] += 1
     dk = {}
-    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors")):  # one dark pass per surface (Default 6)
+    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship")):  # one dark pass per surface (Default 6)
         f = "%sDark.html" % sid
         render = dict((s[0], s[3]) for s in SCREENS)[sid]
         io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(page(sid, render, "en", dark=True).replace("@CSSV@", cssv))

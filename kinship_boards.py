@@ -1,0 +1,611 @@
+"""The kinship layer at login.333.eco (roadmap A759, /build phase 2, 2026-11-29): the Family page and the link flow, drawn before
+they are built. The spec is private (login.333.eco SPEC.md §10). Imported by build-boards.py, which injects the shared helpers.
+
+Boards (prefix N), in the order the people walk them. Three people, each shown ONLY by their B:address (login holds no names):
+A = B:4HNR-7WQ2-KD8M (the parent) · B = B:8TVE-3MXP-6J2W (their child, an adult) · W = B:2JZC-9RKH-5W76 (a relative of A, who confirms).
+  the page: N1 Family, before any link (a plain line where links will show) · N1p an account with no passkey yet
+  A asks: N2 the age question, asked once at the first step · N3 parent or child · N4 the code to give
+  B answers: N5 B enters the code · N6 B sees A's claim and A's B:address · N7 B's press (sign.333.eco's Confirm page, a new kind)
+  A completes: N8 the bell's dot, and B's yes on A's page · N8s the bell's sheet · N9 made (nothing drawn as missing)
+  W confirms: N10 the code for a relative · N11 W sees the link · N12 W's press · N13 the link confirmed, the one lay sentence, export
+  an app asks: N14 the consent screen with the new line (presence only)
+  ending and the record: N15 ending a link, its consequence said once · N16 History's new rows
+  refusals: N17 a code that does not work (a toast) · N18 every refusal line, each as its toast
+One dark pass: N13.
+
+Press order (decided here, correctable; SPEC §10.4): B enters the code and presses first, over A's claim and A's B:address; A is then
+told (the bell and phone alerts), sees B's B:address, and presses second; the link is written only after A's press.
+
+NOT drawn here, owed to later batches by name: households (R5, Treasury's own /build) · guardian and payer links (R4; 333.eco's Y boards
+draw A757's payer link) · a preteen's side pressed by their guardian · the yes/no answer (R6, §10.8) · relation-finding and its API
+(R7, R8, §10.8b).
+
+login.333.eco is LIVE, so the frame and every live word are COPIED from its code (/build Default 18): the header (wordmark, the bell,
+Log out, EN | ខ្មែរ) and the page strip from src/ui.ts, the footer (FOOT + the visits line + footRow), the consent card from src/app.ts
+and src/lang.ts, the bell sheet from public/bell.js, the press page from sign.333.eco's public/confirm.html and CONFIRM_TEXT. Each live
+string's source is cited beside it; only the words marked NEW are ours. The Khmer of the new words is OURS and UNREVIEWED; the shared
+band says so on every Khmer board.
+
+Copy rules this file must keep (checked at build time by check(), on the words AND the footer):
+  - a person is shown only as a B:address, and every B:address drawn passes the check character; never an email, phone, name or @name;
+  - a derived relative (sibling, grandparent, cousin...) is never shown, and a parent has no subtype (birth, adoptive, step);
+  - never vouch, verified, trusted, real, unique, genuine, "not related", ធានា or ផ្ទៀងផ្ទាត់: relatives CONFIRM, nothing is proven;
+  - nothing is drawn missing (no pending badge, no "1 of 2", no "unconfirmed"), and only a code's own life is a stated time;
+  - no count of links or relatives, no tree; never "sign in".
+"""
+import re
+
+# injected by build-boards.py
+heart = person = None
+MARK = ""     # the HeartBank® wordmark (build-boards.mark)
+
+A, B, W = "B:4HNR-7WQ2-KD8M", "B:8TVE-3MXP-6J2W", "B:2JZC-9RKH-5W76"   # made up; each passes the check (login src/shared/b-address.ts)
+CODE, WCODE = "R8KD2XW4QN", "W3NX7KQ2DP"   # 10 characters (SPEC §10.4), made up
+APP = "Example App"                         # a made-up outside app
+
+DT = {
+"en": {
+  # ── the frame: login src/ui.ts ──
+  "bell": "Alerts",  # bellButton aria-label
+  "logout": "Log out",  # shell
+  "nav": ["Proof of Humanity℠", "Passkeys", "Log-in Methods", "Connections", "Family", "History"],  # NAV_ITEMS (+ Family, NEW, before History)
+  "foot": "login.333.eco · no passwords · only a passkey can sign · visits are counted with a random browser ID, never linked to your account",  # FOOT · VISITS_EN
+  "founder": "Thon Ly is the Founder · Miss Aquarius℠ is the CEO",  # footRow
+  "legal": "Terms · Privacy",  # footRow
+  "theme": ("Auto", "Light", "Dark"),  # footRow
+  "sfoot": "sign.333.eco · no passwords · only a passkey can sign",  # sign.333.eco src/app.ts FOOT
+  # ── the bell sheet: public/bell.js ──
+  "bell_h": "Alerts", "bell_clear": "Clear all",
+  # ── the press page: sign.333.eco public/confirm.html + CONFIRM_TEXT ──
+  "c_title": "Confirm it's you", "c_asks": "{0} asks you to confirm:", "c_go": "Confirm with your passkey", "c_no": "Not now",
+  # ── the consent card: login src/lang.ts ──
+  "consent_title": "Log in to {0}?", "asked_by": "Asked by", "consent_what": "What {0} will get",
+  "consent_openid": "A log-in that lets {0} know it's you — and nothing that ties you to any other app.",
+  "consent_poh": "Your B-Passkey Verified status (that you have a HeartBank® passkey). You can turn this off later.",
+  "consent_no": "No email, phone, name, or handle.", "allow": "Allow", "cancel_c": "Cancel",
+  # ── History: src/lang.ts ──
+  "hist_h": "Log-ins and devices",  # acctTitle
+  "addpk": "Add a passkey",  # link-routes addPasskey
+  "yes": "Yes, with my passkey", "no": "No",  # 333.eco addr_yes · addr_no (the same press, said the same way)
+  "cancel": "Cancel",
+  # ── NEW (A759): the Family page ──
+  "fam_h": "Family",
+  "fam_lede": "Link your account with your parents and children. Both of you confirm each link with your own passkey, and it is kept privately here.",
+  "add_h": "Add a parent or child", "add_p": "You'll get a code to give them.",
+  "enter_h": "Enter a code", "enter_p": "A code from a relative, to link with them or to confirm their link.", "cont": "Continue",
+  "links_h": "Your links", "links_none": "Links you and your relatives confirm show here.",
+  "only": "Only the people in a link can see it. Apps you log in to never see your links.",
+  "nopk": "Each link is confirmed with a passkey. Add one first, in Passkeys.",
+  # ── NEW: the age question (SPEC §10.9), asked once ──
+  "age_h": "Are you 18 or older?",
+  "age_p": "We ask once, to know who can confirm other people's links. We keep only this answer, never your birthday.",
+  "age_yes": "Yes, 18 or older", "age_no": "No, 13 to 17",
+  "age_later": "Later you can change it only to 18 or older.",
+  # ── NEW: asking ──
+  "i_parent": "I'm their parent", "they_parent": "They're my parent", "get_code": "Get a code",
+  "kind_p": "We never ask what kind of parent: a parent is a parent.",
+  "partner": "Partners aren't linked here: two parents are linked through their child.",
+  "cap_p": "A person can have up to 4 parents linked.",
+  "code_h": "Your code", "code_said": "You said: you're their parent.",
+  "code_p": "Give it to them in person, or by a way you both trust. They enter it under Family once they've logged in. It works once, within 30 minutes.",
+  "code_never": "We never send this code, and we never look anyone up by email or phone.",
+  # ── NEW: answering ──
+  "claim_h": "Link with {0}?", "claim_parent": "{0} says they're your parent.",
+  "claim_true": "Say yes only if it's true. Either of you can end the link at any time.",
+  "claim_see": "They'll see your B:address too: never your email, phone or name.",
+  "k_parent": "{0} is your parent", "k_child": "you are the parent of {0}", "k_witness": "{0} is the parent of {1}", "k_end": "you are ending your link with {0}",
+  "c_lede": "Your passkey shows a person, not a program, is doing this. Nothing is made public: the link is kept privately at login.333.eco, for the people in it.",
+  # ── NEW: completing ──
+  "said_yes": "{0} entered your code and said yes: you're their parent.", "link_q": "Link with them?",
+  "a_asked": "Someone entered your code to link with you.", "a_made": "A family link was made with your account.",
+  "a_conf": "Someone confirmed one of your family links.", "a_ended": "A family link with your account was ended.",
+  "when1": "Nov 29, 2026, 2:05 PM", "when2": "Nov 29, 2026, 2:09 PM",  # bell.js when(): en-US, month short
+  "your_child": "Your child", "your_parent": "Your parent", "linked_on": "{0} · linked Nov 29, 2026",
+  "can_confirm": "A relative of either of you, or the keeper of a household you share, can confirm this link too.",
+  "get_wcode": "Get a code for them", "end": "End this link",
+  # ── NEW: confirming ──
+  "w_h": "A code to confirm your link", "w_for": "For your link with {0}.",
+  "w_p": "Give it to a relative of either of you, or the keeper of a household you share. They enter it under Family once they've logged in. It works once, within 30 minutes.",
+  "w_who": "Someone 18 or older, who isn't part of this link.",
+  "wq_h": "Confirm this link?", "wq_p": "{0} is the parent of {1}, and both of them said so with their passkeys.",
+  "wq_true": "Confirm only if you know it's true.", "wq_kept": "Your B:address is kept with the link, and both of them can see it.",
+  "confirmed_by": "Confirmed by {0} too.",
+  # ── NEW: the one lay sentence (SPEC §10.6) and the export ──
+  "layer_h": "Relatives confirmed your link",
+  "layer_p": "Two relatives confirmed they are related, and another relative or their household's keeper confirmed it too.",
+  "layer_apps": "An app you log in to can see only that this is true of you, and only if you say yes to that app. Never who they are, and never your links.",
+  "dl": "Download your links", "dl_p": "For each link: what it is, the other person's B:address, the day it was made, and who confirmed it.",
+  "consent_kin": "That relatives confirmed your family link (two relatives confirmed they are related, and another relative or their household's keeper confirmed it too). Never who they are. You can turn this off later.",
+  # ── NEW: ending and the record ──
+  "end_h": "End your link with {0}?",
+  "end_p": "It's deleted for both of you, with the confirmation that came with it. Each of you keeps a line in History that it ended, and you can link again later.",
+  "end_last": "It's your only confirmed link, so apps you allowed will no longer see that relatives confirmed your link.",
+  "end_go": "End it, with my passkey",
+  "h_made": "Family link made · {0} is your child", "h_conf": "Family link confirmed · by {0}", "h_ended": "Family link ended · {0}",
+  "h_login": "iPhone · Passkey", "h_when": "login.333.eco · Nov 29, 2026, {0}",  # History when(): Intl, dateStyle medium
+  # ── NEW: refusals, each one plain line ──
+  "r_code": "That code doesn't work. A code works once, within 30 minutes of being made. Ask them for a new one.",
+  "r_own": "That code came from your own account. A link needs two people.",
+  "r_other_way": "You two are already linked the other way round: this would make each of you the other's parent.",
+  "r_cap": "You have 4 parents linked, as many as a person can.",
+  "r_fit": "This link can't be made: it doesn't fit the links already confirmed. Nothing was saved.",
+  "r_teen": "Only someone 18 or older can confirm a link they're not part of.",
+  "r_party": "You're part of this link, so someone else confirms it.",
+  "r_who": "This code is for a relative of either of them, or the keeper of a household they share.",
+  "r_list_h": "The refusal lines", "r_list_p": "Each arrives as one toast, at the step where it applies, to the person it is about.",
+},
+"km": {
+  "bell": "ការជូនដំណឹង", "logout": "ចាកចេញ",
+  "nav": ["Proof of Humanity℠", "Passkeys", "វិធីចូល", "ការតភ្ជាប់", "គ្រួសារ", "ប្រវត្តិ"],
+  "foot": "login.333.eco · no passwords · only a passkey can sign · ការចូលមើលត្រូវបានរាប់ដោយលេខសម្គាល់ចៃដន្យក្នុងកម្មវិធីរុករក មិនដែលភ្ជាប់នឹងគណនីរបស់អ្នកទេ",
+  "founder": "Thon Ly ជាស្ថាបនិក · Miss Aquarius℠ ជាប្រធានប្រតិបត្តិ", "legal": "លក្ខខណ្ឌ · ឯកជនភាព",
+  "theme": ("ស្វ័យប្រវត្តិ", "ភ្លឺ", "ងងឹត"),
+  "sfoot": "sign.333.eco · no passwords · only a passkey can sign",
+  "bell_h": "ការជូនដំណឹង", "bell_clear": "សម្អាតទាំងអស់",
+  "c_title": "បញ្ជាក់ថាជាអ្នក", "c_asks": "{0} សុំឱ្យអ្នកបញ្ជាក់៖", "c_go": "បញ្ជាក់ដោយសោសម្ងាត់របស់អ្នក", "c_no": "មិនមែនពេលនេះ",
+  "consent_title": "ចូល {0} ឬ?", "asked_by": "ស្នើដោយ", "consent_what": "អ្វីដែល {0} នឹងទទួលបាន",
+  "consent_openid": "ការចូលមួយដែលឱ្យ {0} ដឹងថាជាអ្នក — ហើយគ្មានអ្វីភ្ជាប់អ្នកទៅកម្មវិធីផ្សេងទេ។",
+  "consent_poh": "ស្ថានភាព B-Passkey បានផ្ទៀងផ្ទាត់របស់អ្នក (ថាអ្នកមាន passkey HeartBank®)។ អ្នកអាចបិទវាពេលក្រោយបាន។",
+  "consent_no": "គ្មានអ៊ីមែល លេខទូរសព្ទ ឈ្មោះ ឬ handle ទេ។", "allow": "អនុញ្ញាត", "cancel_c": "បោះបង់",
+  "hist_h": "ការចូល និងឧបករណ៍", "addpk": "បន្ថែម passkey",
+  "yes": "យល់ព្រម ដោយ passkey របស់ខ្ញុំ", "no": "ទេ", "cancel": "បោះបង់",
+  "fam_h": "គ្រួសារ",
+  "fam_lede": "ភ្ជាប់គណនីរបស់អ្នកជាមួយឪពុកម្ដាយ និងកូនរបស់អ្នក។ អ្នកទាំងពីរបញ្ជាក់ការភ្ជាប់នីមួយៗដោយ passkey ផ្ទាល់ខ្លួន ហើយវាត្រូវបានរក្សាទុកជាឯកជននៅទីនេះ។",
+  "add_h": "បន្ថែមឪពុកម្ដាយ ឬកូន", "add_p": "អ្នកនឹងទទួលបានលេខកូដមួយ ដើម្បីផ្ដល់ឱ្យពួកគេ។",
+  "enter_h": "បញ្ចូលលេខកូដ", "enter_p": "លេខកូដពីសាច់ញាតិ ដើម្បីភ្ជាប់ជាមួយពួកគេ ឬដើម្បីបញ្ជាក់ការភ្ជាប់របស់ពួកគេ។", "cont": "បន្ត",
+  "links_h": "ការភ្ជាប់របស់អ្នក", "links_none": "ការភ្ជាប់ដែលអ្នក និងសាច់ញាតិរបស់អ្នកបញ្ជាក់ នឹងបង្ហាញនៅទីនេះ។",
+  "only": "មានតែមនុស្សនៅក្នុងការភ្ជាប់មួយប៉ុណ្ណោះ ដែលអាចមើលឃើញវា។ កម្មវិធីដែលអ្នកចូល មិនដែលឃើញការភ្ជាប់របស់អ្នកទេ។",
+  "nopk": "ការភ្ជាប់នីមួយៗត្រូវបានបញ្ជាក់ដោយ passkey។ សូមបន្ថែមមួយជាមុនសិន នៅក្នុង Passkeys។",
+  "age_h": "តើអ្នកមានអាយុ ១៨ ឆ្នាំ ឬលើសពីនេះទេ?",
+  "age_p": "យើងសួរតែម្ដង ដើម្បីដឹងថាអ្នកណាអាចបញ្ជាក់ការភ្ជាប់របស់អ្នកដទៃបាន។ យើងរក្សាទុកតែចម្លើយនេះ មិនដែលរក្សាថ្ងៃខែឆ្នាំកំណើតរបស់អ្នកទេ។",
+  "age_yes": "បាទ/ចាស ១៨ ឆ្នាំ ឬលើសពីនេះ", "age_no": "ទេ ១៣ ដល់ ១៧ ឆ្នាំ",
+  "age_later": "ពេលក្រោយ អ្នកអាចប្ដូរវាបានតែទៅជា ១៨ ឆ្នាំ ឬលើសពីនេះប៉ុណ្ណោះ។",
+  "i_parent": "ខ្ញុំជាឪពុកម្ដាយរបស់គេ", "they_parent": "គេជាឪពុកម្ដាយរបស់ខ្ញុំ", "get_code": "យកលេខកូដ",
+  "kind_p": "យើងមិនដែលសួរថាជាឪពុកម្ដាយប្រភេទណាទេ៖ ឪពុកម្ដាយ គឺជាឪពុកម្ដាយ។",
+  "partner": "ដៃគូមិនត្រូវបានភ្ជាប់នៅទីនេះទេ៖ ឪពុកម្ដាយពីរនាក់ត្រូវបានភ្ជាប់តាមរយៈកូនរបស់ពួកគេ។",
+  "cap_p": "មនុស្សម្នាក់អាចភ្ជាប់ឪពុកម្ដាយបានរហូតដល់ ៤ នាក់។",
+  "code_h": "លេខកូដរបស់អ្នក", "code_said": "អ្នកបាននិយាយថា៖ អ្នកជាឪពុកម្ដាយរបស់គេ។",
+  "code_p": "ផ្ដល់វាឱ្យពួកគេដោយផ្ទាល់ ឬតាមមធ្យោបាយដែលអ្នកទាំងពីរទុកចិត្ត។ ពួកគេបញ្ចូលវានៅក្រោម គ្រួសារ បន្ទាប់ពីពួកគេបានចូល។ វាប្រើបានតែម្ដង ក្នុងរយៈពេល ៣០ នាទី។",
+  "code_never": "យើងមិនដែលផ្ញើលេខកូដនេះទេ ហើយយើងមិនដែលរកមនុស្សណាម្នាក់តាមអ៊ីមែល ឬលេខទូរសព្ទទេ។",
+  "claim_h": "ភ្ជាប់ជាមួយ {0} ឬ?", "claim_parent": "{0} និយាយថា ពួកគេជាឪពុកម្ដាយរបស់អ្នក។",
+  "claim_true": "សូមយល់ព្រម តែបើវាជាការពិត។ អ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ អាចបញ្ចប់ការភ្ជាប់បានគ្រប់ពេល។",
+  "claim_see": "ពួកគេនឹងឃើញ B:address របស់អ្នកដែរ៖ មិនដែលឃើញអ៊ីមែល លេខទូរសព្ទ ឬឈ្មោះរបស់អ្នកទេ។",
+  "k_parent": "{0} ជាឪពុកម្ដាយរបស់អ្នក", "k_child": "អ្នកជាឪពុកម្ដាយរបស់ {0}", "k_witness": "{0} ជាឪពុកម្ដាយរបស់ {1}", "k_end": "អ្នកកំពុងបញ្ចប់ការភ្ជាប់របស់អ្នកជាមួយ {0}",
+  "c_lede": "សោសម្ងាត់របស់អ្នកបង្ហាញថាមនុស្សម្នាក់ មិនមែនកម្មវិធីទេ ដែលកំពុងធ្វើរឿងនេះ។ គ្មានអ្វីត្រូវបានផ្សព្វផ្សាយជាសាធារណៈទេ៖ ការភ្ជាប់ត្រូវបានរក្សាទុកជាឯកជននៅ login.333.eco សម្រាប់តែមនុស្សនៅក្នុងវា។",
+  "said_yes": "{0} បានបញ្ចូលលេខកូដរបស់អ្នក ហើយបានយល់ព្រម៖ អ្នកជាឪពុកម្ដាយរបស់គេ។", "link_q": "ភ្ជាប់ជាមួយពួកគេឬ?",
+  "a_asked": "មាននរណាម្នាក់បានបញ្ចូលលេខកូដរបស់អ្នក ដើម្បីភ្ជាប់ជាមួយអ្នក។", "a_made": "ការភ្ជាប់គ្រួសារមួយត្រូវបានធ្វើជាមួយគណនីរបស់អ្នក។",
+  "a_conf": "មាននរណាម្នាក់បានបញ្ជាក់ការភ្ជាប់គ្រួសារមួយរបស់អ្នក។", "a_ended": "ការភ្ជាប់គ្រួសារមួយជាមួយគណនីរបស់អ្នកត្រូវបានបញ្ចប់។",
+  "when1": "29 វិច្ឆិកា 2026, 14:05", "when2": "29 វិច្ឆិកា 2026, 14:09",
+  "your_child": "កូនរបស់អ្នក", "your_parent": "ឪពុកម្ដាយរបស់អ្នក", "linked_on": "{0} · ភ្ជាប់នៅ 29 វិច្ឆិកា 2026",
+  "can_confirm": "សាច់ញាតិរបស់អ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ ឬអ្នករក្សាគ្រួសារដែលអ្នកទាំងពីររួមគ្នា ក៏អាចបញ្ជាក់ការភ្ជាប់នេះដែរ។",
+  "get_wcode": "យកលេខកូដសម្រាប់ពួកគេ", "end": "បញ្ចប់ការភ្ជាប់នេះ",
+  "w_h": "លេខកូដដើម្បីបញ្ជាក់ការភ្ជាប់របស់អ្នក", "w_for": "សម្រាប់ការភ្ជាប់របស់អ្នកជាមួយ {0}។",
+  "w_p": "ផ្ដល់វាឱ្យសាច់ញាតិរបស់អ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ ឬអ្នករក្សាគ្រួសារដែលអ្នកទាំងពីររួមគ្នា។ ពួកគេបញ្ចូលវានៅក្រោម គ្រួសារ បន្ទាប់ពីពួកគេបានចូល។ វាប្រើបានតែម្ដង ក្នុងរយៈពេល ៣០ នាទី។",
+  "w_who": "មនុស្សអាយុ ១៨ ឆ្នាំ ឬលើសពីនេះ ដែលមិនមែនជាផ្នែកនៃការភ្ជាប់នេះ។",
+  "wq_h": "បញ្ជាក់ការភ្ជាប់នេះឬ?", "wq_p": "{0} ជាឪពុកម្ដាយរបស់ {1} ហើយពួកគេទាំងពីរបាននិយាយដូច្នេះ ដោយ passkey របស់ពួកគេ។",
+  "wq_true": "សូមបញ្ជាក់ តែបើអ្នកដឹងថាវាជាការពិត។", "wq_kept": "B:address របស់អ្នកត្រូវបានរក្សាទុកជាមួយការភ្ជាប់ ហើយពួកគេទាំងពីរអាចមើលឃើញវា។",
+  "confirmed_by": "បានបញ្ជាក់ដោយ {0} ផងដែរ។",
+  "layer_h": "សាច់ញាតិបានបញ្ជាក់ការភ្ជាប់របស់អ្នក",
+  "layer_p": "សាច់ញាតិពីរនាក់បានបញ្ជាក់ថា ពួកគេជាសាច់ញាតិនឹងគ្នា ហើយសាច់ញាតិម្នាក់ទៀត ឬអ្នករក្សាគ្រួសាររបស់ពួកគេ ក៏បានបញ្ជាក់ដែរ។",
+  "layer_apps": "កម្មវិធីដែលអ្នកចូល អាចឃើញតែថាការនេះពិតចំពោះអ្នក ហើយតែបើអ្នកយល់ព្រមចំពោះកម្មវិធីនោះប៉ុណ្ណោះ។ មិនដែលឃើញថាពួកគេជានរណា ហើយមិនដែលឃើញការភ្ជាប់របស់អ្នកទេ។",
+  "dl": "ទាញយកការភ្ជាប់របស់អ្នក", "dl_p": "សម្រាប់ការភ្ជាប់នីមួយៗ៖ វាជាអ្វី B:address របស់មនុស្សម្នាក់ទៀត ថ្ងៃដែលវាត្រូវបានធ្វើ និងអ្នកដែលបានបញ្ជាក់វា។",
+  "consent_kin": "ថាសាច់ញាតិបានបញ្ជាក់ការភ្ជាប់គ្រួសាររបស់អ្នក (សាច់ញាតិពីរនាក់បានបញ្ជាក់ថា ពួកគេជាសាច់ញាតិនឹងគ្នា ហើយសាច់ញាតិម្នាក់ទៀត ឬអ្នករក្សាគ្រួសាររបស់ពួកគេ ក៏បានបញ្ជាក់ដែរ)។ មិនដែលប្រាប់ថាពួកគេជានរណាទេ។ អ្នកអាចបិទវាពេលក្រោយបាន។",
+  "end_h": "បញ្ចប់ការភ្ជាប់របស់អ្នកជាមួយ {0} ឬ?",
+  "end_p": "វាត្រូវបានលុបសម្រាប់អ្នកទាំងពីរ រួមទាំងការបញ្ជាក់ដែលមកជាមួយវា។ អ្នកម្នាក់ៗរក្សាបន្ទាត់មួយនៅក្នុង ប្រវត្តិ ថាវាបានបញ្ចប់ ហើយអ្នកអាចភ្ជាប់ម្ដងទៀតពេលក្រោយ។",
+  "end_last": "វាជាការភ្ជាប់ដែលបានបញ្ជាក់តែមួយគត់របស់អ្នក ដូច្នេះកម្មវិធីដែលអ្នកបានអនុញ្ញាត នឹងលែងឃើញថាសាច់ញាតិបានបញ្ជាក់ការភ្ជាប់របស់អ្នក។",
+  "end_go": "បញ្ចប់វា ដោយ passkey របស់ខ្ញុំ",
+  "h_made": "ការភ្ជាប់គ្រួសារបានធ្វើ · {0} ជាកូនរបស់អ្នក", "h_conf": "ការភ្ជាប់គ្រួសារបានបញ្ជាក់ · ដោយ {0}", "h_ended": "ការភ្ជាប់គ្រួសារបានបញ្ចប់ · {0}",
+  "h_login": "iPhone · Passkey", "h_when": "login.333.eco · 29 វិច្ឆិកា 2026, {0}",
+  "r_code": "លេខកូដនោះមិនដំណើរការទេ។ លេខកូដប្រើបានតែម្ដង ក្នុងរយៈពេល ៣០ នាទីបន្ទាប់ពីវាត្រូវបានធ្វើ។ សូមសុំលេខកូដថ្មីពីពួកគេ។",
+  "r_own": "លេខកូដនោះមកពីគណនីរបស់អ្នកផ្ទាល់។ ការភ្ជាប់មួយត្រូវការមនុស្សពីរនាក់។",
+  "r_other_way": "អ្នកទាំងពីរបានភ្ជាប់រួចហើយក្នុងទិសផ្ទុយ៖ ការនេះនឹងធ្វើឱ្យអ្នកម្នាក់ៗជាឪពុកម្ដាយរបស់ម្នាក់ទៀត។",
+  "r_cap": "អ្នកបានភ្ជាប់ឪពុកម្ដាយ ៤ នាក់ហើយ ដែលជាចំនួនច្រើនបំផុតសម្រាប់មនុស្សម្នាក់។",
+  "r_fit": "ការភ្ជាប់នេះមិនអាចធ្វើបានទេ៖ វាមិនស៊ីនឹងការភ្ជាប់ដែលបានបញ្ជាក់រួចហើយ។ គ្មានអ្វីត្រូវបានរក្សាទុកទេ។",
+  "r_teen": "មានតែមនុស្សអាយុ ១៨ ឆ្នាំ ឬលើសពីនេះទេ ដែលអាចបញ្ជាក់ការភ្ជាប់ដែលពួកគេមិនមែនជាផ្នែក។",
+  "r_party": "អ្នកជាផ្នែកនៃការភ្ជាប់នេះ ដូច្នេះមនុស្សម្នាក់ទៀតជាអ្នកបញ្ជាក់វា។",
+  "r_who": "លេខកូដនេះសម្រាប់សាច់ញាតិរបស់អ្នកណាម្នាក់ក្នុងចំណោមពួកគេទាំងពីរ ឬអ្នករក្សាគ្រួសារដែលពួកគេរួមគ្នា។",
+  "r_list_h": "បន្ទាត់បដិសេធ", "r_list_p": "នីមួយៗមកជាសារខ្លីមួយ នៅជំហានដែលវាពាក់ព័ន្ធ ទៅកាន់មនុស្សដែលវានិយាយអំពី។",
+},
+}
+assert set(DT["en"]) == set(DT["km"]), "the two languages carry different keys: %s" % sorted(set(DT["en"]) ^ set(DT["km"]))
+
+ICONS = {
+    "bell": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>',  # src/ui.ts bellButton
+    "key": '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 12h9M19 12v4M16 12v3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',  # src/ui.ts KEY_ICON
+}
+
+CSS = """
+.nh{display:flex;align-items:center;justify-content:space-between;padding:18px 0 8px}
+.nh .hr{gap:8px}
+.n-bell{position:relative;display:grid;place-items:center;width:30px;height:28px;color:var(--ink)}
+.n-bell .dot{position:absolute;top:2px;right:4px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--bg)}
+.n-out{display:inline-flex;align-items:center;height:28px;padding:0 11px;font-size:12px;border:1px solid var(--line-strong);border-radius:999px;color:var(--ink);white-space:nowrap}
+.n-strip{position:relative;display:flex;gap:2px;margin:2px -20px 10px;padding:0 20px;border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
+.n-strip .in{display:flex;gap:2px;transform:translateX(var(--shift,0px))}
+.n-strip span{padding:8px 11px;font-size:14px;font-weight:600;color:var(--ink-dim);border-bottom:2px solid transparent;margin-bottom:-1px}
+.n-strip span.name{color:var(--ink);font-weight:650}
+.n-strip span.on{color:var(--ink);border-bottom-color:var(--accent)}
+.n-strip .more{position:absolute;right:0;top:0;bottom:0;width:48px;display:flex;align-items:center;justify-content:flex-end;padding-right:22px;
+  font:600 20px/1 var(--font-text);color:var(--ink-dim);background:linear-gradient(to right,transparent,var(--bg) 55%)}
+.n-h1{font-size:28px;line-height:1.2;margin:10px 0 6px;letter-spacing:-.015em}
+.n-sh{font-size:13px;letter-spacing:.02em;color:var(--ink-dim);margin:22px 0 6px;text-transform:uppercase}
+.km .n-sh{text-transform:none;letter-spacing:0}
+.n-t{font-size:15px;font-weight:600;margin:0;color:var(--ink)}
+.card .n-t{color:var(--ink)}
+.n-s{font-size:12.5px;color:var(--ink-dim);margin:2px 0 0}
+.n-s .n-addr{font-weight:500}
+.card .n-p{margin:6px 0 0;color:var(--ink);font-size:14px}
+.n-addr{font-family:var(--font-mono);font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.n-code{font:600 22px var(--font-mono);letter-spacing:.12em;margin:4px 0 0;color:var(--ink)}
+.n-inrow{display:flex;gap:8px;align-items:stretch;margin-top:8px}
+.n-inrow .field{flex:1;min-width:0;margin:0;font-family:var(--font-mono);font-size:16px;letter-spacing:.08em}
+.n-inrow .btn{width:auto;margin:0;padding:0 16px;display:inline-flex;align-items:center}
+.n-radio{display:flex;align-items:center;gap:10px;padding:10px 0;font-size:15px;border-top:1px solid var(--line)}
+.n-radio:first-of-type{border-top:0}
+.n-radio i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--line-strong)}
+.n-toast{position:absolute;left:20px;right:20px;bottom:150px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.n-toasts .n-toast{position:static;margin:0 0 10px}
+.n-toasts .n-k{font:11px var(--font-mono);color:var(--ink-faint);margin:12px 0 4px}
+.n-what{color:var(--ink);font-size:15px}
+.n-what strong{font-weight:650}
+.n-more{display:block;text-align:center;margin:14px 0 0;color:var(--accent);font-weight:600;font-size:15px}
+.n-tag{display:inline-block;font-size:12.5px;border:1px solid var(--line-strong);border-radius:999px;padding:2px 10px;color:var(--ink-dim)}
+.n-row{padding:12px 0;border-top:1px solid var(--line)}
+.n-row:first-child{border-top:0}
+.n-row .t{font-size:14px}.n-row .s{font-size:12.5px;color:var(--ink-dim)}
+.n-sheet{position:absolute;left:0;right:0;top:120px;bottom:0;padding:10px 20px 28px;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.n-sheet .top{display:flex;align-items:center;justify-content:space-between;margin:6px 0 8px}
+.n-sheet h2{font-size:18px;margin:0}
+.n-sheet .clr{font-size:14px;color:var(--accent);font-weight:600}
+.n-item{padding:12px 0;border-top:1px solid var(--line)}
+.n-item .t{font-size:15px}.n-item .s{font-size:12.5px;color:var(--ink-dim);margin-top:2px}
+footer.nf{display:block}
+footer.nf p{margin:0 0 8px}
+.nf .frow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.nf .frow p{margin:0}
+.nf .lnk{color:var(--ink-dim);text-decoration:underline}
+"""
+
+
+def _(d, k, *a):
+    s = d[k]
+    return s.format(*a) if a else s
+
+
+def addr(a):
+    return '<span class="n-addr">%s</span>' % a
+
+
+def sh(text):
+    return '<div class="n-sh">%s</div>' % text
+
+
+def btn(text, ghost=False, key=False):
+    return '<button class="btn%s">%s%s</button>' % (" ghost" if ghost else "", ICONS["key"] if key else "", text)
+
+
+def fine(text):
+    return '<p class="fine">%s</p>' % text
+
+
+def card(inner, top=0):
+    return '<div class="card"%s>%s</div>' % (' style="margin-top:%dpx"' % top if top else "", inner)
+
+
+def radios(*labels):
+    """Choices drawn with NONE selected: nothing is pre-filled (the person picks)."""
+    return "".join('<div class="n-radio"><i></i><span>%s</span></div>' % l for l in labels)
+
+
+def family_spot():
+    """One spot drawing for the Family page: three drawn figures joined by two lines, no tree and no count."""
+    return ('<svg class="spot" width="96" height="44" viewBox="0 0 96 44" aria-hidden="true">'
+            '<path d="M24 22 H72" stroke="var(--line-strong)" stroke-width="2"/><path d="M48 22 V12" stroke="var(--line-strong)" stroke-width="2"/>'
+            + person(14, 22, "var(--accent)", "#c68b59", "#2b2118", "bun", .32) + person(82, 22, "#6b7a99", "#8d5a3b", "#1d1612", "cap", .32)
+            + person(48, 12, "#9c6b98", "#e0ac7e", "#3a2a1f", "pigtails", .26) + '</svg>')
+
+
+# ── the Family page ───────────────────────────────────────────────────────────────────────────────────────────────────
+def _head(d):
+    return '<h1 class="n-h1">%s</h1><p class="lede">%s</p>' % (d["fam_h"], d["fam_lede"])
+
+
+def _add(d):
+    return card('<p class="n-t">%s</p><p class="n-p">%s</p>%s' % (d["add_h"], d["add_p"], btn(d["add_h"])))
+
+
+def _enter(d, value=""):
+    return card('<p class="n-t">%s</p><p class="n-p">%s</p><div class="n-inrow"><div class="field">%s</div><span class="btn">%s</span></div>'
+                % (d["enter_h"], d["enter_p"], value or "&nbsp;", d["cont"]), 12)
+
+
+def _link(d, who, label, body):
+    return card('<p class="n-t">%s</p><p class="n-s">%s</p>%s' % (label, _(d, "linked_on", addr(who)), body), 12)
+
+
+def N1(t, d):    # the Family page before any link: a plain line where links will show (never what did not happen)
+    return (_head(d) + card(family_spot() + '<p class="n-p" style="margin:0">%s</p>' % d["only"]) + _add(d) + _enter(d) +
+            sh(d["links_h"]) + '<p class="n-p">%s</p>' % d["links_none"])
+
+
+def N1p(t, d):   # an account with no passkey yet: one line and one way on (a session alone never makes a link)
+    return _head(d) + card('<p class="n-p" style="margin:0">%s</p>%s' % (d["nopk"], btn(d["addpk"])))
+
+
+def N2(t, d):    # the first step: the age question, asked once (SPEC §10.9); neither answer pre-selected
+    return ('<h1 class="n-h1">%s</h1>' % d["add_h"] +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (d["age_h"], d["age_p"], radios(d["age_yes"], d["age_no"]), btn(d["cont"]))) +
+            fine(d["age_later"]))
+
+
+def N3(t, d):    # parent or child: no subtype is asked
+    return ('<h1 class="n-h1">%s</h1>' % d["add_h"] + card(radios(d["i_parent"], d["they_parent"]) + btn(d["get_code"])) +
+            fine(d["kind_p"]) + fine(d["partner"]) + fine(d["cap_p"]))
+
+
+def N4(t, d):    # the code to give them: its life stated once; never sent by us
+    return ('<h1 class="n-h1">%s</h1>' % d["code_h"] +
+            card('<p class="n-p" style="margin:0">%s</p><p class="n-code">%s</p><p class="n-p">%s</p>%s'
+                 % (d["code_said"], CODE, d["code_p"], btn(d["cancel"], True))) + fine(d["code_never"]))
+
+
+def N5(t, d):    # B, logged in, enters the code on their own Family page
+    return _head(d) + _enter(d, CODE) + sh(d["links_h"]) + '<p class="n-p">%s</p>' % d["links_none"]
+
+
+def N6(t, d):    # B sees A's claim and A's B:address, and answers
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "claim_h", addr(A)) +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "claim_parent", addr(A)), d["claim_true"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            fine(d["claim_see"]))
+
+
+def _press(d, line):
+    """sign.333.eco's Confirm page (public/confirm.html): the title, who asks and what, the lede, the button, Not now."""
+    return ('<h1 class="n-h1">%s</h1><p class="lede n-what"><strong>login.333.eco</strong> %s %s</p><p class="lede">%s</p>%s<span class="n-more">%s</span>'
+            % (d["c_title"], _(d, "c_asks", "").strip(), line, d["c_lede"], btn(d["c_go"], key=True), d["c_no"]))
+
+
+def N7(t, d):    # B's press: a new Confirm kind, with the other party's B:address in a new slot
+    return _press(d, _(d, "k_parent", addr(A)))
+
+
+def N8(t, d):    # A: the bell's dot, and B's yes waiting on A's page (A presses second)
+    return (_head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "said_yes", addr(B)), d["link_q"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            _add(d).replace('class="card"', 'class="card" style="margin-top:12px"', 1) + _enter(d))
+
+
+def N8s(t, d):   # A: the bell's sheet (public/bell.js), the alert in its own words, newest first
+    return (N8(t, d) + '<div class="scrim"></div><div class="n-sheet"><div class="grab"></div><div class="top"><h2>%s</h2><span class="clr">%s</span></div>'
+            '<div class="n-item"><div class="t">%s</div><div class="s">%s</div></div></div>' % (d["bell_h"], d["bell_clear"], d["a_asked"], d["when1"]))
+
+
+def N9(t, d):    # made: the link on A's page; what can happen next said once, nothing drawn missing
+    body = '<p class="n-p">%s</p>%s%s' % (d["can_confirm"], btn(d["get_wcode"], True), btn(d["end"], True))
+    return _head(d) + sh(d["links_h"]) + _link(d, B, d["your_child"], body).replace(' style="margin-top:12px"', "", 1) + _add(d).replace('class="card"', 'class="card" style="margin-top:12px"', 1) + _enter(d)
+
+
+def N10(t, d):   # the code for a relative or a shared household's keeper to confirm the link
+    return ('<h1 class="n-h1">%s</h1>' % d["w_h"] +
+            card('<p class="n-p" style="margin:0">%s</p><p class="n-code">%s</p><p class="n-p">%s</p>%s'
+                 % (_(d, "w_for", addr(B)), WCODE, d["w_p"], btn(d["cancel"], True))) + fine(d["w_who"]))
+
+
+def N11(t, d):   # W, who entered the code, sees the link; that W's own B:address is kept with it is said before the press
+    return ('<h1 class="n-h1">%s</h1>' % d["wq_h"] +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "wq_p", addr(A), addr(B)), d["wq_true"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            fine(d["wq_kept"]))
+
+
+def N12(t, d):   # W's press
+    return _press(d, _(d, "k_witness", addr(A), addr(B)))
+
+
+def N13(t, d):   # confirmed: the link, who confirmed it, the one lay sentence, and the export
+    link = _link(d, B, d["your_child"], '<p class="n-p">%s</p>%s' % (_(d, "confirmed_by", addr(W)), btn(d["end"], True))).replace(' style="margin-top:12px"', "", 1)
+    layer = card(family_spot() + '<p class="n-t">%s</p><p class="n-p">%s</p><p class="n-p">%s</p>' % (d["layer_h"], d["layer_p"], d["layer_apps"]), 12)
+    export = card('%s<p class="fine" style="margin-top:8px">%s</p>' % (btn(d["dl"], True), d["dl_p"]), 12)
+    return _head(d) + sh(d["links_h"]) + link + layer + export
+
+
+def N14(t, d):   # an outside app asks at log-in: the new line beside the live ones (presence only; one offer per app)
+    return ('<h1 class="n-h1">%s</h1><p class="lede"><span class="n-tag">%s %s</span></p>' % (_(d, "consent_title", APP), d["asked_by"], APP) +
+            card('<h2>%s</h2><p class="n-p">%s</p><p class="n-p">%s</p><p class="n-p">%s</p><p class="fine">%s</p>'
+                 % (_(d, "consent_what", APP), _(d, "consent_openid", APP), d["consent_poh"], d["consent_kin"], d["consent_no"])) +
+            btn(d["allow"]) + btn(d["cancel_c"], True))
+
+
+def N15(t, d):   # ending a link: the consequence said once, before the press
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "end_h", addr(B)) +
+            card('<p class="n-p" style="margin:0">%s</p><p class="n-p">%s</p>%s%s' % (d["end_p"], d["end_last"], btn(d["end_go"], key=True), btn(d["cancel"], True))))
+
+
+def N16(t, d):   # History: the link's rows beside a log-in (each person's own history keeps a row)
+    km = d is DT["km"]   # the times as login's History writes them (Intl, timeStyle short): 12-hour in English, 24-hour in Khmer
+    rows = [(_(d, "h_ended", addr(B)), _(d, "h_when", "15:40" if km else "3:40 PM")),
+            (_(d, "h_conf", addr(W)), _(d, "h_when", "14:31" if km else "2:31 PM")),
+            (_(d, "h_made", addr(B)), _(d, "h_when", "14:09" if km else "2:09 PM")),
+            (d["h_login"], _(d, "h_when", "14:03" if km else "2:03 PM"))]
+    return ('<h1 class="n-h1">%s</h1>' % d["hist_h"] +
+            card("".join('<div class="n-row"><div class="t">%s</div><div class="s">%s</div></div>' % r for r in rows)))
+
+
+def N17(t, d):   # a code that doesn't work: a toast; the field stays for another try
+    return N5(t, d) + '<div class="n-toast" role="status">%s</div>' % d["r_code"]
+
+
+REFUSALS = ["r_code", "r_own", "r_other_way", "r_cap", "r_fit", "r_teen", "r_party", "r_who"]
+WHO_READS = {  # the step each line arrives at, and who reads it: only the person it is about (SPEC §10.3, decided here)
+    "r_code": "entering a code", "r_own": "entering a code from your own account", "r_other_way": "entering a code (a direct link you are in)",
+    "r_cap": "asking for a parent, or answering one, when you already have 4 (only to you)",
+    "r_fit": "a cycle through other links, or an age that cannot fit (names no one, no relation)",
+    "r_teen": "a teen entering a code to confirm", "r_party": "a party entering the code for their own link",
+    "r_who": "someone with no link to either, and no household they share",
+}
+
+
+def N18(t, d):   # every refusal line, each as its toast
+    return ('<h1 class="n-h1">%s</h1><p class="lede">%s</p><div class="n-toasts">' % (d["r_list_h"], d["r_list_p"]) +
+            "".join('<div class="n-k">%s</div><div class="n-toast">%s</div>' % (WHO_READS[k], d[k]) for k in REFUSALS) + "</div>")
+
+
+SCREENS = [  # (id, page, title, render(t, d))
+    ("N1", "kinship", "Family, before any link (a plain line where links will show)", N1),
+    ("N1p", "kinship", "Family, an account with no passkey yet (one line, one way on)", N1p),
+    ("N2", "kinship", "A asks: the age question, asked once at the first step (neither answer pre-selected)", N2),
+    ("N3", "kinship", "A asks: parent or child (no kind of parent is asked)", N3),
+    ("N4", "kinship", "A: the code to give them (works once, within 30 minutes; never sent by us)", N4),
+    ("N5", "kinship", "B, logged in, enters the code", N5),
+    ("N6", "kinship", "B sees A's claim and A's B:address, and answers", N6),
+    ("N7", "kinship", "B's press: sign.333.eco's Confirm page, a new kind with the other's B:address", N7),
+    ("N8", "kinship", "A: the bell's dot, and B's yes on A's page (A presses second)", N8),
+    ("N8s", "kinship", "A: the bell's sheet, the alert in its own words", N8s),
+    ("N9", "kinship", "Made: the link on A's page, what can happen next said once (nothing drawn missing)", N9),
+    ("N10", "kinship", "A: the code for a relative, or a shared household's keeper, to confirm the link", N10),
+    ("N11", "kinship", "W, a relative, sees the link; that W's B:address is kept with it is said before the press", N11),
+    ("N12", "kinship", "W's press", N12),
+    ("N13", "kinship", "Confirmed: who confirmed it, the one lay sentence, Download your links", N13),
+    ("N14", "kinship", "An app asks at log-in: the new line beside the live ones (presence only)", N14),
+    ("N15", "kinship", "Ending a link: the consequence said once, before the press", N15),
+    ("N16", "kinship", "History: the link's rows beside a log-in", N16),
+    ("N17", "kinship", "Refused: a code that doesn't work (a toast; the field stays)", N17),
+    ("N18", "kinship", "Every refusal line, each as its toast, with the step it arrives at", N18),
+]
+PUBLIC = set()   # a logged-in person's own pages: no page share button (Default 8: auth-gated pages get none)
+IDS = {s[0] for s in SCREENS}
+PRESS = {"N7", "N12"}       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
+CONSENT = {"N14"}           # a log-in flow: login's shell with no nav and no bell
+DOT = {"N8", "N8s"}         # an alert just arrived: the bell's DOT, never a number
+CODE_LIFE = {"N4", "N10", "N17", "N18"}   # the only boards that may state a time: a code's own life, stated once
+NAV_ON = 4                  # Family
+
+
+# The strip as theme.js leaves it on this page: scrolled so the current tab, Family, shows (measured in headless Chrome 2026-11-29:
+# English tabs end at 648px, Khmer at 490px).
+SHIFT = {"en": -330, "km": -170}
+
+
+def _strip(d):
+    items = "".join('<span class="%s">%s</span>' % ("name" if i == 0 else "on" if i == NAV_ON else "", x) for i, x in enumerate(d["nav"]))
+    return '<nav class="n-strip" style="--shift:%dpx"><div class="in">%s</div><span class="more">›</span></nav>' % (SHIFT["km" if d is DT["km"] else "en"], items)
+
+
+def page(sid, body, t, lang, dark):
+    """A login.333.eco board: the live header (bell, Log out, EN | ខ្មែរ), the page strip with Family, the live footer.
+    The press boards wear sign.333.eco's Confirm frame; the consent board, login's in-flow frame (no strip, no bell)."""
+    d = DT[lang]
+    press, consent = sid in PRESS, sid in CONSENT
+    first = d["sfoot"] if press else d["foot"]
+    themes = "".join('<span%s>%s</span>' % (' class="on"' if i == (2 if dark else 0) else "", x) for i, x in enumerate(d["theme"]))
+    foot = '<p>%s</p><div class="frow"><p>%s</p><p class="lnk">%s</p><span class="seg">%s</span></div>' % (first, d["founder"], d["legal"], themes)
+    check(sid, body + "<footer>" + foot + "</footer>")
+    body = body.replace("℠", '<span class="sm">℠</span>')
+    foot = foot.replace("℠", '<span class="sm">℠</span>')
+    seg = '<span class="seg"><span%s>EN</span><span%s>ខ្មែរ</span></span>' % ((' class="on"', "") if lang == "en" else ("", ' class="on"'))
+    if press:
+        head, strip = "", ""
+    elif consent:
+        head, strip = seg, ""
+    else:
+        head = ('<span class="n-bell" aria-label="%s">%s%s</span><span class="n-out">%s</span>%s'
+                % (d["bell"], ICONS["bell"], '<span class="dot" aria-hidden="true"></span>' if sid in DOT else "", d["logout"], seg))
+        strip = _strip(d).replace("℠", '<span class="sm">℠</span>')
+    return ("""<!doctype html>
+<html lang="%s" class="%s%s">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390">
+<meta name="googlebot" content="noindex,nofollow"><meta name="bingbot" content="noindex,nofollow">
+<meta name="slurp" content="noindex,nofollow"><meta name="yandex" content="noindex,nofollow">
+<title>333.eco drawings · %s</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="board.css?v=@CSSV@">
+</head>
+<body>
+%s<div class="app">
+<header class="nh"><span class="hl">%s</span><span class="hr">%s</span></header>
+%s%s
+<div class="grow"></div>
+<footer class="nf">%s</footer>
+</div>
+</body>
+</html>
+""" % (lang, lang, " dark" if dark else "", sid, '<div class="band">%s</div>' % t["band"] if t["band"] else "", MARK, head, strip, body, foot))
+
+
+# ── the rules, checked at build time ──────────────────────────────────────────────────────────────────────────────────
+BARRED = [  # words these boards must never draw (markup stripped first; footer included)
+    (r"\bvouch|ធានា", "never vouch: B-Vouch℠ is the paid layer (#61)"),
+    (r"\bverif(y|ied|ication)\b(?! status)|\bunverified\b|ផ្ទៀងផ្ទាត់(?!របស់អ្នក)|\btrusted\b|\bgenuine\b|\breal (family|parent|child|relative)|\bunique\b",
+     "relatives CONFIRM; nothing is proven (SPEC §10.6)"),
+    (r"\bnot related\b|មិនមែនជាសាច់ញាតិ", "never 'not related'"),
+    (r"\bsiblings?\b|\bbrothers?\b|\bsisters?\b|\bgrand(parent|mother|father|child|son|daughter)s?\b|\bcousins?\b|\baunts?\b|\buncles?\b|\bnieces?\b|\bnephews?\b|\bhalf-|"
+     r"បងប្អូន|ជីដូន|ជីតា|ចៅ|ក្មួយ|មីង|អ៊ំ", "a derived relative is never shown (SPEC §10.3)"),
+    (r"\bbirth parent|\badopt|\bstep-?(parent|mother|father|child)|\bbiological|\bfoster|ចិញ្ចឹម|ឪពុកចុង|ម្ដាយចុង", "a parent has no subtype (SPEC §10.3)"),
+    (r"\bpending\b|\bunconfirmed\b|\bnot yet\b|\bstill (no|waiting)\b|\b1 of 2\b|\bincomplete\b|\bmissing\b", "nothing drawn missing (Sig-8)"),
+    (r"\bfamily tree\b|\byour tree\b|ដើមឈើគ្រួសារ", "no tree: there is no root view (SPEC §10.11)"),
+    (r"\b\d+\s+(relatives?|links?|people|family links?)\b", "no count of links or relatives"),
+    (r"\bsign[\s-]?in\b", "Log in authenticates; 'sign in' is barred (Default 10)"),
+    (r"[\w.+-]+@[\w-]+\.[\w.]+|(?<![\w])@[a-z0-9]", "a person is shown only as a B:address: never an email or an @name"),
+    (r"ធនាគារ", "the regulated word"),
+]
+CLOCK = re.compile(r"\b\d+\s*(minutes?|hours?|days?|weeks?)\b|[០-៩0-9]+\s*(នាទី|ម៉ោង|ថ្ងៃ|សប្ដាហ៍)")
+ALPHABET = "0123456789ABCDEFGHJKMNPQRSTVWXYZ"
+
+
+def _double(x):
+    x <<= 1
+    return (x ^ 0b100101) & 31 if x & 32 else x & 31
+
+
+def valid_address(s):
+    """login src/shared/b-address.ts isAddress, ported: 12 of Crockford's 32, the Damm fold over GF(32) is 0."""
+    s = s.replace("-", "")
+    if len(s) != 12 or any(c not in ALPHABET for c in s):
+        return False
+    r = 0
+    for c in s:
+        r = _double(r) ^ ALPHABET.index(c)
+    return r == 0
+
+
+def _text(h):
+    t = re.sub(r"<(style|script)[^>]*>.*?</\1>", " ", h, flags=re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t))
+
+
+def check(sid, html):
+    """Raise if a board breaks a ruling of the spec. `html` is the board's body plus its footer."""
+    text = _text(html)
+    for pat, why in BARRED:
+        m = re.search(pat, text, re.I)
+        assert not m, "%s: %r is barred: %s" % (sid, m.group(0), why)
+    for a in re.findall(r"B:[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}", text):
+        assert valid_address(a[2:]), "%s: %s fails the check character (login src/shared/b-address.ts)" % (sid, a)
+    if sid not in CODE_LIFE:
+        m = CLOCK.search(text)
+        assert not m, "%s: only a code's own life is a stated time (%r)" % (sid, m.group(0))
+    for k in ("r_" + x for x in ("code", "own", "other_way", "cap", "fit", "teen", "party", "who")):
+        if sid not in ("N17", "N18"):
+            assert DT["en"][k] not in text and DT["km"][k] not in text, "%s: a refusal line belongs in its toast (%s)" % (sid, k)
+    assert ("Download your links" in text or "ទាញយកការភ្ជាប់របស់អ្នក" in text) == (sid == "N13"), "%s: the export is drawn on N13" % sid
+    return text
+
+
+def selftest():
+    """Every rule must catch a planted breach (a check that has only ever passed is untested)."""
+    plants = ["a relative can vouch for you", "your sibling B:4HNR-7WQ2-KD8M", "an adoptive parent", "1 of 2 confirmed", "3 relatives",
+              "write to dara@example.com", "B:4HNR-7WQ2-KD8N", "kinship verified", "sign in to link", "your family tree"]
+    caught = 0
+    for p in plants:
+        try:
+            check("N9", "<p>%s</p>" % p)
+        except AssertionError:
+            caught += 1
+    try:
+        check("N9", "<p>It works for 30 minutes.</p>")
+    except AssertionError:
+        caught += 1
+    assert caught == len(plants) + 1, "kinship check(): caught %d of %d planted breaches" % (caught, len(plants) + 1)
+    assert valid_address("4HNR7WQ2KD8M") and not valid_address("4HNR7WQ2KD8N")
+    return caught

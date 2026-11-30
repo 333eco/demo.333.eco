@@ -43,6 +43,10 @@
   {
    "id": "minors",
    "name": "333.eco · @names paid by a parent (A757)"
+  },
+  {
+   "id": "kinship",
+   "name": "login.333.eco · Family, the kinship layer (A759)"
   }
  ],
  "artboards": [
@@ -2652,7 +2656,7 @@
    "page": "poh",
    "title": "P9w · Another screen asks (F2 v0): the computer's page shows the code, then Find my phone, Khmer",
    "w": 390,
-   "h": 844,
+   "h": 893,
    "x": 7990,
    "y": 2676
   },
@@ -2670,7 +2674,7 @@
    "page": "poh",
    "title": "P9x · The computer's browser lists the phone, with no name (drawn; its words are the browser's), Khmer",
    "w": 390,
-   "h": 844,
+   "h": 893,
    "x": 8460,
    "y": 2676
   },
@@ -3377,6 +3381,366 @@
    "y": 2676
   },
   {
+   "file": "N1.html",
+   "page": "kinship",
+   "title": "N1 · Family, before any link (a plain line where links will show), English",
+   "w": 390,
+   "h": 1013,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "N1Km.html",
+   "page": "kinship",
+   "title": "N1 · Family, before any link (a plain line where links will show), Khmer",
+   "w": 390,
+   "h": 1180,
+   "x": 0,
+   "y": 2676
+  },
+  {
+   "file": "N1p.html",
+   "page": "kinship",
+   "title": "N1p · Family, an account with no passkey yet (one line, one way on), English",
+   "w": 390,
+   "h": 844,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "N1pKm.html",
+   "page": "kinship",
+   "title": "N1p · Family, an account with no passkey yet (one line, one way on), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 470,
+   "y": 2676
+  },
+  {
+   "file": "N2.html",
+   "page": "kinship",
+   "title": "N2 · A asks: the age question, asked once at the first step (neither answer pre-selected), English",
+   "w": 390,
+   "h": 844,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "N2Km.html",
+   "page": "kinship",
+   "title": "N2 · A asks: the age question, asked once at the first step (neither answer pre-selected), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 940,
+   "y": 2676
+  },
+  {
+   "file": "N3.html",
+   "page": "kinship",
+   "title": "N3 · A asks: parent or child (no kind of parent is asked), English",
+   "w": 390,
+   "h": 844,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "N3Km.html",
+   "page": "kinship",
+   "title": "N3 · A asks: parent or child (no kind of parent is asked), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1410,
+   "y": 2676
+  },
+  {
+   "file": "N4.html",
+   "page": "kinship",
+   "title": "N4 · A: the code to give them (works once, within 30 minutes; never sent by us), English",
+   "w": 390,
+   "h": 844,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "N4Km.html",
+   "page": "kinship",
+   "title": "N4 · A: the code to give them (works once, within 30 minutes; never sent by us), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1880,
+   "y": 2676
+  },
+  {
+   "file": "N5.html",
+   "page": "kinship",
+   "title": "N5 · B, logged in, enters the code, English",
+   "w": 390,
+   "h": 844,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "N5Km.html",
+   "page": "kinship",
+   "title": "N5 · B, logged in, enters the code, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2350,
+   "y": 2676
+  },
+  {
+   "file": "N6.html",
+   "page": "kinship",
+   "title": "N6 · B sees A's claim and A's B:address, and answers, English",
+   "w": 390,
+   "h": 844,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "N6Km.html",
+   "page": "kinship",
+   "title": "N6 · B sees A's claim and A's B:address, and answers, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2820,
+   "y": 2676
+  },
+  {
+   "file": "N7.html",
+   "page": "kinship",
+   "title": "N7 · B's press: sign.333.eco's Confirm page, a new kind with the other's B:address, English",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "N7Km.html",
+   "page": "kinship",
+   "title": "N7 · B's press: sign.333.eco's Confirm page, a new kind with the other's B:address, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3290,
+   "y": 2676
+  },
+  {
+   "file": "N8.html",
+   "page": "kinship",
+   "title": "N8 · A: the bell's dot, and B's yes on A's page (A presses second), English",
+   "w": 390,
+   "h": 1013,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "N8Km.html",
+   "page": "kinship",
+   "title": "N8 · A: the bell's dot, and B's yes on A's page (A presses second), Khmer",
+   "w": 390,
+   "h": 1157,
+   "x": 3760,
+   "y": 2676
+  },
+  {
+   "file": "N8s.html",
+   "page": "kinship",
+   "title": "N8s · A: the bell's sheet, the alert in its own words, English",
+   "w": 390,
+   "h": 1013,
+   "x": 4230,
+   "y": 0
+  },
+  {
+   "file": "N8sKm.html",
+   "page": "kinship",
+   "title": "N8s · A: the bell's sheet, the alert in its own words, Khmer",
+   "w": 390,
+   "h": 1157,
+   "x": 4230,
+   "y": 2676
+  },
+  {
+   "file": "N9.html",
+   "page": "kinship",
+   "title": "N9 · Made: the link on A's page, what can happen next said once (nothing drawn missing), English",
+   "w": 390,
+   "h": 1084,
+   "x": 4700,
+   "y": 0
+  },
+  {
+   "file": "N9Km.html",
+   "page": "kinship",
+   "title": "N9 · Made: the link on A's page, what can happen next said once (nothing drawn missing), Khmer",
+   "w": 390,
+   "h": 1233,
+   "x": 4700,
+   "y": 2676
+  },
+  {
+   "file": "N10.html",
+   "page": "kinship",
+   "title": "N10 · A: the code for a relative, or a shared household's keeper, to confirm the link, English",
+   "w": 390,
+   "h": 844,
+   "x": 5170,
+   "y": 0
+  },
+  {
+   "file": "N10Km.html",
+   "page": "kinship",
+   "title": "N10 · A: the code for a relative, or a shared household's keeper, to confirm the link, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 5170,
+   "y": 2676
+  },
+  {
+   "file": "N11.html",
+   "page": "kinship",
+   "title": "N11 · W, a relative, sees the link; that W's B:address is kept with it is said before the press, English",
+   "w": 390,
+   "h": 844,
+   "x": 5640,
+   "y": 0
+  },
+  {
+   "file": "N11Km.html",
+   "page": "kinship",
+   "title": "N11 · W, a relative, sees the link; that W's B:address is kept with it is said before the press, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 5640,
+   "y": 2676
+  },
+  {
+   "file": "N12.html",
+   "page": "kinship",
+   "title": "N12 · W's press, English",
+   "w": 390,
+   "h": 844,
+   "x": 6110,
+   "y": 0
+  },
+  {
+   "file": "N12Km.html",
+   "page": "kinship",
+   "title": "N12 · W's press, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 6110,
+   "y": 2676
+  },
+  {
+   "file": "N13.html",
+   "page": "kinship",
+   "title": "N13 · Confirmed: who confirmed it, the one lay sentence, Download your links, English",
+   "w": 390,
+   "h": 1117,
+   "x": 6580,
+   "y": 0
+  },
+  {
+   "file": "N13Km.html",
+   "page": "kinship",
+   "title": "N13 · Confirmed: who confirmed it, the one lay sentence, Download your links, Khmer",
+   "w": 390,
+   "h": 1261,
+   "x": 6580,
+   "y": 2676
+  },
+  {
+   "file": "N14.html",
+   "page": "kinship",
+   "title": "N14 · An app asks at log-in: the new line beside the live ones (presence only), English",
+   "w": 390,
+   "h": 844,
+   "x": 7050,
+   "y": 0
+  },
+  {
+   "file": "N14Km.html",
+   "page": "kinship",
+   "title": "N14 · An app asks at log-in: the new line beside the live ones (presence only), Khmer",
+   "w": 390,
+   "h": 876,
+   "x": 7050,
+   "y": 2676
+  },
+  {
+   "file": "N15.html",
+   "page": "kinship",
+   "title": "N15 · Ending a link: the consequence said once, before the press, English",
+   "w": 390,
+   "h": 844,
+   "x": 7520,
+   "y": 0
+  },
+  {
+   "file": "N15Km.html",
+   "page": "kinship",
+   "title": "N15 · Ending a link: the consequence said once, before the press, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 7520,
+   "y": 2676
+  },
+  {
+   "file": "N16.html",
+   "page": "kinship",
+   "title": "N16 · History: the link's rows beside a log-in, English",
+   "w": 390,
+   "h": 844,
+   "x": 7990,
+   "y": 0
+  },
+  {
+   "file": "N16Km.html",
+   "page": "kinship",
+   "title": "N16 · History: the link's rows beside a log-in, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 7990,
+   "y": 2676
+  },
+  {
+   "file": "N17.html",
+   "page": "kinship",
+   "title": "N17 · Refused: a code that doesn't work (a toast; the field stays), English",
+   "w": 390,
+   "h": 844,
+   "x": 8460,
+   "y": 0
+  },
+  {
+   "file": "N17Km.html",
+   "page": "kinship",
+   "title": "N17 · Refused: a code that doesn't work (a toast; the field stays), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 8460,
+   "y": 2676
+  },
+  {
+   "file": "N18.html",
+   "page": "kinship",
+   "title": "N18 · Every refusal line, each as its toast, with the step it arrives at, English",
+   "w": 390,
+   "h": 1244,
+   "x": 8930,
+   "y": 0
+  },
+  {
+   "file": "N18Km.html",
+   "page": "kinship",
+   "title": "N18 · Every refusal line, each as its toast, with the step it arrives at, Khmer",
+   "w": 390,
+   "h": 1364,
+   "x": 8930,
+   "y": 2676
+  },
+  {
    "file": "R1Dark.html",
    "page": "registry",
    "title": "R1 · dark pass, English",
@@ -3490,6 +3854,15 @@
    "title": "Y10 · dark pass, English",
    "w": 390,
    "h": 981,
+   "x": 0,
+   "y": 5576
+  },
+  {
+   "file": "N13Dark.html",
+   "page": "kinship",
+   "title": "N13 · dark pass, English",
+   "w": 390,
+   "h": 1117,
    "x": 0,
    "y": 5576
   },
