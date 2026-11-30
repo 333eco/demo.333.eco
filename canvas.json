@@ -4163,7 +4163,7 @@
    "page": "forest",
    "title": "F1 · An ordinary day, English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 0,
    "y": 0
   },
@@ -4172,16 +4172,16 @@
    "page": "forest",
    "title": "F1 · An ordinary day, Khmer",
    "w": 390,
-   "h": 1617,
+   "h": 1305,
    "x": 0,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F2.html",
    "page": "forest",
    "title": "F2 · Dawn, the sun awakening, English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 470,
    "y": 0
   },
@@ -4190,16 +4190,16 @@
    "page": "forest",
    "title": "F2 · Dawn, the sun awakening, Khmer",
    "w": 390,
-   "h": 1617,
+   "h": 1305,
    "x": 470,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F3.html",
    "page": "forest",
    "title": "F3 · Night, Tonsay™ holds the moon, English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 940,
    "y": 0
   },
@@ -4208,16 +4208,16 @@
    "page": "forest",
    "title": "F3 · Night, Tonsay™ holds the moon, Khmer",
    "w": 390,
-   "h": 1617,
+   "h": 1305,
    "x": 940,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F4.html",
    "page": "forest",
    "title": "F4 · A drizzle (about one day in five, by the date alone), English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 1410,
    "y": 0
   },
@@ -4226,16 +4226,16 @@
    "page": "forest",
    "title": "F4 · A drizzle (about one day in five, by the date alone), Khmer",
    "w": 390,
-   "h": 1617,
+   "h": 1305,
    "x": 1410,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F5.html",
    "page": "forest",
    "title": "F5 · 7 January, the downpour (any year; on the imagined families), English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 1880,
    "y": 0
   },
@@ -4244,16 +4244,16 @@
    "page": "forest",
    "title": "F5 · 7 January, the downpour (any year; on the imagined families), Khmer",
    "w": 390,
-   "h": 1617,
+   "h": 1305,
    "x": 1880,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F6.html",
    "page": "forest",
    "title": "F6 · Christmas night: the same lights on every tree, B-Elves™ on the moon, English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 2350,
    "y": 0
   },
@@ -4262,16 +4262,16 @@
    "page": "forest",
    "title": "F6 · Christmas night: the same lights on every tree, B-Elves™ on the moon, Khmer",
    "w": 390,
-   "h": 1617,
+   "h": 1305,
    "x": 2350,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F7.html",
    "page": "forest",
    "title": "F7 · Day one: fewer than five families past the floor, all undergrowth, English",
    "w": 390,
-   "h": 1245,
+   "h": 1326,
    "x": 2820,
    "y": 0
   },
@@ -4280,16 +4280,16 @@
    "page": "forest",
    "title": "F7 · Day one: fewer than five families past the floor, all undergrowth, Khmer",
    "w": 390,
-   "h": 1285,
+   "h": 1303,
    "x": 2820,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F8.html",
    "page": "forest",
    "title": "F8 · A sample left in place after 7 January 2027: refused, the scene only, English",
    "w": 390,
-   "h": 1157,
+   "h": 1326,
    "x": 3290,
    "y": 0
   },
@@ -4298,54 +4298,54 @@
    "page": "forest",
    "title": "F8 · A sample left in place after 7 January 2027: refused, the scene only, Khmer",
    "w": 390,
-   "h": 1190,
+   "h": 1303,
    "x": 3290,
-   "y": 1777
+   "y": 1486
   },
   {
    "file": "F3Dark.html",
    "page": "forest",
    "title": "F3 · dark pass, English",
    "w": 390,
-   "h": 1577,
+   "h": 1326,
    "x": 0,
-   "y": 3554
+   "y": 2972
   },
   {
    "file": "F1D.html",
    "page": "forest",
    "title": "F1D · An ordinary day, desktop, English",
    "w": 1280,
-   "h": 1231,
+   "h": 1093,
    "x": 0,
-   "y": 5331
+   "y": 4458
   },
   {
    "file": "F1DKm.html",
    "page": "forest",
    "title": "F1D · An ordinary day, desktop, Khmer",
    "w": 1280,
-   "h": 1288,
+   "h": 1093,
    "x": 1400,
-   "y": 5331
+   "y": 4458
   },
   {
    "file": "F6D.html",
    "page": "forest",
    "title": "F6D · Christmas night: the same lights on every tree, B-Elves™ on the moon, desktop, English",
    "w": 1280,
-   "h": 1231,
+   "h": 1093,
    "x": 2800,
-   "y": 5331
+   "y": 4458
   },
   {
    "file": "F6DKm.html",
    "page": "forest",
    "title": "F6D · Christmas night: the same lights on every tree, B-Elves™ on the moon, desktop, Khmer",
    "w": 1280,
-   "h": 1288,
+   "h": 1093,
    "x": 4200,
-   "y": 5331
+   "y": 4458
   }
  ],
  "annotations": [],

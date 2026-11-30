@@ -44,7 +44,7 @@ def _render(jobs):
     js = """
 import { scene, facts, usable } from %s;
 let raw = ""; for await (const c of process.stdin) raw += c;
-const out = JSON.parse(raw).map((j) => { const f = usable(j.file, Date.parse(j.now)); return { svg: scene(f, j.m, j.W, { still: true }), en: facts(f, "en"), km: facts(f, "km"), sample: !!(f && f.sample) }; });
+const out = JSON.parse(raw).map((j) => { const f = usable(j.file, Date.parse(j.now)); return { svg: scene(f, j.m, j.W, { still: true, H: j.H, top: j.top, bottom: j.bottom }), en: facts(f, "en"), km: facts(f, "km"), sample: !!(f && f.sample) }; });
 process.stdout.write(JSON.stringify(out));
 """ % json.dumps("file://" + os.path.join(SITE, "scene.js"))
     r = subprocess.run(["node", "--input-type=module", "-e", js], input=json.dumps(jobs), capture_output=True, text=True)
@@ -80,13 +80,23 @@ def boards():
     for did, sid in DESK.items():
         for lang in ("en", "km"):
             plan.append((did + ("" if lang == "en" else "Km"), "%s · %s, desktop, %s" % (did, STATES[sid][0], "English" if lang == "en" else "Khmer"), sid, lang, 1280, False))
-    jobs = [{"file": files[STATES[sid][2]], "m": STATES[sid][1], "W": W, "now": "2026-11-29T12:00:00Z" if STATES[sid][3] == "before" else UNTIL} for _, _, sid, _, W, _ in plan]
+    # The page's first screen is the scene (founder 2026-11-29: "possible to make the scene full screen?"): each board is drawn at its
+    # frame's height with the bands the words keep, measured on the served page (EN) and set wider for Khmer, whose lines are taller.
+    def bands(sid, lang, W):
+        note = STATES[sid][3] == "before"  # a refused sample shows no note
+        top = {("en", 1280): 172, ("km", 1280): 226, ("en", 390): 175, ("km", 390): 225}[(lang, W)]
+        bottom = {("en", 1280): 116, ("km", 1280): 126, ("en", 390): 140, ("km", 390): 160}[(lang, W)] if note else 62
+        return {"H": 800 if W == 1280 else 844, "top": top, "bottom": bottom}
+    jobs = [dict({"file": files[STATES[sid][2]], "m": STATES[sid][1], "W": W, "now": "2026-11-29T12:00:00Z" if STATES[sid][3] == "before" else UNTIL}, **bands(sid, lang, W)) for _, _, sid, lang, W, _ in plan]
     drawn = _render(jobs)
     out = []
     body0 = re.search(r"<body>([\s\S]*)</body>", html).group(1)
     for (f, title, sid, lang, W, dark), d in zip(plan, drawn):
         body = body0
         body = body.replace('<figure class="scene" id="scene">', '<figure class="scene" id="scene">' + d["svg"], 1)
+        hh = re.search(r'height="(\d+)"', d["svg"]).group(1)
+        assert body.count('<section class="forest-first" id="first">') == 1, "the site's first-screen section moved"
+        body = body.replace('<section class="forest-first" id="first">', '<section class="forest-first" id="first" style="height:%spx">' % hh, 1)
         body = re.sub(r"<noscript>[\s\S]*?</noscript>", "", body)
         body = body.replace('<p class="sr" id="facts"></p>', '<p class="sr" id="facts">%s</p>' % d[lang], 1)
         if d["sample"]:
