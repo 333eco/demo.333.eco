@@ -92,7 +92,8 @@ DT = {
   # ── NEW: answering ──
   "claim_h": "Link with {0}?", "claim_parent": "{0} says they're your parent.",
   "claim_true": "Say yes only if it's true. Either of you can end the link at any time.",
-  "claim_see": "They'll see your B:address too: never your email, phone or name.",
+  "claim_see": "They'll see your B:address, which opens your page on 333.eco if you show one there. Never your email or phone.",
+  "b_wait": "You said yes: {0} is your parent. The link is made once they say yes too.", "take_back": "Take it back",
   "k_parent": "{0} is your parent", "k_child": "you are the parent of {0}", "k_witness": "{0} is the parent of {1}", "k_end": "you are ending your link with {0}",
   "c_lede": "Your passkey shows a person, not a program, is doing this. Nothing is made public: the link is kept privately at login.333.eco, for the people in it.",
   # ── NEW: completing ──
@@ -100,6 +101,7 @@ DT = {
   "a_asked": "Someone entered your code to link with you.", "a_made": "A family link was made with your account.",
   "a_conf": "Someone confirmed one of your family links.", "a_ended": "A family link with your account was ended.",
   "when1": "Nov 29, 2026, 2:05 PM", "when2": "Nov 29, 2026, 2:09 PM",  # bell.js when(): en-US, month short
+  "when_c": "Nov 29, 2026, 2:31 PM", "when_e": "Nov 29, 2026, 3:40 PM",
   "your_child": "Your child", "your_parent": "Your parent", "linked_on": "{0} · linked Nov 29, 2026",
   "can_confirm": "A relative of either of you, or the keeper of a household you share, can confirm this link too.",
   "get_wcode": "Get a code for them", "end": "End this link",
@@ -169,13 +171,15 @@ DT = {
   "code_never": "យើងមិនដែលផ្ញើលេខកូដនេះទេ ហើយយើងមិនដែលរកមនុស្សណាម្នាក់តាមអ៊ីមែល ឬលេខទូរសព្ទទេ។",
   "claim_h": "ភ្ជាប់ជាមួយ {0} ឬ?", "claim_parent": "{0} និយាយថា ពួកគេជាឪពុកម្ដាយរបស់អ្នក។",
   "claim_true": "សូមយល់ព្រម តែបើវាជាការពិត។ អ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ អាចបញ្ចប់ការភ្ជាប់បានគ្រប់ពេល។",
-  "claim_see": "ពួកគេនឹងឃើញ B:address របស់អ្នកដែរ៖ មិនដែលឃើញអ៊ីមែល លេខទូរសព្ទ ឬឈ្មោះរបស់អ្នកទេ។",
+  "claim_see": "ពួកគេនឹងឃើញ B:address របស់អ្នក ដែលបើកទំព័ររបស់អ្នកនៅលើ 333.eco បើអ្នកបង្ហាញទំព័រមួយនៅទីនោះ។ មិនដែលឃើញអ៊ីមែល ឬលេខទូរសព្ទរបស់អ្នកទេ។",
+  "b_wait": "អ្នកបានយល់ព្រម៖ {0} ជាឪពុកម្ដាយរបស់អ្នក។ ការភ្ជាប់នឹងត្រូវបានធ្វើ នៅពេលពួកគេយល់ព្រមដែរ។", "take_back": "ដកវាវិញ",
   "k_parent": "{0} ជាឪពុកម្ដាយរបស់អ្នក", "k_child": "អ្នកជាឪពុកម្ដាយរបស់ {0}", "k_witness": "{0} ជាឪពុកម្ដាយរបស់ {1}", "k_end": "អ្នកកំពុងបញ្ចប់ការភ្ជាប់របស់អ្នកជាមួយ {0}",
   "c_lede": "សោសម្ងាត់របស់អ្នកបង្ហាញថាមនុស្សម្នាក់ មិនមែនកម្មវិធីទេ ដែលកំពុងធ្វើរឿងនេះ។ គ្មានអ្វីត្រូវបានផ្សព្វផ្សាយជាសាធារណៈទេ៖ ការភ្ជាប់ត្រូវបានរក្សាទុកជាឯកជននៅ login.333.eco សម្រាប់តែមនុស្សនៅក្នុងវា។",
   "said_yes": "{0} បានបញ្ចូលលេខកូដរបស់អ្នក ហើយបានយល់ព្រម៖ អ្នកជាឪពុកម្ដាយរបស់គេ។", "link_q": "ភ្ជាប់ជាមួយពួកគេឬ?",
   "a_asked": "មាននរណាម្នាក់បានបញ្ចូលលេខកូដរបស់អ្នក ដើម្បីភ្ជាប់ជាមួយអ្នក។", "a_made": "ការភ្ជាប់គ្រួសារមួយត្រូវបានធ្វើជាមួយគណនីរបស់អ្នក។",
   "a_conf": "មាននរណាម្នាក់បានបញ្ជាក់ការភ្ជាប់គ្រួសារមួយរបស់អ្នក។", "a_ended": "ការភ្ជាប់គ្រួសារមួយជាមួយគណនីរបស់អ្នកត្រូវបានបញ្ចប់។",
   "when1": "29 វិច្ឆិកា 2026, 14:05", "when2": "29 វិច្ឆិកា 2026, 14:09",
+  "when_c": "29 វិច្ឆិកា 2026, 14:31", "when_e": "29 វិច្ឆិកា 2026, 15:40",
   "your_child": "កូនរបស់អ្នក", "your_parent": "ឪពុកម្ដាយរបស់អ្នក", "linked_on": "{0} · ភ្ជាប់នៅ 29 វិច្ឆិកា 2026",
   "can_confirm": "សាច់ញាតិរបស់អ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ ឬអ្នករក្សាគ្រួសារដែលអ្នកទាំងពីររួមគ្នា ក៏អាចបញ្ជាក់ការភ្ជាប់នេះដែរ។",
   "get_wcode": "យកលេខកូដសម្រាប់ពួកគេ", "end": "បញ្ចប់ការភ្ជាប់នេះ",
@@ -369,19 +373,38 @@ def N7(t, d):    # B's press: a new Confirm kind, with the other party's B:addre
     return _press(d, _(d, "k_parent", addr(A)))
 
 
+def N7b(t, d):   # B, after pressing: what IS (B said yes; it is made at A's yes), no clock, and B may take it back
+    return (_head(d) + card('<p class="n-p" style="margin:0">%s</p>%s' % (_(d, "b_wait", addr(A)), btn(d["take_back"], True))) +
+            _add(d).replace('class="card"', 'class="card" style="margin-top:12px"', 1) + _enter(d))
+
+
 def N8(t, d):    # A: the bell's dot, and B's yes waiting on A's page (A presses second)
     return (_head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "said_yes", addr(B)), d["link_q"], btn(d["yes"], key=True), btn(d["no"], True))) +
             _add(d).replace('class="card"', 'class="card" style="margin-top:12px"', 1) + _enter(d))
 
 
 def N8s(t, d):   # A: the bell's sheet (public/bell.js), the alert in its own words, newest first
-    return (N8(t, d) + '<div class="scrim"></div><div class="n-sheet"><div class="grab"></div><div class="top"><h2>%s</h2><span class="clr">%s</span></div>'
-            '<div class="n-item"><div class="t">%s</div><div class="s">%s</div></div></div>' % (d["bell_h"], d["bell_clear"], d["a_asked"], d["when1"]))
+    return N8(t, d) + _sheet(d, [("a_asked", "when1")])
+
+
+def N8p(t, d):   # A's press
+    return _press(d, _(d, "k_child", addr(B)))
+
+
+def _sheet(d, items):
+    """public/bell.js: Alerts, Clear all, each item its words and its time, newest first."""
+    return ('<div class="scrim"></div><div class="n-sheet"><div class="grab"></div><div class="top"><h2>%s</h2><span class="clr">%s</span></div>%s</div>'
+            % (d["bell_h"], d["bell_clear"], "".join('<div class="n-item"><div class="t">%s</div><div class="s">%s</div></div>' % (d[k], d[w]) for k, w in items)))
 
 
 def N9(t, d):    # made: the link on A's page; what can happen next said once, nothing drawn missing
     body = '<p class="n-p">%s</p>%s%s' % (d["can_confirm"], btn(d["get_wcode"], True), btn(d["end"], True))
     return _head(d) + sh(d["links_h"]) + _link(d, B, d["your_child"], body).replace(' style="margin-top:12px"', "", 1) + _add(d).replace('class="card"', 'class="card" style="margin-top:12px"', 1) + _enter(d)
+
+
+def N9b(t, d):   # made, B's view
+    body = '<p class="n-p">%s</p>%s%s' % (d["can_confirm"], btn(d["get_wcode"], True), btn(d["end"], True))
+    return _head(d) + sh(d["links_h"]) + _link(d, A, d["your_parent"], body).replace(' style="margin-top:12px"', "", 1) + _add(d).replace('class="card"', 'class="card" style="margin-top:12px"', 1) + _enter(d)
 
 
 def N10(t, d):   # the code for a relative or a shared household's keeper to confirm the link
@@ -419,6 +442,10 @@ def N15(t, d):   # ending a link: the consequence said once, before the press
             card('<p class="n-p" style="margin:0">%s</p><p class="n-p">%s</p>%s%s' % (d["end_p"], d["end_last"], btn(d["end_go"], key=True), btn(d["cancel"], True))))
 
 
+def N15p(t, d):  # the press that ends a link
+    return _press(d, _(d, "k_end", addr(B)))
+
+
 def N16(t, d):   # History: the link's rows beside a log-in (each person's own history keeps a row)
     km = d is DT["km"]   # the times as login's History writes them (Intl, timeStyle short): 12-hour in English, 24-hour in Khmer
     rows = [(_(d, "h_ended", addr(B)), _(d, "h_when", "15:40" if km else "3:40 PM")),
@@ -427,6 +454,10 @@ def N16(t, d):   # History: the link's rows beside a log-in (each person's own h
             (d["h_login"], _(d, "h_when", "14:03" if km else "2:03 PM"))]
     return ('<h1 class="n-h1">%s</h1>' % d["hist_h"] +
             card("".join('<div class="n-row"><div class="t">%s</div><div class="s">%s</div></div>' % r for r in rows)))
+
+
+def N16s(t, d):  # B's bell later that day, newest first (opening the sheet is seeing: no dot); B's page holds no link now
+    return N1(t, d) + _sheet(d, [("a_ended", "when_e"), ("a_conf", "when_c"), ("a_made", "when2")])
 
 
 def N17(t, d):   # a code that doesn't work: a toast; the field stays for another try
@@ -457,24 +488,29 @@ SCREENS = [  # (id, page, title, render(t, d))
     ("N5", "kinship", "B, logged in, enters the code", N5),
     ("N6", "kinship", "B sees A's claim and A's B:address, and answers", N6),
     ("N7", "kinship", "B's press: sign.333.eco's Confirm page, a new kind with the other's B:address", N7),
+    ("N7b", "kinship", "B, after pressing: what is, said once (made at A's yes), no clock; Take it back", N7b),
     ("N8", "kinship", "A: the bell's dot, and B's yes on A's page (A presses second)", N8),
-    ("N8s", "kinship", "A: the bell's sheet, the alert in its own words", N8s),
+    ("N8s", "kinship", "A: the bell's sheet, the alert in its own words (opening it is seeing: no dot)", N8s),
+    ("N8p", "kinship", "A's press", N8p),
     ("N9", "kinship", "Made: the link on A's page, what can happen next said once (nothing drawn missing)", N9),
+    ("N9b", "kinship", "Made: the same link on B's page (Your parent)", N9b),
     ("N10", "kinship", "A: the code for a relative, or a shared household's keeper, to confirm the link", N10),
     ("N11", "kinship", "W, a relative, sees the link; that W's B:address is kept with it is said before the press", N11),
     ("N12", "kinship", "W's press", N12),
     ("N13", "kinship", "Confirmed: who confirmed it, the one lay sentence, Download your links", N13),
     ("N14", "kinship", "An app asks at log-in: the new line beside the live ones (presence only)", N14),
     ("N15", "kinship", "Ending a link: the consequence said once, before the press", N15),
+    ("N15p", "kinship", "The press that ends a link", N15p),
     ("N16", "kinship", "History: the link's rows beside a log-in", N16),
+    ("N16s", "kinship", "B's bell later: made, confirmed, ended, newest first", N16s),
     ("N17", "kinship", "Refused: a code that doesn't work (a toast; the field stays)", N17),
     ("N18", "kinship", "Every refusal line, each as its toast, with the step it arrives at", N18),
 ]
 PUBLIC = set()   # a logged-in person's own pages: no page share button (Default 8: auth-gated pages get none)
 IDS = {s[0] for s in SCREENS}
-PRESS = {"N7", "N12"}       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
+PRESS = {"N7", "N8p", "N12", "N15p"}       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
 CONSENT = {"N14"}           # a log-in flow: login's shell with no nav and no bell
-DOT = {"N8", "N8s"}         # an alert just arrived: the bell's DOT, never a number
+DOT = {"N8"}                # an alert just arrived: the bell's DOT, never a number (an open sheet is seen: no dot)
 CODE_LIFE = {"N4", "N10", "N17", "N18"}   # the only boards that may state a time: a code's own life, stated once
 NAV_ON = 4                  # Family
 
@@ -592,7 +628,23 @@ def check(sid, html):
     return text
 
 
+FRAME = {"bell", "logout", "nav", "foot", "founder", "legal", "theme", "sfoot"}   # drawn by page() on every board
+
+
+def coverage():
+    """Every word in DT is drawn on some board, in both languages: a word no board shows is never checked and never reviewed."""
+    for lang in ("en", "km"):
+        d = DT[lang]
+        text = " ".join(_text(f(None, d)) for _i, _p, _n, f in SCREENS)
+        for k, v in d.items():
+            if k in FRAME:
+                continue
+            seg = max((x.strip() for x in re.split(r"\{\d\}", v)), key=len)
+            assert seg in text, "%s: the %s word %r (%s) is on no board" % (k, lang, seg[:40], k)
+
+
 def selftest():
+    coverage()
     """Every rule must catch a planted breach (a check that has only ever passed is untested)."""
     plants = ["a relative can vouch for you", "your sibling B:4HNR-7WQ2-KD8M", "an adoptive parent", "1 of 2 confirmed", "3 relatives",
               "write to dara@example.com", "B:4HNR-7WQ2-KD8N", "kinship verified", "sign in to link", "your family tree"]

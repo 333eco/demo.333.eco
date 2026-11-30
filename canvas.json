@@ -3529,12 +3529,30 @@
    "y": 2676
   },
   {
+   "file": "N7b.html",
+   "page": "kinship",
+   "title": "N7b · B, after pressing: what is, said once (made at A's yes), no clock; Take it back, English",
+   "w": 390,
+   "h": 930,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "N7bKm.html",
+   "page": "kinship",
+   "title": "N7b · B, after pressing: what is, said once (made at A's yes), no clock; Take it back, Khmer",
+   "w": 390,
+   "h": 1081,
+   "x": 3760,
+   "y": 2676
+  },
+  {
    "file": "N8.html",
    "page": "kinship",
    "title": "N8 · A: the bell's dot, and B's yes on A's page (A presses second), English",
    "w": 390,
    "h": 1013,
-   "x": 3760,
+   "x": 4230,
    "y": 0
   },
   {
@@ -3543,25 +3561,43 @@
    "title": "N8 · A: the bell's dot, and B's yes on A's page (A presses second), Khmer",
    "w": 390,
    "h": 1157,
-   "x": 3760,
+   "x": 4230,
    "y": 2676
   },
   {
    "file": "N8s.html",
    "page": "kinship",
-   "title": "N8s · A: the bell's sheet, the alert in its own words, English",
+   "title": "N8s · A: the bell's sheet, the alert in its own words (opening it is seeing: no dot), English",
    "w": 390,
    "h": 1013,
-   "x": 4230,
+   "x": 4700,
    "y": 0
   },
   {
    "file": "N8sKm.html",
    "page": "kinship",
-   "title": "N8s · A: the bell's sheet, the alert in its own words, Khmer",
+   "title": "N8s · A: the bell's sheet, the alert in its own words (opening it is seeing: no dot), Khmer",
    "w": 390,
    "h": 1157,
-   "x": 4230,
+   "x": 4700,
+   "y": 2676
+  },
+  {
+   "file": "N8p.html",
+   "page": "kinship",
+   "title": "N8p · A's press, English",
+   "w": 390,
+   "h": 844,
+   "x": 5170,
+   "y": 0
+  },
+  {
+   "file": "N8pKm.html",
+   "page": "kinship",
+   "title": "N8p · A's press, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 5170,
    "y": 2676
   },
   {
@@ -3570,7 +3606,7 @@
    "title": "N9 · Made: the link on A's page, what can happen next said once (nothing drawn missing), English",
    "w": 390,
    "h": 1084,
-   "x": 4700,
+   "x": 5640,
    "y": 0
   },
   {
@@ -3579,7 +3615,25 @@
    "title": "N9 · Made: the link on A's page, what can happen next said once (nothing drawn missing), Khmer",
    "w": 390,
    "h": 1233,
-   "x": 4700,
+   "x": 5640,
+   "y": 2676
+  },
+  {
+   "file": "N9b.html",
+   "page": "kinship",
+   "title": "N9b · Made: the same link on B's page (Your parent), English",
+   "w": 390,
+   "h": 1084,
+   "x": 6110,
+   "y": 0
+  },
+  {
+   "file": "N9bKm.html",
+   "page": "kinship",
+   "title": "N9b · Made: the same link on B's page (Your parent), Khmer",
+   "w": 390,
+   "h": 1233,
+   "x": 6110,
    "y": 2676
   },
   {
@@ -3588,7 +3642,7 @@
    "title": "N10 · A: the code for a relative, or a shared household's keeper, to confirm the link, English",
    "w": 390,
    "h": 844,
-   "x": 5170,
+   "x": 6580,
    "y": 0
   },
   {
@@ -3597,7 +3651,7 @@
    "title": "N10 · A: the code for a relative, or a shared household's keeper, to confirm the link, Khmer",
    "w": 390,
    "h": 869,
-   "x": 5170,
+   "x": 6580,
    "y": 2676
   },
   {
@@ -3606,7 +3660,7 @@
    "title": "N11 · W, a relative, sees the link; that W's B:address is kept with it is said before the press, English",
    "w": 390,
    "h": 844,
-   "x": 5640,
+   "x": 7050,
    "y": 0
   },
   {
@@ -3615,7 +3669,7 @@
    "title": "N11 · W, a relative, sees the link; that W's B:address is kept with it is said before the press, Khmer",
    "w": 390,
    "h": 869,
-   "x": 5640,
+   "x": 7050,
    "y": 2676
   },
   {
@@ -3624,7 +3678,7 @@
    "title": "N12 · W's press, English",
    "w": 390,
    "h": 844,
-   "x": 6110,
+   "x": 7520,
    "y": 0
   },
   {
@@ -3633,7 +3687,7 @@
    "title": "N12 · W's press, Khmer",
    "w": 390,
    "h": 869,
-   "x": 6110,
+   "x": 7520,
    "y": 2676
   },
   {
@@ -3642,7 +3696,7 @@
    "title": "N13 · Confirmed: who confirmed it, the one lay sentence, Download your links, English",
    "w": 390,
    "h": 1117,
-   "x": 6580,
+   "x": 7990,
    "y": 0
   },
   {
@@ -3651,7 +3705,7 @@
    "title": "N13 · Confirmed: who confirmed it, the one lay sentence, Download your links, Khmer",
    "w": 390,
    "h": 1261,
-   "x": 6580,
+   "x": 7990,
    "y": 2676
   },
   {
@@ -3660,7 +3714,7 @@
    "title": "N14 · An app asks at log-in: the new line beside the live ones (presence only), English",
    "w": 390,
    "h": 844,
-   "x": 7050,
+   "x": 8460,
    "y": 0
   },
   {
@@ -3669,7 +3723,7 @@
    "title": "N14 · An app asks at log-in: the new line beside the live ones (presence only), Khmer",
    "w": 390,
    "h": 876,
-   "x": 7050,
+   "x": 8460,
    "y": 2676
   },
   {
@@ -3678,7 +3732,7 @@
    "title": "N15 · Ending a link: the consequence said once, before the press, English",
    "w": 390,
    "h": 844,
-   "x": 7520,
+   "x": 8930,
    "y": 0
   },
   {
@@ -3687,7 +3741,25 @@
    "title": "N15 · Ending a link: the consequence said once, before the press, Khmer",
    "w": 390,
    "h": 869,
-   "x": 7520,
+   "x": 8930,
+   "y": 2676
+  },
+  {
+   "file": "N15p.html",
+   "page": "kinship",
+   "title": "N15p · The press that ends a link, English",
+   "w": 390,
+   "h": 844,
+   "x": 9400,
+   "y": 0
+  },
+  {
+   "file": "N15pKm.html",
+   "page": "kinship",
+   "title": "N15p · The press that ends a link, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 9400,
    "y": 2676
   },
   {
@@ -3696,7 +3768,7 @@
    "title": "N16 · History: the link's rows beside a log-in, English",
    "w": 390,
    "h": 844,
-   "x": 7990,
+   "x": 9870,
    "y": 0
   },
   {
@@ -3705,7 +3777,25 @@
    "title": "N16 · History: the link's rows beside a log-in, Khmer",
    "w": 390,
    "h": 869,
-   "x": 7990,
+   "x": 9870,
+   "y": 2676
+  },
+  {
+   "file": "N16s.html",
+   "page": "kinship",
+   "title": "N16s · B's bell later: made, confirmed, ended, newest first, English",
+   "w": 390,
+   "h": 1013,
+   "x": 10340,
+   "y": 0
+  },
+  {
+   "file": "N16sKm.html",
+   "page": "kinship",
+   "title": "N16s · B's bell later: made, confirmed, ended, newest first, Khmer",
+   "w": 390,
+   "h": 1180,
+   "x": 10340,
    "y": 2676
   },
   {
@@ -3714,7 +3804,7 @@
    "title": "N17 · Refused: a code that doesn't work (a toast; the field stays), English",
    "w": 390,
    "h": 844,
-   "x": 8460,
+   "x": 10810,
    "y": 0
   },
   {
@@ -3723,7 +3813,7 @@
    "title": "N17 · Refused: a code that doesn't work (a toast; the field stays), Khmer",
    "w": 390,
    "h": 869,
-   "x": 8460,
+   "x": 10810,
    "y": 2676
   },
   {
@@ -3732,7 +3822,7 @@
    "title": "N18 · Every refusal line, each as its toast, with the step it arrives at, English",
    "w": 390,
    "h": 1244,
-   "x": 8930,
+   "x": 11280,
    "y": 0
   },
   {
@@ -3741,7 +3831,7 @@
    "title": "N18 · Every refusal line, each as its toast, with the step it arrives at, Khmer",
    "w": 390,
    "h": 1364,
-   "x": 8930,
+   "x": 11280,
    "y": 2676
   },
   {
