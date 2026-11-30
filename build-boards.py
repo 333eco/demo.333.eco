@@ -26,6 +26,7 @@ import poh_boards as PH
 import bmail_thanks_boards as BT
 import minors_boards as Y
 import kinship_boards as N
+import forest_boards as F
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 390, 844
@@ -1124,7 +1125,7 @@ def main():
     tall_en = max([H] + [int(v) for k, v in hts.items() if not k.endswith("Km.html")])
     tall_km = max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html")])
     boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0}
-    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}]
+    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}]
     rowy = {"en": 0, "km": tall_en + 160}
     for sid, pg, title, render in SCREENS:
         for lang in ("en", "km"):
@@ -1154,6 +1155,17 @@ def main():
             boards.append({"file": f, "page": pg, "title": "%s · %s, %s" % (sid, title, "English" if lang == "en" else "Khmer"),
                            "w": 1280, "h": max(800, int(hts.get(f, 800))), "x": dcol[pg] * (1280 + 120), "y": ydesk + (0 if lang == "en" else tall_desk_en + 160)})
         dcol[pg] += 1
+    # The Forest of Humankind (A763): drawn by humankind.333.eco's own scene.js and page (forest_boards.py), a frame of its own.
+    F.selftest()
+    fx = {"en": 0, "km": 0, "dark": 0, "desk": 0}
+    tall_f = max([H] + [int(v) for k, v in hts.items() if k.startswith("F") and not k.startswith("F1D") and not k.startswith("F6D")])
+    for f, title, html, w in F.boards():
+        io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(html)
+        lane = "desk" if w == 1280 else "dark" if f.endswith("Dark.html") else "km" if f.endswith("Km.html") else "en"
+        y = {"en": 0, "km": tall_f + 160, "dark": 2 * (tall_f + 160), "desk": 3 * (tall_f + 160)}[lane]
+        x = fx[lane] * ((1280 + 120) if w == 1280 else (W + 80))
+        boards.append({"file": f, "page": "forest", "title": title, "w": w, "h": max(844 if w != 1280 else 800, int(hts.get(f, 844))), "x": x, "y": y})
+        fx[lane] += 1
     canvas = {"pages": pages, "artboards": boards, "annotations": [], "launch": {"page": "registry", "view": "canvas"}}
     io.open(os.path.join(HERE, "canvas.json"), "w", encoding="utf-8").write(json.dumps(canvas, ensure_ascii=False, indent=1))
     print("%d artboards written · board.css v=%s" % (len(boards), cssv))
