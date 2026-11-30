@@ -2431,12 +2431,84 @@
    "y": 2676
   },
   {
+   "file": "P19w.html",
+   "page": "poh",
+   "title": "P19w · P19 before the new phone has read this one: buttons off, what to do on the other phone (as built 2026-11-30), English",
+   "w": 390,
+   "h": 844,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "P19wKm.html",
+   "page": "poh",
+   "title": "P19w · P19 before the new phone has read this one: buttons off, what to do on the other phone (as built 2026-11-30), Khmer",
+   "w": 390,
+   "h": 844,
+   "x": 2350,
+   "y": 2676
+  },
+  {
+   "file": "P19p.html",
+   "page": "poh",
+   "title": "P19p · P19 when the new phone asked for one kind only (its PIN key), English",
+   "w": 390,
+   "h": 844,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "P19pKm.html",
+   "page": "poh",
+   "title": "P19p · P19 when the new phone asked for one kind only (its PIN key), Khmer",
+   "w": 390,
+   "h": 844,
+   "x": 2820,
+   "y": 2676
+  },
+  {
+   "file": "P19s.html",
+   "page": "poh",
+   "title": "P19s · The approving press's prompt: it says approve, never sign, English",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "P19sKm.html",
+   "page": "poh",
+   "title": "P19s · The approving press's prompt: it says approve, never sign, Khmer",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 2676
+  },
+  {
+   "file": "P19d.html",
+   "page": "poh",
+   "title": "P19d · Approved: the other phone finishes by itself, English",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "P19dKm.html",
+   "page": "poh",
+   "title": "P19d · Approved: the other phone finishes by itself, Khmer",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 2676
+  },
+  {
    "file": "P2c.html",
    "page": "poh",
    "title": "P2c · Adding a phone with a passkey made after a text-message recovery: the waiting period (three days, login's linking pattern, ruled 2026-11-29), English",
    "w": 390,
    "h": 844,
-   "x": 2350,
+   "x": 4230,
    "y": 0
   },
   {
@@ -2445,7 +2517,7 @@
    "title": "P2c · Adding a phone with a passkey made after a text-message recovery: the waiting period (three days, login's linking pattern, ruled 2026-11-29), Khmer",
    "w": 390,
    "h": 893,
-   "x": 2350,
+   "x": 4230,
    "y": 2676
   },
   {
@@ -2454,7 +2526,7 @@
    "title": "P3 · Making the two keys, under the phone's own fingerprint prompt (drawn; its title is ours), English",
    "w": 390,
    "h": 844,
-   "x": 2820,
+   "x": 4700,
    "y": 0
   },
   {
@@ -2463,7 +2535,7 @@
    "title": "P3 · Making the two keys, under the phone's own fingerprint prompt (drawn; its title is ours), Khmer",
    "w": 390,
    "h": 893,
-   "x": 2820,
+   "x": 4700,
    "y": 2676
   },
   {
@@ -2472,7 +2544,7 @@
    "title": "P4 · This phone is added: what sign.333.eco read from its proof, English",
    "w": 390,
    "h": 844,
-   "x": 3290,
+   "x": 5170,
    "y": 0
   },
   {
@@ -2481,7 +2553,7 @@
    "title": "P4 · This phone is added: what sign.333.eco read from its proof, Khmer",
    "w": 390,
    "h": 904,
-   "x": 3290,
+   "x": 5170,
    "y": 2676
   },
   {
@@ -2490,7 +2562,7 @@
    "title": "P4b · A phone with a PIN but no strong fingerprint or face: added with the PIN key alone, English",
    "w": 390,
    "h": 844,
-   "x": 3760,
+   "x": 5640,
    "y": 0
   },
   {
@@ -2499,7 +2571,7 @@
    "title": "P4b · A phone with a PIN but no strong fingerprint or face: added with the PIN key alone, Khmer",
    "w": 390,
    "h": 893,
-   "x": 3760,
+   "x": 5640,
    "y": 2676
   },
   {
@@ -2508,7 +2580,7 @@
    "title": "P5 · Home, English",
    "w": 390,
    "h": 844,
-   "x": 4230,
+   "x": 6110,
    "y": 0
   },
   {
@@ -2517,7 +2589,7 @@
    "title": "P5 · Home, Khmer",
    "w": 390,
    "h": 893,
-   "x": 4230,
+   "x": 6110,
    "y": 2676
   },
   {
@@ -2526,7 +2598,7 @@
    "title": "P6 · A press asked on this phone: the exact words, English",
    "w": 390,
    "h": 844,
-   "x": 4700,
+   "x": 6580,
    "y": 0
   },
   {
@@ -2535,7 +2607,7 @@
    "title": "P6 · A press asked on this phone: the exact words, Khmer",
    "w": 390,
    "h": 893,
-   "x": 4700,
+   "x": 6580,
    "y": 2676
   },
   {
@@ -2544,7 +2616,7 @@
    "title": "P6b · The same, after the person cancels the prompt (a toast), English",
    "w": 390,
    "h": 844,
-   "x": 5170,
+   "x": 7050,
    "y": 0
   },
   {
@@ -2553,7 +2625,7 @@
    "title": "P6b · The same, after the person cancels the prompt (a toast), Khmer",
    "w": 390,
    "h": 893,
-   "x": 5170,
+   "x": 7050,
    "y": 2676
   },
   {
@@ -2562,7 +2634,7 @@
    "title": "P7 · The phone's own fingerprint prompt over the words (drawn; its words are ours), English",
    "w": 390,
    "h": 844,
-   "x": 5640,
+   "x": 7520,
    "y": 0
   },
   {
@@ -2571,7 +2643,7 @@
    "title": "P7 · The phone's own fingerprint prompt over the words (drawn; its words are ours), Khmer",
    "w": 390,
    "h": 893,
-   "x": 5640,
+   "x": 7520,
    "y": 2676
   },
   {
@@ -2580,7 +2652,7 @@
    "title": "P7p · The press with the PIN key: the phone's own PIN screen (drawn; its words are ours), English",
    "w": 390,
    "h": 844,
-   "x": 6110,
+   "x": 7990,
    "y": 0
   },
   {
@@ -2589,7 +2661,7 @@
    "title": "P7p · The press with the PIN key: the phone's own PIN screen (drawn; its words are ours), Khmer",
    "w": 390,
    "h": 893,
-   "x": 6110,
+   "x": 7990,
    "y": 2676
   },
   {
@@ -2598,7 +2670,7 @@
    "title": "P8 · Signed: which key pressed (the PIN key's reads Pressed with your PIN key), English",
    "w": 390,
    "h": 844,
-   "x": 6580,
+   "x": 8460,
    "y": 0
   },
   {
@@ -2607,7 +2679,7 @@
    "title": "P8 · Signed: which key pressed (the PIN key's reads Pressed with your PIN key), Khmer",
    "w": 390,
    "h": 893,
-   "x": 6580,
+   "x": 8460,
    "y": 2676
   },
   {
@@ -2616,7 +2688,7 @@
    "title": "P9 · Another screen asks: scan its code (with Bluetooth nearness), English",
    "w": 390,
    "h": 844,
-   "x": 7050,
+   "x": 8930,
    "y": 0
   },
   {
@@ -2625,7 +2697,7 @@
    "title": "P9 · Another screen asks: scan its code (with Bluetooth nearness), Khmer",
    "w": 390,
    "h": 893,
-   "x": 7050,
+   "x": 8930,
    "y": 2676
   },
   {
@@ -2634,7 +2706,7 @@
    "title": "P10 · The other screen's words, opened on this phone, English",
    "w": 390,
    "h": 844,
-   "x": 7520,
+   "x": 9400,
    "y": 0
   },
   {
@@ -2643,7 +2715,7 @@
    "title": "P10 · The other screen's words, opened on this phone, Khmer",
    "w": 390,
    "h": 893,
-   "x": 7520,
+   "x": 9400,
    "y": 2676
   },
   {
@@ -2652,7 +2724,7 @@
    "title": "P9w · Another screen asks (F2 v0): the computer's page shows the code, then Find my phone, English",
    "w": 390,
    "h": 844,
-   "x": 7990,
+   "x": 9870,
    "y": 0
   },
   {
@@ -2661,7 +2733,7 @@
    "title": "P9w · Another screen asks (F2 v0): the computer's page shows the code, then Find my phone, Khmer",
    "w": 390,
    "h": 893,
-   "x": 7990,
+   "x": 9870,
    "y": 2676
   },
   {
@@ -2670,7 +2742,7 @@
    "title": "P9x · The computer's browser lists the phone, with no name (drawn; its words are the browser's), English",
    "w": 390,
    "h": 844,
-   "x": 8460,
+   "x": 10340,
    "y": 0
   },
   {
@@ -2679,7 +2751,7 @@
    "title": "P9x · The computer's browser lists the phone, with no name (drawn; its words are the browser's), Khmer",
    "w": 390,
    "h": 893,
-   "x": 8460,
+   "x": 10340,
    "y": 2676
   },
   {
@@ -2688,7 +2760,7 @@
    "title": "P11 · When this phone isn't near the screen that asked, English",
    "w": 390,
    "h": 844,
-   "x": 8930,
+   "x": 10810,
    "y": 0
   },
   {
@@ -2697,7 +2769,7 @@
    "title": "P11 · When this phone isn't near the screen that asked, Khmer",
    "w": 390,
    "h": 893,
-   "x": 8930,
+   "x": 10810,
    "y": 2676
   },
   {
@@ -2706,7 +2778,7 @@
    "title": "P12 · A website asks for a passkey from a phone's chip: the phone's own passkey sheet (Android 14+, drawn), English",
    "w": 390,
    "h": 844,
-   "x": 9400,
+   "x": 11280,
    "y": 0
   },
   {
@@ -2715,7 +2787,7 @@
    "title": "P12 · A website asks for a passkey from a phone's chip: the phone's own passkey sheet (Android 14+, drawn), Khmer",
    "w": 390,
    "h": 893,
-   "x": 9400,
+   "x": 11280,
    "y": 2676
   },
   {
@@ -2724,7 +2796,7 @@
    "title": "P12b · When a website asks the app to MAKE a passkey: what the website receives, said first, English",
    "w": 390,
    "h": 971,
-   "x": 9870,
+   "x": 11750,
    "y": 0
   },
   {
@@ -2733,7 +2805,7 @@
    "title": "P12b · When a website asks the app to MAKE a passkey: what the website receives, said first, Khmer",
    "w": 390,
    "h": 1133,
-   "x": 9870,
+   "x": 11750,
    "y": 2676
   },
   {
@@ -2742,7 +2814,7 @@
    "title": "P13 · Through the sheet: the website showed the words, this app can't see them, English",
    "w": 390,
    "h": 844,
-   "x": 10340,
+   "x": 12220,
    "y": 0
   },
   {
@@ -2751,7 +2823,7 @@
    "title": "P13 · Through the sheet: the website showed the words, this app can't see them, Khmer",
    "w": 390,
    "h": 893,
-   "x": 10340,
+   "x": 12220,
    "y": 2676
   },
   {
@@ -2760,7 +2832,7 @@
    "title": "P14 · Your keys, English",
    "w": 390,
    "h": 844,
-   "x": 10810,
+   "x": 12690,
    "y": 0
   },
   {
@@ -2769,7 +2841,7 @@
    "title": "P14 · Your keys, Khmer",
    "w": 390,
    "h": 893,
-   "x": 10810,
+   "x": 12690,
    "y": 2676
   },
   {
@@ -2778,7 +2850,7 @@
    "title": "P15 · When the finger key has ended (a new finger or face was added), English",
    "w": 390,
    "h": 844,
-   "x": 11280,
+   "x": 13160,
    "y": 0
   },
   {
@@ -2787,7 +2859,7 @@
    "title": "P15 · When the finger key has ended (a new finger or face was added), Khmer",
    "w": 390,
    "h": 893,
-   "x": 11280,
+   "x": 13160,
    "y": 2676
   },
   {
@@ -2796,7 +2868,7 @@
    "title": "P16 · Remove this phone, English",
    "w": 390,
    "h": 844,
-   "x": 11750,
+   "x": 13630,
    "y": 0
   },
   {
@@ -2805,7 +2877,7 @@
    "title": "P16 · Remove this phone, Khmer",
    "w": 390,
    "h": 893,
-   "x": 11750,
+   "x": 13630,
    "y": 2676
   },
   {
@@ -2814,7 +2886,7 @@
    "title": "P17 · Settings (language and appearance move here once a phone is added), English",
    "w": 390,
    "h": 844,
-   "x": 12220,
+   "x": 14100,
    "y": 0
   },
   {
@@ -2823,7 +2895,7 @@
    "title": "P17 · Settings (language and appearance move here once a phone is added), Khmer",
    "w": 390,
    "h": 893,
-   "x": 12220,
+   "x": 14100,
    "y": 2676
   },
   {
@@ -2832,7 +2904,7 @@
    "title": "P20 · RETIRED 2026-11-29 (a text-message log-in no longer ends the keys; it never carries the B-PoH layer): after a text-message recovery, this phone needs adding again, English",
    "w": 390,
    "h": 844,
-   "x": 12690,
+   "x": 14570,
    "y": 0
   },
   {
@@ -2841,7 +2913,7 @@
    "title": "P20 · RETIRED 2026-11-29 (a text-message log-in no longer ends the keys; it never carries the B-PoH layer): after a text-message recovery, this phone needs adding again, Khmer",
    "w": 390,
    "h": 893,
-   "x": 12690,
+   "x": 14570,
    "y": 2676
   },
   {
@@ -2850,7 +2922,7 @@
    "title": "P21 · On sign.333.eco, from any device (the phone is gone): the phone on Your passkeys, with Remove and Lost or stolen?, English",
    "w": 390,
    "h": 844,
-   "x": 13160,
+   "x": 15040,
    "y": 0
   },
   {
@@ -2859,7 +2931,7 @@
    "title": "P21 · On sign.333.eco, from any device (the phone is gone): the phone on Your passkeys, with Remove and Lost or stolen?, Khmer",
    "w": 390,
    "h": 893,
-   "x": 13160,
+   "x": 15040,
    "y": 2676
   },
   {
@@ -2868,7 +2940,7 @@
    "title": "P22 · Report a lost or stolen phone: when you last had it, and what becomes public, said once, English",
    "w": 390,
    "h": 844,
-   "x": 13630,
+   "x": 15510,
    "y": 0
   },
   {
@@ -2877,7 +2949,7 @@
    "title": "P22 · Report a lost or stolen phone: when you last had it, and what becomes public, said once, Khmer",
    "w": 390,
    "h": 909,
-   "x": 13630,
+   "x": 15510,
    "y": 2676
   },
   {
@@ -2886,7 +2958,7 @@
    "title": "P23 · Reported: the phone's keys are ended; the public record, English",
    "w": 390,
    "h": 844,
-   "x": 14100,
+   "x": 15980,
    "y": 0
   },
   {
@@ -2895,7 +2967,7 @@
    "title": "P23 · Reported: the phone's keys are ended; the public record, Khmer",
    "w": 390,
    "h": 893,
-   "x": 14100,
+   "x": 15980,
    "y": 2676
   },
   {
@@ -2904,7 +2976,7 @@
    "title": "P18 · When a phone can't be added, English",
    "w": 390,
    "h": 1004,
-   "x": 14570,
+   "x": 16450,
    "y": 0
   },
   {
@@ -2913,7 +2985,7 @@
    "title": "P18 · When a phone can't be added, Khmer",
    "w": 390,
    "h": 1150,
-   "x": 14570,
+   "x": 16450,
    "y": 2676
   },
   {

@@ -51,7 +51,13 @@ DT = {
   "p2_foot": "sign.333.eco · no passwords",
   "p2b_h": "Approve from another phone",
   "p2b_lede": "On a phone you've already added, open B-PoH, tap Scan a code, and scan this code. Keep the two phones together.",
-  "p2b_ch": "Why the phones must be together", "p2b_cp": "The other phone checks by Bluetooth that it is within range of this one, so a code sent from far away can't add a stranger's phone.",
+  "p2b_ch": "Why the phones must be together", "p2b_cp": "The two phones check by Bluetooth that they are within range of each other, so a code sent from far away can't add a stranger's phone.",
+  # Approve from another phone, as BUILT (2026-11-30; the page's and app's words, drawn here so the boards stay their source).
+  "p2b_find": "Find my other phone", "p2b_fine": "Your browser lists the phones in Bluetooth range of this one. Pick the one with no name.",
+  "p2b_near": "Your other phone is within range. Approve on it.",
+  "p19_v_finger": "Make its own finger key, and press for you", "p19_v_pin": "Make its own PIN key, and press for you",
+  "appr_wait": "On the other phone, tap Find my other phone, then choose the phone with no name.", "appr_sys_h": "Approve the other phone",
+  "approved_h": "Approved", "approved_p": "The other phone finishes by itself: it makes its own keys now. It never got this phone's keys.",
   "p2b_alt": "Use your passkey instead",
   "p19_ask": "sign.333.eco asks you to approve:", "p19_f": ("What", "It will"),
   "p19_v": ("Add the phone you just scanned to your account", "Make its own finger key and PIN key, and press for you"),
@@ -185,7 +191,12 @@ DT = {
   "p2_foot": "sign.333.eco · គ្មានពាក្យសម្ងាត់",
   "p2b_h": "អនុម័តពីទូរស័ព្ទមួយទៀត",
   "p2b_lede": "នៅលើទូរស័ព្ទដែលអ្នកបានបន្ថែមរួចហើយ សូមបើក B-PoH ចុច ស្កេនកូដ ហើយស្កេនកូដនេះ។ ទុកទូរស័ព្ទទាំងពីរនៅជាមួយគ្នា។",
-  "p2b_ch": "ហេតុអ្វីទូរស័ព្ទទាំងពីរត្រូវនៅជាមួយគ្នា", "p2b_cp": "ទូរស័ព្ទមួយទៀតពិនិត្យថាវានៅក្នុងចម្ងាយដែលប៊្លូធូសទៅដល់ពីទូរស័ព្ទនេះ ដូច្នេះកូដដែលផ្ញើមកពីទីឆ្ងាយ មិនអាចបន្ថែមទូរស័ព្ទរបស់មនុស្សចម្លែកបានទេ។",
+  "p2b_ch": "ហេតុអ្វីទូរស័ព្ទទាំងពីរត្រូវនៅជាមួយគ្នា", "p2b_cp": "ទូរស័ព្ទទាំងពីរពិនិត្យតាមប៊្លូធូសថាវានៅក្នុងចម្ងាយដែលប៊្លូធូសទៅដល់ពីគ្នា ដូច្នេះកូដដែលផ្ញើមកពីទីឆ្ងាយ មិនអាចបន្ថែមទូរស័ព្ទរបស់មនុស្សចម្លែកបានទេ។",
+  "p2b_find": "រកទូរស័ព្ទមួយទៀតរបស់ខ្ញុំ", "p2b_fine": "កម្មវិធីរុករករបស់អ្នករាយបញ្ជីទូរស័ព្ទដែលនៅក្នុងចម្ងាយប៊្លូធូសរបស់ទូរស័ព្ទនេះ។ សូមជ្រើសរើសទូរស័ព្ទដែលគ្មានឈ្មោះ។",
+  "p2b_near": "ទូរស័ព្ទមួយទៀតរបស់អ្នកនៅក្នុងចម្ងាយ។ សូមអនុម័តនៅលើវា។",
+  "p19_v_finger": "បង្កើតសោម្រាមដៃផ្ទាល់ខ្លួនរបស់វា ហើយចុចសម្រាប់អ្នក", "p19_v_pin": "បង្កើតសោ PIN ផ្ទាល់ខ្លួនរបស់វា ហើយចុចសម្រាប់អ្នក",
+  "appr_wait": "នៅលើទូរស័ព្ទមួយទៀត ចុច រកទូរស័ព្ទមួយទៀតរបស់ខ្ញុំ បន្ទាប់មកជ្រើសរើសទូរស័ព្ទដែលគ្មានឈ្មោះ។", "appr_sys_h": "អនុម័តទូរស័ព្ទមួយទៀត",
+  "approved_h": "បានអនុម័ត", "approved_p": "ទូរស័ព្ទមួយទៀតបញ្ចប់ដោយខ្លួនឯង៖ វាបង្កើតសោផ្ទាល់ខ្លួនរបស់វាឥឡូវនេះ។ វាមិនដែលទទួលបានសោរបស់ទូរស័ព្ទនេះទេ។",
   "p2b_alt": "ប្រើ passkey របស់អ្នកជំនួសវិញ",
   "p19_ask": "sign.333.eco សុំឱ្យអ្នកអនុម័ត៖", "p19_f": ("អ្វី", "វានឹង"),
   "p19_v": ("បន្ថែមទូរស័ព្ទដែលអ្នកទើបតែស្កេន ទៅក្នុងគណនីរបស់អ្នក", "បង្កើតសោម្រាមដៃ និងសោ PIN ផ្ទាល់ខ្លួនរបស់វា ហើយចុចសម្រាប់អ្នក"),
@@ -430,7 +441,7 @@ def P2b(t, d):
     wm = ('<span class="wordmark">Heart<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="%s"/></svg>ank<sup>®</sup></span>' % EMBLEM)
     qr = re.sub(r'width="200" height="200"', 'width="176" height="176"', BQR, count=1)
     page = ('<div class="ph-web"><header>%s</header><h1>%s</h1><p class="lede">%s</p>' % (wm, d["p2b_h"], d["p2b_lede"])
-            + '<div class="ph-qr">%s</div>' % qr + _card(d["p2b_ch"], d["p2b_cp"], "near")
+            + '<div class="ph-qr">%s</div>' % qr + _btn(d["p2b_find"]) + '<p class="fine">%s</p>' % d["p2b_fine"] + _card(d["p2b_ch"], d["p2b_cp"], "near")
             + '<div class="grow"></div>' + _link(d["p2b_alt"]) + _link(d["no"]) + '<footer><span>%s</span></footer></div>' % d["p2_foot"])
     return _sb(d) + _tab(d, d["host"]) + page + _gb()
 
@@ -442,6 +453,32 @@ def P19(t, d):
     inner = ('<div class="ph-from"><span>%s</span>%s</div>' % ("", near) + '<p class="ph-ask">%s</p>' % d["p19_ask"]
              + '<div class="ph-words">%s</div>' % rows + '<p class="fine ph-pub">%s</p>' % d["p19_fine"] + '<div class="grow"></div>' + _press_btns(d))
     return _scr(d, _bar('<span aria-label="%s">%s</span>' % (d["close"], _icon(CLOSE)), "", _brand(d)), inner)
+
+
+def P19w(t, d):
+    """P19 before the new phone has read this one (2026-11-30, as built): no Near chip, the buttons off, and what to do on the other phone."""
+    rows = "".join('<div class="ph-w"><span>%s</span><b>%s</b></div>' % (l, v) for l, v in zip(d["p19_f"], d["p19_v"]))
+    inner = ('<p class="ph-ask">%s</p>' % d["p19_ask"] + '<div class="ph-words">%s</div>' % rows + '<p class="fine ph-pub">%s</p>' % d["p19_fine"]
+             + '<p class="fine">%s</p>' % d["appr_wait"] + '<div class="grow"></div>' + _press_btns(d).replace('<button class="btn', '<button disabled class="btn', 2))
+    return _scr(d, _bar('<span aria-label="%s">%s</span>' % (d["close"], _icon(CLOSE)), "", _brand(d)), inner)
+
+
+def P19p(t, d):
+    """P19 when the new phone's app asked for ONE kind (here its PIN key): the second line says exactly that."""
+    return P19(t, {**d, "p19_v": (d["p19_v"][0], d["p19_v_pin"])})
+
+
+def P19s(t, d):
+    """The approving press's own prompt (drawn; the phone's sheet, our words): it names an APPROVAL, never a signature."""
+    sheet = ('<div class="ph-scrim"></div><div class="ph-sys"><h3>%s</h3><div class="sub">%s</div>%s<div class="ph-touch">%s</div>'
+             '<div class="ph-neg"><span>%s</span></div></div>' % (d["appr_sys_h"], d["p19_v"][0], _fp_icon(), d["touch"], d["cancel"]))
+    return P19(t, d) + sheet  # _scr ends with the gesture bar; an overlay follows it, as P7's does
+
+
+def P19d(t, d):
+    """After an approval: this phone is done; the other one finishes by itself."""
+    inner = '<h1>%s</h1><p class="lede">%s</p>' % (d["approved_h"], d["approved_p"]) + '<div class="grow"></div>' + _btn(d["done"])
+    return _scr(d, _bar("", "", _brand(d)), inner)
 
 
 def P12b(t, d):
@@ -689,6 +726,10 @@ SCREENS = [
     ("P2", "poh", "Add this phone: sign.333.eco in a Custom Tab, an existing press first", P2),
     ("P2b", "poh", "Add this phone from another phone already added: the code to scan, in the Custom Tab", P2b),
     ("P19", "poh", "On the phone already added: approve the phone you just scanned (nearness required)", P19),
+    ("P19w", "poh", "P19 before the new phone has read this one: buttons off, what to do on the other phone (as built 2026-11-30)", P19w),
+    ("P19p", "poh", "P19 when the new phone asked for one kind only (its PIN key)", P19p),
+    ("P19s", "poh", "The approving press's prompt: it says approve, never sign", P19s),
+    ("P19d", "poh", "Approved: the other phone finishes by itself", P19d),
     ("P2c", "poh", "Adding a phone with a passkey made after a text-message recovery: the waiting period (three days, login's linking pattern, ruled 2026-11-29)", P2c),
     ("P3", "poh", "Making the two keys, under the phone's own fingerprint prompt (drawn; its title is ours)", P3),
     ("P4", "poh", "This phone is added: what sign.333.eco read from its proof", P4),
@@ -798,6 +839,7 @@ CSS = """
 .ph-act{margin-top:8px;font-size:14px}
 .ph-li>svg{color:var(--ink-faint);flex:none}
 .btn.ph-danger{color:#b3261e;border-color:color-mix(in oklab,#b3261e 40%,transparent)}
+.btn[disabled]{opacity:.38}  /* P19w: the press buttons are off until the other phone has read this one */
 .dark .btn.ph-danger{color:#f2b8b5}
 .ph-dangerfill{background:#b3261e;color:#fff}
 .ph-own{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:22px 22px 0 0;padding:10px 20px 40px;box-shadow:0 -8px 30px rgba(0,0,0,.18)}

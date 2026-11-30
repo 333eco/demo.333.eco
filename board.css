@@ -341,6 +341,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:10px;bo
 .ph-act{margin-top:8px;font-size:14px}
 .ph-li>svg{color:var(--ink-faint);flex:none}
 .btn.ph-danger{color:#b3261e;border-color:color-mix(in oklab,#b3261e 40%,transparent)}
+.btn[disabled]{opacity:.38}  /* P19w: the press buttons are off until the other phone has read this one */
 .dark .btn.ph-danger{color:#f2b8b5}
 .ph-dangerfill{background:#b3261e;color:#fff}
 .ph-own{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:22px 22px 0 0;padding:10px 20px 40px;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
