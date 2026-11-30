@@ -3907,6 +3907,294 @@
    "y": 2676
   },
   {
+   "file": "N20.html",
+   "page": "kinship",
+   "title": "N20 · R4 · A teen arrives from 333.eco: a parent or guardian who pays (never a standing line on Family), English",
+   "w": 390,
+   "h": 844,
+   "x": 11750,
+   "y": 0
+  },
+  {
+   "file": "N20Km.html",
+   "page": "kinship",
+   "title": "N20 · R4 · A teen arrives from 333.eco: a parent or guardian who pays (never a standing line on Family), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 11750,
+   "y": 2676
+  },
+  {
+   "file": "N21.html",
+   "page": "kinship",
+   "title": "N21 · R4 · The teen's code for a parent or guardian, English",
+   "w": 390,
+   "h": 844,
+   "x": 12220,
+   "y": 0
+  },
+  {
+   "file": "N21Km.html",
+   "page": "kinship",
+   "title": "N21 · R4 · The teen's code for a parent or guardian, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 12220,
+   "y": 2676
+  },
+  {
+   "file": "N22.html",
+   "page": "kinship",
+   "title": "N22 · R4 · The adult entered it: pay for them? (no say over their pages), English",
+   "w": 390,
+   "h": 844,
+   "x": 12690,
+   "y": 0
+  },
+  {
+   "file": "N22Km.html",
+   "page": "kinship",
+   "title": "N22 · R4 · The adult entered it: pay for them? (no say over their pages), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 12690,
+   "y": 2676
+  },
+  {
+   "file": "N23.html",
+   "page": "kinship",
+   "title": "N23 · R4 · The adult's press: you can pay for them, English",
+   "w": 390,
+   "h": 844,
+   "x": 13160,
+   "y": 0
+  },
+  {
+   "file": "N23Km.html",
+   "page": "kinship",
+   "title": "N23 · R4 · The adult's press: you can pay for them, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 13160,
+   "y": 2676
+  },
+  {
+   "file": "N24.html",
+   "page": "kinship",
+   "title": "N24 · R4 · The teen's press: they can pay for you, English",
+   "w": 390,
+   "h": 844,
+   "x": 13630,
+   "y": 0
+  },
+  {
+   "file": "N24Km.html",
+   "page": "kinship",
+   "title": "N24 · R4 · The teen's press: they can pay for you, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 13630,
+   "y": 2676
+  },
+  {
+   "file": "N25.html",
+   "page": "kinship",
+   "title": "N25 · R4 · Made: who can pay for you (the teen's Family), English",
+   "w": 390,
+   "h": 844,
+   "x": 14100,
+   "y": 0
+  },
+  {
+   "file": "N25Km.html",
+   "page": "kinship",
+   "title": "N25 · R4 · Made: who can pay for you (the teen's Family), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 14100,
+   "y": 2676
+  },
+  {
+   "file": "N26.html",
+   "page": "kinship",
+   "title": "N26 · R4 · Made: you can pay for (the adult's Family), English",
+   "w": 390,
+   "h": 844,
+   "x": 14570,
+   "y": 0
+  },
+  {
+   "file": "N26Km.html",
+   "page": "kinship",
+   "title": "N26 · R4 · Made: you can pay for (the adult's Family), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 14570,
+   "y": 2676
+  },
+  {
+   "file": "N27.html",
+   "page": "kinship",
+   "title": "N27 · R4 · The guardian hand-off asks the age with a third answer, Under 13 (never kept as a band), English",
+   "w": 390,
+   "h": 844,
+   "x": 15040,
+   "y": 0
+  },
+  {
+   "file": "N27Km.html",
+   "page": "kinship",
+   "title": "N27 · R4 · The guardian hand-off asks the age with a third answer, Under 13 (never kept as a band), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 15040,
+   "y": 2676
+  },
+  {
+   "file": "N28.html",
+   "page": "kinship",
+   "title": "N28 · R4 · A preteen arrives from 333.eco: a parent or guardian who looks after you, English",
+   "w": 390,
+   "h": 844,
+   "x": 15510,
+   "y": 0
+  },
+  {
+   "file": "N28Km.html",
+   "page": "kinship",
+   "title": "N28 · R4 · A preteen arrives from 333.eco: a parent or guardian who looks after you, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 15510,
+   "y": 2676
+  },
+  {
+   "file": "N29.html",
+   "page": "kinship",
+   "title": "N29 · R4 · The preteen's code, English",
+   "w": 390,
+   "h": 844,
+   "x": 15980,
+   "y": 0
+  },
+  {
+   "file": "N29Km.html",
+   "page": "kinship",
+   "title": "N29 · R4 · The preteen's code, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 15980,
+   "y": 2676
+  },
+  {
+   "file": "N30.html",
+   "page": "kinship",
+   "title": "N30 · R4 · The adult entered it: look after them? (they can't end it alone), English",
+   "w": 390,
+   "h": 844,
+   "x": 16450,
+   "y": 0
+  },
+  {
+   "file": "N30Km.html",
+   "page": "kinship",
+   "title": "N30 · R4 · The adult entered it: look after them? (they can't end it alone), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 16450,
+   "y": 2676
+  },
+  {
+   "file": "N31.html",
+   "page": "kinship",
+   "title": "N31 · R4 · The adult's press: you look after them, English",
+   "w": 390,
+   "h": 844,
+   "x": 16920,
+   "y": 0
+  },
+  {
+   "file": "N31Km.html",
+   "page": "kinship",
+   "title": "N31 · R4 · The adult's press: you look after them, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 16920,
+   "y": 2676
+  },
+  {
+   "file": "N32.html",
+   "page": "kinship",
+   "title": "N32 · R4 · The preteen's press: they look after you, English",
+   "w": 390,
+   "h": 844,
+   "x": 17390,
+   "y": 0
+  },
+  {
+   "file": "N32Km.html",
+   "page": "kinship",
+   "title": "N32 · R4 · The preteen's press: they look after you, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 17390,
+   "y": 2676
+  },
+  {
+   "file": "N33.html",
+   "page": "kinship",
+   "title": "N33 · R4 · Made: who looks after you (the preteen's Family, no End; the conduct address once), English",
+   "w": 390,
+   "h": 844,
+   "x": 17860,
+   "y": 0
+  },
+  {
+   "file": "N33Km.html",
+   "page": "kinship",
+   "title": "N33 · R4 · Made: who looks after you (the preteen's Family, no End; the conduct address once), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 17860,
+   "y": 2676
+  },
+  {
+   "file": "N34.html",
+   "page": "kinship",
+   "title": "N34 · R4 · Made: you look after (the guardian's Family), English",
+   "w": 390,
+   "h": 844,
+   "x": 18330,
+   "y": 0
+  },
+  {
+   "file": "N34Km.html",
+   "page": "kinship",
+   "title": "N34 · R4 · Made: you look after (the guardian's Family), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 18330,
+   "y": 2676
+  },
+  {
+   "file": "N35.html",
+   "page": "kinship",
+   "title": "N35 · R4 · Refusal lines for paying and looking after, each read only by the person it is about, English",
+   "w": 390,
+   "h": 903,
+   "x": 18800,
+   "y": 0
+  },
+  {
+   "file": "N35Km.html",
+   "page": "kinship",
+   "title": "N35 · R4 · Refusal lines for paying and looking after, each read only by the person it is about, Khmer",
+   "w": 390,
+   "h": 998,
+   "x": 18800,
+   "y": 2676
+  },
+  {
    "file": "R1Dark.html",
    "page": "registry",
    "title": "R1 · dark pass, English",

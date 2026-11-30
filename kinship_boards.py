@@ -213,6 +213,70 @@ DT = {
 }
 assert set(DT["en"]) == set(DT["km"]), "the two languages carry different keys: %s" % sorted(set(DT["en"]) ^ set(DT["km"]))
 
+# ── R4 (login SPEC §10.10; drawn 2026-11-30, founder: "go per your recommendation"): a payer for a teen, a guardian for a preteen,
+#    made on Family the same way as a kinship link (the minor gets the code, the adult enters it and presses first, the minor second).
+#    ⛔ Shown only on the hand-off from the app that needs it (333.eco), never a standing line on Family (A757's one-plain-line rule).
+#    The words a preteen is called: "under 13" / "preteen", never "child" or "kid" (the age default). Khmer: our draft.
+DT["en"].update({
+  "pay_h": "A parent or guardian who pays",
+  "pay_p": "They can pay for things for you on HeartBank® apps. Today that means the fee for an @name on 333.eco. Paying gives them no say over your pages, and either of you can end it at any time.",
+  "pay_btn": "Get a code for them",
+  "pay_said": "You asked: someone who can pay for you.",
+  "pay_code_p": "Give it to your parent or guardian, in person or by a way you both trust. They enter it under Family once they've logged in. It works once, within 30 minutes.",
+  "payq_h": "Pay for {0}?", "payq_p": "{0} asks you to be the one who can pay for them.",
+  "payq_fine": "Paying gives you no say over their pages. Either of you can end it at any time.",
+  "k_pay_adult": "you can pay for {0}", "k_pay_minor": "{0} can pay for you",
+  "payer_h": "Who can pay for you", "payee_h": "You can pay for",
+  "guard_age_h": "How old are you?",
+  "guard_age_p": "We ask once. Under 13, a parent or guardian looks after your account; we keep only that they do, never your birthday.",
+  "age_u13": "Under 13",
+  "guard_h": "A parent or guardian who looks after you",
+  "guard_p": "Under 13, a parent or guardian looks after you on HeartBank® apps. Today that means your page on 333.eco: they choose whether it shows and what it shows.",
+  "guard_said": "You asked: someone to look after you.",
+  "guardq_h": "Look after {0}?", "guardq_p": "{0} says they are under 13 and asks you to look after them.",
+  "guardq_fine": "You'll choose whether their page on 333.eco shows and what it shows. They can't end this alone; you can, at any time.",
+  "k_guard_adult": "you look after {0}", "k_guard_minor": "{0} looks after you",
+  "guarded_h": "Who looks after you", "guardian_h": "You look after",
+  "guard_only": "Only they can end this. If it isn't right, tell us at abuse@333.eco.",
+  "r_adult_only": "Paying for someone, or looking after them, is for someone 18 or older.",
+  "r_has_payer": "You already have someone who can pay for you.",
+  "r_has_guardian": "You already have someone who looks after you.",
+  "r_pay_cap": "You already pay for as many people as one person can.",
+  "r_guard_cap": "You already look after as many people as one person can.",
+  "r4_list_h": "Refusal lines: paying and looking after",
+})
+DT["km"].update({
+  "pay_h": "ឪពុកម្ដាយ ឬអាណាព្យាបាលដែលបង់ប្រាក់ឱ្យអ្នក",
+  "pay_p": "ពួកគេអាចបង់ប្រាក់សម្រាប់អ្វីៗឱ្យអ្នកនៅលើកម្មវិធី HeartBank®។ ពេលនេះ មានន័យថាថ្លៃ @name នៅលើ 333.eco។ ការបង់ប្រាក់មិនផ្ដល់ឱ្យពួកគេនូវសិទ្ធិលើទំព័ររបស់អ្នកទេ ហើយអ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ អាចបញ្ចប់វាបានគ្រប់ពេល។",
+  "pay_btn": "យកលេខកូដសម្រាប់ពួកគេ",
+  "pay_said": "អ្នកបានស្នើ៖ មនុស្សម្នាក់ដែលអាចបង់ប្រាក់ឱ្យអ្នក។",
+  "pay_code_p": "ផ្ដល់វាឱ្យឪពុកម្ដាយ ឬអាណាព្យាបាលរបស់អ្នក ដោយផ្ទាល់ ឬតាមមធ្យោបាយដែលអ្នកទាំងពីរទុកចិត្ត។ ពួកគេបញ្ចូលវានៅក្រោម គ្រួសារ បន្ទាប់ពីពួកគេបានចូល។ វាប្រើបានតែម្ដង ក្នុងរយៈពេល ៣០ នាទី។",
+  "payq_h": "បង់ប្រាក់ឱ្យ {0} ឬ?", "payq_p": "{0} សុំឱ្យអ្នកក្លាយជាមនុស្សដែលអាចបង់ប្រាក់ឱ្យពួកគេ។",
+  "payq_fine": "ការបង់ប្រាក់មិនផ្ដល់ឱ្យអ្នកនូវសិទ្ធិលើទំព័ររបស់ពួកគេទេ។ អ្នកណាម្នាក់ក្នុងចំណោមអ្នកទាំងពីរ អាចបញ្ចប់វាបានគ្រប់ពេល។",
+  "k_pay_adult": "អ្នកអាចបង់ប្រាក់ឱ្យ {0}", "k_pay_minor": "{0} អាចបង់ប្រាក់ឱ្យអ្នក",
+  "payer_h": "អ្នកដែលអាចបង់ប្រាក់ឱ្យអ្នក", "payee_h": "អ្នកអាចបង់ប្រាក់ឱ្យ",
+  "guard_age_h": "តើអ្នកមានអាយុប៉ុន្មាន?",
+  "guard_age_p": "យើងសួរតែម្ដង។ ក្រោមអាយុ ១៣ ឆ្នាំ ឪពុកម្ដាយ ឬអាណាព្យាបាលមើលថែគណនីរបស់អ្នក។ យើងរក្សាទុកតែការពិតនោះ មិនដែលរក្សាថ្ងៃខែឆ្នាំកំណើតរបស់អ្នកទេ។",
+  "age_u13": "ក្រោម ១៣ ឆ្នាំ",
+  "guard_h": "ឪពុកម្ដាយ ឬអាណាព្យាបាលដែលមើលថែអ្នក",
+  "guard_p": "ក្រោមអាយុ ១៣ ឆ្នាំ ឪពុកម្ដាយ ឬអាណាព្យាបាលមើលថែអ្នកនៅលើកម្មវិធី HeartBank®។ ពេលនេះ មានន័យថាទំព័ររបស់អ្នកនៅលើ 333.eco៖ ពួកគេជ្រើសរើសថាតើវាបង្ហាញឬអត់ និងអ្វីដែលវាបង្ហាញ។",
+  "guard_said": "អ្នកបានស្នើ៖ មនុស្សម្នាក់ដើម្បីមើលថែអ្នក។",
+  "guardq_h": "មើលថែ {0} ឬ?", "guardq_p": "{0} និយាយថា ពួកគេមានអាយុក្រោម ១៣ ឆ្នាំ ហើយសុំឱ្យអ្នកមើលថែពួកគេ។",
+  "guardq_fine": "អ្នកនឹងជ្រើសរើសថាតើទំព័ររបស់ពួកគេនៅលើ 333.eco បង្ហាញឬអត់ និងអ្វីដែលវាបង្ហាញ។ ពួកគេមិនអាចបញ្ចប់ការនេះតែម្នាក់ឯងបានទេ ប៉ុន្តែអ្នកអាចបញ្ចប់បានគ្រប់ពេល។",
+  "k_guard_adult": "អ្នកមើលថែ {0}", "k_guard_minor": "{0} មើលថែអ្នក",
+  "guarded_h": "អ្នកដែលមើលថែអ្នក", "guardian_h": "អ្នកមើលថែ",
+  "guard_only": "មានតែពួកគេទេដែលអាចបញ្ចប់ការនេះ។ បើវាមិនត្រឹមត្រូវ សូមប្រាប់យើងតាម abuse@333.eco។",
+  "r_adult_only": "ការបង់ប្រាក់ឱ្យនរណាម្នាក់ ឬការមើលថែពួកគេ គឺសម្រាប់មនុស្សអាយុ ១៨ ឆ្នាំ ឬលើសពីនេះ។",
+  "r_has_payer": "អ្នកមានមនុស្សម្នាក់ដែលអាចបង់ប្រាក់ឱ្យអ្នករួចហើយ។",
+  "r_has_guardian": "អ្នកមានមនុស្សម្នាក់ដែលមើលថែអ្នករួចហើយ។",
+  "r_pay_cap": "អ្នកបង់ប្រាក់ឱ្យមនុស្សច្រើនបំផុតតាមដែលមនុស្សម្នាក់អាចធ្វើបានរួចហើយ។",
+  "r_guard_cap": "អ្នកមើលថែមនុស្សច្រើនបំផុតតាមដែលមនុស្សម្នាក់អាចធ្វើបានរួចហើយ។",
+  "r4_list_h": "បន្ទាត់បដិសេធ៖ ការបង់ប្រាក់ និងការមើលថែ",
+})
+assert set(DT["en"]) == set(DT["km"]), "R4: the two languages carry different keys"
+TEEN, KID = "B:5QPH-8TWR-2K6S", "B:9MXD-4FJ7-NB3Q"   # the same made-up teen and preteen as the A757 drawings (minors_boards.py)
+CODE_T, CODE_K = "T6QH3WN8KD", "P4ZC7RX2MB"
+
 ICONS = {
     "bell": '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>',  # src/ui.ts bellButton
     "key": '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 12h9M19 12v4M16 12v3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',  # src/ui.ts KEY_ICON
@@ -479,6 +543,91 @@ def N18(t, d):   # every refusal line, each as its toast
             "".join('<div class="n-k">%s</div><div class="n-toast">%s</div>' % (WHO_READS[k], d[k]) for k in REFUSALS) + "</div>")
 
 
+# ── R4 boards: the payer (a teen) and the guardian (a preteen) ──────────────────────────────────────────────────────────────────
+def _held(d, h, who, end=True, extra=""):
+    return sh(h) + card('<p class="n-t">%s</p><p class="n-s">%s</p>%s%s' % (addr(who), _(d, "linked_on", "").replace(" · ", "", 1).strip(), extra, btn(d["end"], True) if end else ""))
+
+
+def N20(t, d):   # the teen arrives from 333.eco's button: the payer card (never a standing line on Family)
+    return _head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s' % (d["pay_h"], d["pay_p"], btn(d["pay_btn"])))
+
+
+def N21(t, d):   # the teen's code for a parent or guardian
+    return ('<h1 class="n-h1">%s</h1>' % d["code_h"] +
+            card('<p class="n-p" style="margin:0">%s</p><p class="n-code">%s</p><p class="n-p">%s</p>%s' % (d["pay_said"], CODE_T, d["pay_code_p"], btn(d["cancel"], True))) +
+            fine(d["code_never"]))
+
+
+def N22(t, d):   # the adult entered it: the ask, and what paying is not
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "payq_h", addr(TEEN)) +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "payq_p", addr(TEEN)), d["payq_fine"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            fine(d["claim_see"]))
+
+
+def N23(t, d):   # the adult's press
+    return _press(d, _(d, "k_pay_adult", addr(TEEN)))
+
+
+def N24(t, d):   # the teen's press
+    return _press(d, _(d, "k_pay_minor", addr(A)))
+
+
+def N25(t, d):   # made: the teen's Family
+    return _head(d) + _held(d, d["payer_h"], A)
+
+
+def N26(t, d):   # made: the adult's Family
+    return _head(d) + _held(d, d["payee_h"], TEEN)
+
+
+def N27(t, d):   # the guardian hand-off asks the age with a third answer; "Under 13" is never kept as a band (§10.9)
+    return ('<h1 class="n-h1">%s</h1>' % d["fam_h"] +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (d["guard_age_h"], d["guard_age_p"], radios(d["age_yes"], d["age_no"], d["age_u13"]), btn(d["cont"]))))
+
+
+def N28(t, d):   # the preteen arrives from 333.eco's button: the guardian card
+    return _head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s' % (d["guard_h"], d["guard_p"], btn(d["pay_btn"])))
+
+
+def N29(t, d):   # the preteen's code
+    return ('<h1 class="n-h1">%s</h1>' % d["code_h"] +
+            card('<p class="n-p" style="margin:0">%s</p><p class="n-code">%s</p><p class="n-p">%s</p>%s' % (d["guard_said"], CODE_K, d["pay_code_p"], btn(d["cancel"], True))) +
+            fine(d["code_never"]))
+
+
+def N30(t, d):   # the adult entered it: the ask, what looking after means, and that the preteen can't end it alone
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "guardq_h", addr(KID)) +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "guardq_p", addr(KID)), d["guardq_fine"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            fine(d["claim_see"]))
+
+
+def N31(t, d):   # the adult's press
+    return _press(d, _(d, "k_guard_adult", addr(KID)))
+
+
+def N32(t, d):   # the preteen's press
+    return _press(d, _(d, "k_guard_minor", addr(A)))
+
+
+def N33(t, d):   # made: the preteen's Family, no End (a preteen never ends it alone), the conduct address said once
+    return _head(d) + _held(d, d["guarded_h"], A, end=False, extra='<p class="n-p">%s</p>' % d["guard_only"])
+
+
+def N34(t, d):   # made: the guardian's Family
+    return _head(d) + _held(d, d["guardian_h"], KID)
+
+
+R4_REFUSALS = ["r_adult_only", "r_has_payer", "r_has_guardian", "r_pay_cap", "r_guard_cap"]
+R4_WHO = {"r_adult_only": "a minor entering a code to pay for, or look after, someone", "r_has_payer": "a teen asking for a code (only to them)",
+          "r_has_guardian": "a preteen asking for a code (only to them)", "r_pay_cap": "an adult at the cap, entering a code (only to them)",
+          "r_guard_cap": "an adult at the cap, entering a code (only to them)"}
+
+
+def N35(t, d):   # R4's refusal lines, each read only by the person it is about
+    return ('<h1 class="n-h1">%s</h1><p class="lede">%s</p><div class="n-toasts">' % (d["r4_list_h"], d["r_list_p"]) +
+            "".join('<div class="n-k">%s</div><div class="n-toast">%s</div>' % (R4_WHO[k], d[k]) for k in R4_REFUSALS) + "</div>")
+
+
 SCREENS = [  # (id, page, title, render(t, d))
     ("N1", "kinship", "Family, before any link (a plain line where links will show)", N1),
     ("N1p", "kinship", "Family, an account with no passkey yet (one line, one way on)", N1p),
@@ -505,13 +654,30 @@ SCREENS = [  # (id, page, title, render(t, d))
     ("N16s", "kinship", "B's bell later: made, confirmed, ended, newest first", N16s),
     ("N17", "kinship", "Refused: a code that doesn't work (a toast; the field stays)", N17),
     ("N18", "kinship", "Every refusal line, each as its toast, with the step it arrives at", N18),
+    ("N20", "kinship", "R4 · A teen arrives from 333.eco: a parent or guardian who pays (never a standing line on Family)", N20),
+    ("N21", "kinship", "R4 · The teen's code for a parent or guardian", N21),
+    ("N22", "kinship", "R4 · The adult entered it: pay for them? (no say over their pages)", N22),
+    ("N23", "kinship", "R4 · The adult's press: you can pay for them", N23),
+    ("N24", "kinship", "R4 · The teen's press: they can pay for you", N24),
+    ("N25", "kinship", "R4 · Made: who can pay for you (the teen's Family)", N25),
+    ("N26", "kinship", "R4 · Made: you can pay for (the adult's Family)", N26),
+    ("N27", "kinship", "R4 · The guardian hand-off asks the age with a third answer, Under 13 (never kept as a band)", N27),
+    ("N28", "kinship", "R4 · A preteen arrives from 333.eco: a parent or guardian who looks after you", N28),
+    ("N29", "kinship", "R4 · The preteen's code", N29),
+    ("N30", "kinship", "R4 · The adult entered it: look after them? (they can't end it alone)", N30),
+    ("N31", "kinship", "R4 · The adult's press: you look after them", N31),
+    ("N32", "kinship", "R4 · The preteen's press: they look after you", N32),
+    ("N33", "kinship", "R4 · Made: who looks after you (the preteen's Family, no End; the conduct address once)", N33),
+    ("N34", "kinship", "R4 · Made: you look after (the guardian's Family)", N34),
+    ("N35", "kinship", "R4 · Refusal lines for paying and looking after, each read only by the person it is about", N35),
 ]
+R4IDS = {"N%d" % i for i in range(20, 36)}
 PUBLIC = set()   # a logged-in person's own pages: no page share button (Default 8: auth-gated pages get none)
 IDS = {s[0] for s in SCREENS}
-PRESS = {"N7", "N8p", "N12", "N15p"}       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
+PRESS = {"N7", "N8p", "N12", "N15p", "N23", "N24", "N31", "N32"}       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
 CONSENT = {"N14"}           # a log-in flow: login's shell with no nav and no bell
 DOT = {"N8"}                # an alert just arrived: the bell's DOT, never a number (an open sheet is seen: no dot)
-CODE_LIFE = {"N4", "N10", "N17", "N18"}   # the only boards that may state a time: a code's own life, stated once
+CODE_LIFE = {"N4", "N10", "N17", "N18", "N21", "N29"}   # the only boards that may state a time: a code's own life, stated once
 NAV_ON = 4                  # Family
 
 
@@ -582,7 +748,7 @@ BARRED = [  # words these boards must never draw (markup stripped first; footer 
     (r"\bfamily tree\b|\byour tree\b|ដើមឈើគ្រួសារ", "no tree: there is no root view (SPEC §10.11)"),
     (r"\b\d+\s+(relatives?|links?|people|family links?)\b", "no count of links or relatives"),
     (r"\bsign[\s-]?in\b", "Log in authenticates; 'sign in' is barred (Default 10)"),
-    (r"[\w.+-]+@[\w-]+\.[\w.]+|(?<![\w])@[a-z0-9]", "a person is shown only as a B:address: never an email or an @name"),
+    (r"[\w.+-]+@[\w-]+\.[\w.]+|(?<![\w])@(?!name\b)[a-z0-9]", "a person is shown only as a B:address: never an email or an @name (the product noun \"@name\" is allowed)"),
     (r"ធនាគារ", "the regulated word"),
 ]
 CLOCK = re.compile(r"\b\d+\s*(minutes?|hours?|days?|weeks?)\b|[០-៩0-9]+\s*(នាទី|ម៉ោង|ថ្ងៃ|សប្ដាហ៍)")
@@ -612,7 +778,14 @@ def _text(h):
 
 def check(sid, html):
     """Raise if a board breaks a ruling of the spec. `html` is the board's body plus its footer."""
-    text = _text(html)
+    text = _text(html).replace("abuse@333.eco", "")   # the conduct address, named on N33: the one address a board may show
+    if sid in R4IDS:
+        # child stays allowed as the RELATION (Family's lede: "your parents and children"); barred as an AGE GROUP, and kid always
+        m = re.search(r"\bkids?\b|\bchild(ren)?(\'s)?\s+(under|aged|page|account)|\bunder-13 child|កុមារ|កូនក្មេង", text, re.I)
+        assert not m, "%s: %r: under 13 is a preteen, never child or kid as an age group (the age default)" % (sid, m.group(0))
+        for k in R4_REFUSALS:
+            if sid != "N35":
+                assert DT["en"][k] not in text and DT["km"][k] not in text, "%s: an R4 refusal line belongs in its toast (%s)" % (sid, k)
     for pat, why in BARRED:
         m = re.search(pat, text, re.I)
         assert not m, "%s: %r is barred: %s" % (sid, m.group(0), why)
