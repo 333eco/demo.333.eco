@@ -2399,7 +2399,7 @@
    "page": "poh",
    "title": "P2b · Add this phone from another phone already added: the code to scan, in the Custom Tab, English",
    "w": 390,
-   "h": 853,
+   "h": 961,
    "x": 1410,
    "y": 0
   },
@@ -2408,7 +2408,7 @@
    "page": "poh",
    "title": "P2b · Add this phone from another phone already added: the code to scan, in the Custom Tab, Khmer",
    "w": 390,
-   "h": 919,
+   "h": 1045,
    "x": 1410,
    "y": 2676
   },
@@ -2444,7 +2444,7 @@
    "page": "poh",
    "title": "P19w · P19 before the new phone has read this one: buttons off, what to do on the other phone (as built 2026-11-30), Khmer",
    "w": 390,
-   "h": 844,
+   "h": 893,
    "x": 2350,
    "y": 2676
   },
@@ -2462,7 +2462,7 @@
    "page": "poh",
    "title": "P19p · P19 when the new phone asked for one kind only (its PIN key), Khmer",
    "w": 390,
-   "h": 844,
+   "h": 893,
    "x": 2820,
    "y": 2676
   },
@@ -2480,7 +2480,7 @@
    "page": "poh",
    "title": "P19s · The approving press's prompt: it says approve, never sign, Khmer",
    "w": 390,
-   "h": 844,
+   "h": 893,
    "x": 3290,
    "y": 2676
   },
@@ -2498,7 +2498,7 @@
    "page": "poh",
    "title": "P19d · Approved: the other phone finishes by itself, Khmer",
    "w": 390,
-   "h": 844,
+   "h": 893,
    "x": 3760,
    "y": 2676
   },
@@ -4235,7 +4235,7 @@
    "page": "forest",
    "title": "F1 · An ordinary day, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 0,
    "y": 0
   },
@@ -4244,16 +4244,16 @@
    "page": "forest",
    "title": "F1 · An ordinary day, Khmer",
    "w": 390,
-   "h": 1305,
+   "h": 1345,
    "x": 0,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F2.html",
    "page": "forest",
    "title": "F2 · Dawn, the sun awakening, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 470,
    "y": 0
   },
@@ -4262,16 +4262,16 @@
    "page": "forest",
    "title": "F2 · Dawn, the sun awakening, Khmer",
    "w": 390,
-   "h": 1305,
+   "h": 1345,
    "x": 470,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F3.html",
    "page": "forest",
    "title": "F3 · Night, Tonsay™ holds the moon, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 940,
    "y": 0
   },
@@ -4280,16 +4280,16 @@
    "page": "forest",
    "title": "F3 · Night, Tonsay™ holds the moon, Khmer",
    "w": 390,
-   "h": 1305,
+   "h": 1345,
    "x": 940,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F4.html",
    "page": "forest",
    "title": "F4 · A drizzle (about one day in five, by the date alone), English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 1410,
    "y": 0
   },
@@ -4298,16 +4298,16 @@
    "page": "forest",
    "title": "F4 · A drizzle (about one day in five, by the date alone), Khmer",
    "w": 390,
-   "h": 1305,
+   "h": 1345,
    "x": 1410,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F5.html",
    "page": "forest",
    "title": "F5 · 7 January, the downpour (any year; on the imagined families), English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 1880,
    "y": 0
   },
@@ -4316,16 +4316,16 @@
    "page": "forest",
    "title": "F5 · 7 January, the downpour (any year; on the imagined families), Khmer",
    "w": 390,
-   "h": 1305,
+   "h": 1345,
    "x": 1880,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F6.html",
    "page": "forest",
    "title": "F6 · Christmas night: the same lights on every tree, B-Elves™ on the moon, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 2350,
    "y": 0
   },
@@ -4334,16 +4334,16 @@
    "page": "forest",
    "title": "F6 · Christmas night: the same lights on every tree, B-Elves™ on the moon, Khmer",
    "w": 390,
-   "h": 1305,
+   "h": 1345,
    "x": 2350,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F7.html",
    "page": "forest",
    "title": "F7 · Day one: fewer than five families past the floor, all undergrowth, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 2820,
    "y": 0
   },
@@ -4352,16 +4352,16 @@
    "page": "forest",
    "title": "F7 · Day one: fewer than five families past the floor, all undergrowth, Khmer",
    "w": 390,
-   "h": 1303,
+   "h": 1343,
    "x": 2820,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F8.html",
    "page": "forest",
    "title": "F8 · A sample left in place after 7 January 2027: refused, the scene only, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 3290,
    "y": 0
   },
@@ -4370,54 +4370,54 @@
    "page": "forest",
    "title": "F8 · A sample left in place after 7 January 2027: refused, the scene only, Khmer",
    "w": 390,
-   "h": 1303,
+   "h": 1343,
    "x": 3290,
-   "y": 1486
+   "y": 1526
   },
   {
    "file": "F3Dark.html",
    "page": "forest",
    "title": "F3 · dark pass, English",
    "w": 390,
-   "h": 1326,
+   "h": 1366,
    "x": 0,
-   "y": 2972
+   "y": 3052
   },
   {
    "file": "F1D.html",
    "page": "forest",
    "title": "F1D · An ordinary day, desktop, English",
    "w": 1280,
-   "h": 1093,
+   "h": 1133,
    "x": 0,
-   "y": 4458
+   "y": 4578
   },
   {
    "file": "F1DKm.html",
    "page": "forest",
    "title": "F1D · An ordinary day, desktop, Khmer",
    "w": 1280,
-   "h": 1093,
+   "h": 1133,
    "x": 1400,
-   "y": 4458
+   "y": 4578
   },
   {
    "file": "F6D.html",
    "page": "forest",
    "title": "F6D · Christmas night: the same lights on every tree, B-Elves™ on the moon, desktop, English",
    "w": 1280,
-   "h": 1093,
+   "h": 1133,
    "x": 2800,
-   "y": 4458
+   "y": 4578
   },
   {
    "file": "F6DKm.html",
    "page": "forest",
    "title": "F6D · Christmas night: the same lights on every tree, B-Elves™ on the moon, desktop, Khmer",
    "w": 1280,
-   "h": 1093,
+   "h": 1133,
    "x": 4200,
-   "y": 4458
+   "y": 4578
   }
  ],
  "annotations": [],

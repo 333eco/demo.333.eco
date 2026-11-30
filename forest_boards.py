@@ -101,6 +101,8 @@ def boards():
         body = body.replace('<p class="sr" id="facts"></p>', '<p class="sr" id="facts">%s</p>' % d[lang], 1)
         if d["sample"]:
             body = body.replace('id="sample" role="note" hidden>', 'id="sample" role="note">', 1)
+            assert body.count('<div class="card" id="card" hidden>') == 1, "the site's card moved"
+            body = body.replace('<div class="card" id="card" hidden>', '<div class="card" id="card">', 1)
         body = body.replace("data-theme-ui hidden>", "data-theme-ui>", 1)
         body = body.replace('data-set-lang="%s"' % lang, 'data-set-lang="%s" aria-pressed="true"' % lang, 1)
         body = body.replace('data-theme-choice="%s"' % ("dark" if dark else "auto"), 'data-theme-choice="%s" aria-pressed="true"' % ("dark" if dark else "auto"), 1)
