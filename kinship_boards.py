@@ -11,14 +11,20 @@ A = B:4HNR-7WQ2-KD8M (the parent) · B = B:8TVE-3MXP-6J2W (their child, an adult
   an app asks: N14 the consent screen with the new line (presence only)
   ending and the record: N15 ending a link, its consequence said once · N16 History's new rows
   refusals: N17 a code that does not work (a toast) · N18 every refusal line, each as its toast
-One dark pass: N13.
+  R4 (N20–N35): a payer for a teen and a guardian for a preteen, made on Family from the app that needs it.
+  R5 (N36–N73), households (login SPEC §10.30): the app's hand-off to Family and naming it · the keeper's code · joining, both pressing
+  (a teen their own, a preteen through their guardian's press) · Family listing households · making another member a keeper and
+  their yes · stepping down, and the only keeper who can't · leaving · a keeper ending it · F3, a keeper confirming a kinship link in a
+  relative's place · the bell · History · the refusal lines. C = B:GP1X-F3A7-QYFG (made a keeper) · KID2 = B:R6F0-DTHB-RA4C (a preteen B
+  looks after) · the household is "Lotus House" (made up).
+Dark passes: N13, N56.
 
 Press order (decided here, correctable; SPEC §10.4): B enters the code and presses first, over A's claim and A's B:address; A is then
 told (the bell and phone alerts), sees B's B:address, and presses second; the link is written only after A's press.
 
-NOT drawn here, owed to later batches by name: households (R5, Treasury's own /build) · guardian and payer links (R4; 333.eco's Y boards
-draw A757's payer link) · a preteen's side pressed by their guardian · the yes/no answer (R6, §10.8) · relation-finding and its API
-(R7, R8, §10.8b).
+NOT drawn here, owed to later batches by name: the yes/no answer (R6, §10.8) · relation-finding and its API (R7, R8, §10.8b) · a
+kinship link's preteen side pressed by their guardian. R5 left undrawn on purpose (questions, not boards): a keeper taking a member
+out, and changing a household's name.
 
 login.333.eco is LIVE, so the frame and every live word are COPIED from its code (/build Default 18): the header (wordmark, the bell,
 Log out, EN | ខ្មែរ) and the page strip from src/ui.ts, the footer (FOOT + the visits line + footRow), the consent card from src/app.ts
@@ -628,6 +634,357 @@ def N35(t, d):   # R4's refusal lines, each read only by the person it is about
             "".join('<div class="n-k">%s</div><div class="n-toast">%s</div>' % (R4_WHO[k], d[k]) for k in R4_REFUSALS) + "</div>")
 
 
+# ── R5 (login SPEC §10.30, ruled 2026-12-03; drawn the same day): HOUSEHOLDS. Made and joined starting from the app that uses it, by a
+#    hand-off to Family (/family?for=household); ONE private name, seen only by its members; the maker is the first keeper, a keeper may
+#    make another adult member a keeper (they press yes), a keeper may step down but never the last one while others are in it; joining
+#    by a keeper's one-time code, both press (a teen their own, a preteen through their guardian's press). And F3: a keeper of a household
+#    both people share confirms their kinship link in a relative's place (§10.5). Every word below is NEW (no household screen is live);
+#    the frame, the press page and the reused lines are copied as above. The Khmer is OUR draft: household = គ្រួសារ, as the live
+#    lines already say (អ្នករក្សាគ្រួសារ), so it collides with the tab's name; a native reader's call.
+#    Drawn defaults (each the substrate's, correctable; login SPEC §10.31): the household's NAME is drawn only on a member's own
+#    screens (never the press page, an alert, History, or a person not yet in it); people are shown only by B:address (login holds
+#    no @name); nothing on the list tells one member another's age or who looks after whom.
+DT["en"].update({
+  "hh_door_h": "Make a household",
+  "hh_door_p": "A household is the people who keep something together on a HeartBank® app, such as a Family Kitty℠. You name it and you're its first keeper. Others join with a code you give them.",
+  "hh_enter_h": "Join a household", "hh_enter_p": "Enter the code a keeper of the household gave you.",
+  "hh_only": "Only the people in a household see its name and who is in it, and so do the HeartBank® apps that use it. It's never public, and apps outside HeartBank® never see it.",
+  "hh_name_h": "Name your household", "hh_name_p": "A name the people in it will know it by, in any language.",
+  "hh_name_never": "It's never public and never a #tag, and apps outside HeartBank® never see it.",
+  "hh_first": "You'll be its first keeper: you give codes to join, and you can make another adult in it a keeper too.",
+  "hh_make_go": "Make it, with my passkey",
+  "c_lede_hh": "Your passkey shows a person, not a program, is doing this. Nothing is made public: the household is kept privately at login.333.eco, for the people in it and the HeartBank® apps that use it.",
+  "k_hh_make": "you make a household and keep it", "k_hh_join": "you join a household kept by {0}", "k_hh_add": "{0} joins a household you keep",
+  "k_hh_for": "{0} joins a household kept by {1}", "k_hh_keeper": "you become a keeper of a household kept by {0}",
+  "k_hh_step": "you step down as a keeper of a household", "k_hh_leave": "you leave a household kept by {0}",
+  "k_hh_out": "{0} leaves a household kept by {1}", "k_hh_end": "you end a household you keep",
+  "hh_list_h": "Your households", "hh_keeper": "Keeper", "hh_you": "You",
+  "hh_get_code": "Get a code to join", "hh_mk": "Make a keeper", "hh_step": "Step down as keeper", "hh_leave": "Leave this household",
+  "hh_end": "End the household",
+  "hh_code_h": "A code to join {0}",
+  "hh_code_p": "Give it to the person joining, in person or by a way you both trust. They enter it once they've logged in. It works once, within 30 minutes.",
+  "hh_code_u13": "For someone under 13, give it to their parent or guardian.",
+  "hhq_h": "Join a household kept by {0}?", "hhq_p": "They gave you this code. You'll see the household's name once you're in it.",
+  "hhq_see": "Everyone in it will see your B:address, and the HeartBank® apps that use it will know you're in it. Never your email or phone.",
+  "hhq_leave": "You can leave it at any time.",
+  "hh_wait": "You said yes: you join a household kept by {0}. You're in once they say yes too.",
+  "hh_said_yes": "{0} entered your code and said yes: they join {1}.", "hh_add_q": "Add them?",
+  "hh_said_for": "{0} entered your code and said yes for {1}, who they look after: {1} joins {2}.",
+  "r_hh_u13": "Under 13, your parent or guardian adds you to a household, on their own Family page.",
+  "hh_who_h": "Who joins?", "hh_who_me": "Me", "hh_who_kid": "{0}, who I look after",
+  "hh_u13_card": "Your parent or guardian can take you out of it.",
+  "hh_takeout": "Take them out of it", "hh_you_look": "You look after them",
+  "hhk_h": "Make {0} a keeper too?",
+  "hhk_p": "They're asked on their own Family page, and become a keeper only if they say yes with their passkey. Nothing changes unless they do.",
+  "hhk_what": "A keeper gives codes to join, can make another adult in it a keeper, and can end the household.",
+  "hhk_go": "Ask them", "hhk_ask": "A keeper of {0} asks you to be a keeper too.",
+  "hhs_h": "Step down as a keeper of {0}?", "hhs_p": "You stay in it, and a keeper can make you one again later.",
+  "hhs_go": "Step down, with my passkey",
+  "r_hh_last": "You're its only keeper while others are in it. Make another adult in it a keeper first.",
+  "hhl_h": "Leave {0}?",
+  "hhl_p": "You're taken out of it. Its keepers are told, and so are the HeartBank® apps that use it. You can join again with a new code.",
+  "hhl_go": "Leave, with my passkey",
+  "hhe_h": "End {0}?",
+  "hhe_p": "It ends for everyone in it, and each of them is told. The HeartBank® apps that use it are told it ended. Each of you keeps a line in History.",
+  "hh_wq_why": "You can confirm it as a keeper of {0}, a household both of them are in.",
+  "a_hh_asked": "Someone entered your code to join a household you keep.", "a_hh_joined": "You're now in a household.",
+  "a_hh_kask": "A keeper asked you to be a keeper of a household too.", "a_hh_kmade": "Someone in a household you keep became a keeper too.",
+  "a_hh_stepped": "A keeper of a household you keep stepped down.", "a_hh_left": "Someone left a household you keep.",
+  "a_hh_ended": "A household you were in was ended.",
+  "hw1": "Dec 3, 2026, 1:05 PM", "hw2": "Dec 3, 2026, 1:12 PM", "hw3": "Dec 3, 2026, 2:40 PM", "hw4": "Dec 3, 2026, 4:18 PM",
+  "h_hh_made": "Household made · you keep it", "h_hh_joined": "Household joined · kept by {0}", "h_hh_keeper": "Became a keeper · a household kept by {0}",
+  "h_hh_left": "Household left · kept by {0}", "h_hh_ended": "Household ended · by {0}",
+  "h_when_hh": "login.333.eco · Dec 3, 2026, {0}",
+  "r_hh_adult": "Only someone 18 or older can make a household.", "r_hh_in": "You're already in this household.",
+  "r_hh_cap": "You're in as many households as one person can be.", "r_hh_kadult": "A keeper is someone 18 or older.",
+  "r5_list_h": "Refusal lines: households",
+})
+DT["km"].update({
+  "hh_door_h": "បង្កើតគ្រួសារមួយ",
+  "hh_door_p": "គ្រួសារមួយ គឺជាមនុស្សដែលរក្សាអ្វីមួយជាមួយគ្នា នៅលើកម្មវិធី HeartBank® ដូចជា Family Kitty℠ ជាដើម។ អ្នកដាក់ឈ្មោះវា ហើយអ្នកជាអ្នករក្សាដំបូងរបស់វា។ អ្នកផ្សេងចូលរួមដោយលេខកូដដែលអ្នកផ្ដល់ឱ្យពួកគេ។",
+  "hh_enter_h": "ចូលរួមក្នុងគ្រួសារមួយ", "hh_enter_p": "បញ្ចូលលេខកូដដែលអ្នករក្សាគ្រួសារបានផ្ដល់ឱ្យអ្នក។",
+  "hh_only": "មានតែមនុស្សនៅក្នុងគ្រួសារមួយប៉ុណ្ណោះ ដែលឃើញឈ្មោះរបស់វា និងអ្នកដែលនៅក្នុងវា ហើយកម្មវិធី HeartBank® ដែលប្រើវាក៏ឃើញដែរ។ វាមិនដែលជាសាធារណៈទេ ហើយកម្មវិធីក្រៅ HeartBank® មិនដែលឃើញវាទេ។",
+  "hh_name_h": "ដាក់ឈ្មោះគ្រួសាររបស់អ្នក", "hh_name_p": "ឈ្មោះដែលមនុស្សនៅក្នុងវានឹងស្គាល់វា ជាភាសាណាក៏បាន។",
+  "hh_name_never": "វាមិនដែលជាសាធារណៈ មិនដែលជា #tag ហើយកម្មវិធីក្រៅ HeartBank® មិនដែលឃើញវាទេ។",
+  "hh_first": "អ្នកនឹងជាអ្នករក្សាដំបូងរបស់វា៖ អ្នកផ្ដល់លេខកូដដើម្បីចូលរួម ហើយអ្នកអាចធ្វើឱ្យមនុស្សពេញវ័យម្នាក់ទៀតនៅក្នុងវា ក្លាយជាអ្នករក្សាផងដែរ។",
+  "hh_make_go": "បង្កើតវា ដោយ passkey របស់ខ្ញុំ",
+  "c_lede_hh": "សោសម្ងាត់របស់អ្នកបង្ហាញថាមនុស្សម្នាក់ មិនមែនកម្មវិធីទេ ដែលកំពុងធ្វើរឿងនេះ។ គ្មានអ្វីត្រូវបានផ្សព្វផ្សាយជាសាធារណៈទេ៖ គ្រួសារត្រូវបានរក្សាទុកជាឯកជននៅ login.333.eco សម្រាប់មនុស្សនៅក្នុងវា និងកម្មវិធី HeartBank® ដែលប្រើវា។",
+  "k_hh_make": "អ្នកបង្កើតគ្រួសារមួយ ហើយរក្សាវា", "k_hh_join": "អ្នកចូលរួមក្នុងគ្រួសារមួយ ដែលរក្សាដោយ {0}", "k_hh_add": "{0} ចូលរួមក្នុងគ្រួសារមួយដែលអ្នករក្សា",
+  "k_hh_for": "{0} ចូលរួមក្នុងគ្រួសារមួយ ដែលរក្សាដោយ {1}", "k_hh_keeper": "អ្នកក្លាយជាអ្នករក្សាគ្រួសារមួយ ដែលរក្សាដោយ {0}",
+  "k_hh_step": "អ្នកឈប់ធ្វើជាអ្នករក្សាគ្រួសារមួយ", "k_hh_leave": "អ្នកចេញពីគ្រួសារមួយ ដែលរក្សាដោយ {0}",
+  "k_hh_out": "{0} ចេញពីគ្រួសារមួយ ដែលរក្សាដោយ {1}", "k_hh_end": "អ្នកបញ្ចប់គ្រួសារមួយដែលអ្នករក្សា",
+  "hh_list_h": "គ្រួសាររបស់អ្នក", "hh_keeper": "អ្នករក្សា", "hh_you": "អ្នក",
+  "hh_get_code": "យកលេខកូដដើម្បីចូលរួម", "hh_mk": "ធ្វើជាអ្នករក្សា", "hh_step": "ឈប់ធ្វើជាអ្នករក្សា", "hh_leave": "ចេញពីគ្រួសារនេះ",
+  "hh_end": "បញ្ចប់គ្រួសារនេះ",
+  "hh_code_h": "លេខកូដដើម្បីចូលរួមក្នុង {0}",
+  "hh_code_p": "ផ្ដល់វាឱ្យមនុស្សដែលនឹងចូលរួម ដោយផ្ទាល់ ឬតាមមធ្យោបាយដែលអ្នកទាំងពីរទុកចិត្ត។ ពួកគេបញ្ចូលវា បន្ទាប់ពីពួកគេបានចូល។ វាប្រើបានតែម្ដង ក្នុងរយៈពេល ៣០ នាទី។",
+  "hh_code_u13": "សម្រាប់មនុស្សអាយុក្រោម ១៣ ឆ្នាំ សូមផ្ដល់វាឱ្យឪពុកម្ដាយ ឬអាណាព្យាបាលរបស់ពួកគេ។",
+  "hhq_h": "ចូលរួមក្នុងគ្រួសារមួយ ដែលរក្សាដោយ {0} ឬ?", "hhq_p": "ពួកគេបានផ្ដល់លេខកូដនេះឱ្យអ្នក។ អ្នកនឹងឃើញឈ្មោះគ្រួសារ នៅពេលអ្នកនៅក្នុងវា។",
+  "hhq_see": "អ្នកទាំងអស់នៅក្នុងវានឹងឃើញ B:address របស់អ្នក ហើយកម្មវិធី HeartBank® ដែលប្រើវានឹងដឹងថាអ្នកនៅក្នុងវា។ មិនដែលឃើញអ៊ីមែល ឬលេខទូរសព្ទរបស់អ្នកទេ។",
+  "hhq_leave": "អ្នកអាចចេញពីវាបានគ្រប់ពេល។",
+  "hh_wait": "អ្នកបានយល់ព្រម៖ អ្នកចូលរួមក្នុងគ្រួសារមួយ ដែលរក្សាដោយ {0}។ អ្នកនឹងនៅក្នុងវា នៅពេលពួកគេយល់ព្រមដែរ។",
+  "hh_said_yes": "{0} បានបញ្ចូលលេខកូដរបស់អ្នក ហើយបានយល់ព្រម៖ ពួកគេចូលរួមក្នុង {1}។", "hh_add_q": "បន្ថែមពួកគេឬ?",
+  "hh_said_for": "{0} បានបញ្ចូលលេខកូដរបស់អ្នក ហើយបានយល់ព្រមសម្រាប់ {1} ដែលពួកគេមើលថែ៖ {1} ចូលរួមក្នុង {2}។",
+  "r_hh_u13": "ក្រោមអាយុ ១៣ ឆ្នាំ ឪពុកម្ដាយ ឬអាណាព្យាបាលរបស់អ្នក បន្ថែមអ្នកទៅក្នុងគ្រួសារមួយ នៅលើទំព័រ គ្រួសារ ផ្ទាល់ខ្លួនរបស់ពួកគេ។",
+  "hh_who_h": "អ្នកណាចូលរួម?", "hh_who_me": "ខ្ញុំ", "hh_who_kid": "{0} ដែលខ្ញុំមើលថែ",
+  "hh_u13_card": "ឪពុកម្ដាយ ឬអាណាព្យាបាលរបស់អ្នក អាចដកអ្នកចេញពីវាបាន។",
+  "hh_takeout": "ដកពួកគេចេញពីវា", "hh_you_look": "អ្នកមើលថែពួកគេ",
+  "hhk_h": "ធ្វើឱ្យ {0} ក្លាយជាអ្នករក្សាដែរឬ?",
+  "hhk_p": "ពួកគេត្រូវបានសួរនៅលើទំព័រ គ្រួសារ ផ្ទាល់ខ្លួនរបស់ពួកគេ ហើយក្លាយជាអ្នករក្សា តែបើពួកគេយល់ព្រមដោយ passkey របស់ពួកគេប៉ុណ្ណោះ។ គ្មានអ្វីផ្លាស់ប្ដូរទេ លុះត្រាតែពួកគេយល់ព្រម។",
+  "hhk_what": "អ្នករក្សាផ្ដល់លេខកូដដើម្បីចូលរួម អាចធ្វើឱ្យមនុស្សពេញវ័យម្នាក់ទៀតនៅក្នុងវា ក្លាយជាអ្នករក្សា និងអាចបញ្ចប់គ្រួសារនេះ។",
+  "hhk_go": "សួរពួកគេ", "hhk_ask": "អ្នករក្សា {0} សុំឱ្យអ្នកក្លាយជាអ្នករក្សាដែរ។",
+  "hhs_h": "ឈប់ធ្វើជាអ្នករក្សា {0} ឬ?", "hhs_p": "អ្នកនៅតែនៅក្នុងវា ហើយអ្នករក្សាអាចធ្វើឱ្យអ្នកក្លាយជាអ្នករក្សាម្ដងទៀតពេលក្រោយ។",
+  "hhs_go": "ឈប់ ដោយ passkey របស់ខ្ញុំ",
+  "r_hh_last": "អ្នកជាអ្នករក្សាតែម្នាក់គត់របស់វា ខណៈពេលដែលមានអ្នកផ្សេងនៅក្នុងវា។ សូមធ្វើឱ្យមនុស្សពេញវ័យម្នាក់ទៀតនៅក្នុងវា ក្លាយជាអ្នករក្សាជាមុនសិន។",
+  "hhl_h": "ចេញពី {0} ឬ?",
+  "hhl_p": "អ្នកត្រូវបានដកចេញពីវា។ អ្នករក្សារបស់វាត្រូវបានប្រាប់ ហើយកម្មវិធី HeartBank® ដែលប្រើវាក៏ត្រូវបានប្រាប់ដែរ។ អ្នកអាចចូលរួមម្ដងទៀតដោយលេខកូដថ្មី។",
+  "hhl_go": "ចេញ ដោយ passkey របស់ខ្ញុំ",
+  "hhe_h": "បញ្ចប់ {0} ឬ?",
+  "hhe_p": "វាបញ្ចប់សម្រាប់អ្នកទាំងអស់នៅក្នុងវា ហើយម្នាក់ៗត្រូវបានប្រាប់។ កម្មវិធី HeartBank® ដែលប្រើវាត្រូវបានប្រាប់ថាវាបានបញ្ចប់។ អ្នកម្នាក់ៗរក្សាបន្ទាត់មួយនៅក្នុង ប្រវត្តិ។",
+  "hh_wq_why": "អ្នកអាចបញ្ជាក់វាបាន ក្នុងនាមជាអ្នករក្សា {0} ដែលជាគ្រួសារមួយដែលពួកគេទាំងពីរនៅក្នុង។",
+  "a_hh_asked": "មាននរណាម្នាក់បានបញ្ចូលលេខកូដរបស់អ្នក ដើម្បីចូលរួមក្នុងគ្រួសារមួយដែលអ្នករក្សា។", "a_hh_joined": "ឥឡូវនេះ អ្នកនៅក្នុងគ្រួសារមួយ។",
+  "a_hh_kask": "អ្នករក្សាម្នាក់បានសុំឱ្យអ្នកក្លាយជាអ្នករក្សាគ្រួសារមួយដែរ។", "a_hh_kmade": "មនុស្សម្នាក់នៅក្នុងគ្រួសារមួយដែលអ្នករក្សា បានក្លាយជាអ្នករក្សាដែរ។",
+  "a_hh_stepped": "អ្នករក្សាម្នាក់នៃគ្រួសារមួយដែលអ្នករក្សា បានឈប់ធ្វើជាអ្នករក្សា។", "a_hh_left": "មាននរណាម្នាក់បានចេញពីគ្រួសារមួយដែលអ្នករក្សា។",
+  "a_hh_ended": "គ្រួសារមួយដែលអ្នកធ្លាប់នៅក្នុង ត្រូវបានបញ្ចប់។",
+  "hw1": "3 ធ្នូ 2026, 13:05", "hw2": "3 ធ្នូ 2026, 13:12", "hw3": "3 ធ្នូ 2026, 14:40", "hw4": "3 ធ្នូ 2026, 16:18",
+  "h_hh_made": "គ្រួសារបានបង្កើត · អ្នករក្សាវា", "h_hh_joined": "បានចូលរួមក្នុងគ្រួសារ · រក្សាដោយ {0}", "h_hh_keeper": "បានក្លាយជាអ្នករក្សា · គ្រួសារមួយដែលរក្សាដោយ {0}",
+  "h_hh_left": "បានចេញពីគ្រួសារ · រក្សាដោយ {0}", "h_hh_ended": "គ្រួសារបានបញ្ចប់ · ដោយ {0}",
+  "h_when_hh": "login.333.eco · 3 ធ្នូ 2026, {0}",
+  "r_hh_adult": "មានតែមនុស្សអាយុ ១៨ ឆ្នាំ ឬលើសពីនេះទេ ដែលអាចបង្កើតគ្រួសារមួយ។", "r_hh_in": "អ្នកនៅក្នុងគ្រួសារនេះរួចហើយ។",
+  "r_hh_cap": "អ្នកនៅក្នុងគ្រួសារច្រើនបំផុត តាមដែលមនុស្សម្នាក់អាចនៅបានរួចហើយ។", "r_hh_kadult": "អ្នករក្សា គឺជាមនុស្សអាយុ ១៨ ឆ្នាំ ឬលើសពីនេះ។",
+  "r5_list_h": "បន្ទាត់បដិសេធ៖ គ្រួសារ",
+})
+assert set(DT["en"]) == set(DT["km"]), "R5: the two languages carry different keys: %s" % sorted(set(DT["en"]) ^ set(DT["km"]))
+# Made up, each passing the check character: C = an adult in the household who is made a keeper; KID2 = a preteen whom B looks after.
+C, KID2 = "B:GP1X-F3A7-QYFG", "B:R6F0-DTHB-RA4C"
+HCODE = "H7KQ2MX9DW"                                  # the keeper's code (10 characters, as §10.4), made up
+HNAME = {"en": "Lotus House", "km": "ផ្ទះឈូក"}       # the household's name, as its maker typed it (made up)
+HNAME2 = {"en": "The Mango Yard", "km": "ចម្ការស្វាយ"}  # a second household A is in, kept by someone else
+
+
+def _hn(d, n=None):
+    return (n or HNAME)["km" if d is DT["km"] else "en"]
+
+
+def _act(text):
+    """A row's one action, drawn in the accent (inline, so board.css and every other board keep their stamp)."""
+    return '<span style="color:var(--accent);font-weight:600">%s</span>' % text
+
+
+def _hh_card(d, name, members, keepers, me, buttons=(), extra="", act=None, top=12, lab=None):
+    """A household on Family: its name, then everyone in it by B:address, keepers first, each group in B:address order (a random string:
+    no seniority, no rank). Labels are only Keeper and You; nothing says a member's age or who looks after whom (`lab` only on the screen of the
+    one who looks after them). `act` = {address: action}."""
+    rows = sorted(members, key=lambda a: (a not in keepers, a))
+    act, lab = act or {}, lab or {}
+    body = "".join('<div class="n-row"><div class="t">%s</div><div class="s">%s</div></div>'
+                   % (addr(a), " · ".join([x for x in (d["hh_keeper"] if a in keepers else "", d["hh_you"] if a == me else "", lab.get(a, "")) if x] + ([_act(act[a])] if a in act else [])) or "&nbsp;")
+                   for a in rows)
+    return card('<p class="n-t">%s</p>%s%s%s' % (name, body, extra, "".join(buttons)), top)
+
+
+def _hh_press(d, line):
+    """The press page for a household kind: sign.333.eco's Confirm frame, the household lede (the kinship lede is not true here: our
+    own apps read households). ⛔ Never the household's name (the press page is sign.333.eco's)."""
+    return _press(d, line).replace(d["c_lede"], d["c_lede_hh"])
+
+
+def _hh_enter(d, value=""):
+    return card('<p class="n-t">%s</p><p class="n-p">%s</p><div class="n-inrow"><div class="field">%s</div><span class="btn">%s</span></div>'
+                % (d["hh_enter_h"], d["hh_enter_p"], value or "&nbsp;", d["cont"]), 12)
+
+
+LOTUS = [A, B, C, TEEN, KID2]   # everyone in Lotus House once the story is done
+
+
+def N36(t, d):   # the app's hand-off arrives at /family?for=household: make one, or join one; who sees a household, printed once
+    return (_head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s' % (d["hh_door_h"], d["hh_door_p"], btn(d["hh_door_h"]))) +
+            _hh_enter(d) + fine(d["hh_only"]))
+
+
+def N37(t, d):   # naming it: one private name; the refusal printed where it would be broken
+    return ('<h1 class="n-h1">%s</h1>' % d["hh_name_h"] +
+            card('<p class="n-p" style="margin:0">%s</p><div class="n-inrow"><div class="field" style="font-family:inherit;letter-spacing:0">%s</div></div><p class="n-p">%s</p>%s%s'
+                 % (d["hh_name_p"], _hn(d), d["hh_name_never"], btn(d["hh_make_go"], key=True), btn(d["cancel"], True))) + fine(d["hh_first"]))
+
+
+def N38(t, d):   # the maker's press
+    return _hh_press(d, d["k_hh_make"])
+
+
+def N39(t, d):   # made: the maker's Family, the household with its one member, the keeper's buttons
+    return (_head(d) + sh(d["hh_list_h"]) + _hh_card(d, _hn(d), [A], [A], A, (btn(d["hh_get_code"]), btn(d["hh_end"], True)), top=0) + fine(d["hh_only"]))
+
+
+def N40(t, d):   # the keeper's code: its life stated once; never sent by us
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hh_code_h", _hn(d)) +
+            card('<p class="n-code" style="margin-top:0">%s</p><p class="n-p">%s</p><p class="n-p">%s</p>%s' % (HCODE, d["hh_code_p"], d["hh_code_u13"], btn(d["cancel"], True))) +
+            fine(d["code_never"]))
+
+
+def N41(t, d):   # B arrives from the app's hand-off and enters the keeper's code
+    return _head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s' % (d["hh_door_h"], d["hh_door_p"], btn(d["hh_door_h"]))) + _hh_enter(d, HCODE) + fine(d["hh_only"])
+
+
+def N42(t, d):   # B sees who keeps it (by B:address), not its name: the name is for the people in it
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhq_h", addr(A)) +
+            card('<p class="n-p" style="margin:0">%s</p><p class="n-p">%s</p>%s%s' % (d["hhq_p"], d["hhq_leave"], btn(d["yes"], key=True), btn(d["no"], True))) + fine(d["hhq_see"]))
+
+
+def N43(t, d):   # B's press (the one who entered the code presses first, as every link on Family)
+    return _hh_press(d, _(d, "k_hh_join", addr(A)))
+
+
+def N44(t, d):   # B after pressing: what is, no clock; Take it back
+    return _head(d) + card('<p class="n-p" style="margin:0">%s</p>%s' % (_(d, "hh_wait", addr(A)), btn(d["take_back"], True)))
+
+
+def N45(t, d):   # A: the bell's dot, and B's yes on A's page (the keeper presses second)
+    return (_head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "hh_said_yes", addr(B), _hn(d)), d["hh_add_q"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            sh(d["hh_list_h"]) + _hh_card(d, _hn(d), [A], [A], A, (btn(d["hh_get_code"]), btn(d["hh_end"], True)), top=0))
+
+
+def N46(t, d):   # the keeper's press
+    return _hh_press(d, _(d, "k_hh_add", addr(B)))
+
+
+def N47(t, d):   # joined: B's Family, the name now shown, Leave
+    return _head(d) + sh(d["hh_list_h"]) + _hh_card(d, _hn(d), [A, B], [A], B, (btn(d["hh_leave"], True),), top=0) + fine(d["hh_only"])
+
+
+def N48(t, d):   # a teen joined (they entered the code and pressed their own, as N41–N44): their Family, the same card, Leave
+    return _head(d) + sh(d["hh_list_h"]) + _hh_card(d, _hn(d), [A, B, TEEN], [A], TEEN, (btn(d["hh_leave"], True),), top=0) + fine(d["hh_only"])
+
+
+def N49(t, d):   # a preteen at the door alone: one line (they join through their guardian's press)
+    return _head(d) + card('<p class="n-p" style="margin:0">%s</p>' % d["r_hh_u13"])
+
+
+def N50(t, d):   # B, who looks after KID2, entered the code: who joins (neither pre-selected)
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhq_h", addr(A)) +
+            card('<p class="n-t">%s</p>%s%s' % (d["hh_who_h"], radios(d["hh_who_me"], _(d, "hh_who_kid", addr(KID2))), btn(d["cont"]))) + fine(d["hhq_see"]))
+
+
+def N51(t, d):   # B's press on KID2's side (a preteen's side is pressed by their guardian)
+    return _hh_press(d, _(d, "k_hh_for", addr(KID2), addr(A)))
+
+
+def N52(t, d):   # the keeper sees it: who said yes, and for whom (the keeper's yes is the second press, N46's words with KID2)
+    return (_head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "hh_said_for", addr(B), addr(KID2), _hn(d)), d["hh_add_q"], btn(d["yes"], key=True), btn(d["no"], True))))
+
+
+def N53(t, d):   # KID2's own Family: the household, no Leave; who can take them out, said once
+    return (_head(d) + sh(d["hh_list_h"]) + _hh_card(d, _hn(d), [A, B, TEEN, KID2], [A], KID2, extra='<p class="n-p">%s</p>' % d["hh_u13_card"], top=0))
+
+
+def N54(t, d):   # B's Family: on KID2's row, and only on B's own screen, Take them out (B looks after KID2)
+    return (_head(d) + sh(d["hh_list_h"]) + _hh_card(d, _hn(d), [A, B, TEEN, KID2], [A], B, (btn(d["hh_leave"], True),),
+                                                      act={KID2: d["hh_takeout"]}, lab={KID2: d["hh_you_look"]}, top=0))
+
+
+def N55(t, d):   # B's press taking KID2 out
+    return _hh_press(d, _(d, "k_hh_out", addr(KID2), addr(A)))
+
+
+def N56(t, d):   # Family lists A's households: one A keeps (Make a keeper on every row that isn't a keeper: no row says an age), one A is in
+    keep = _hh_card(d, _hn(d), LOTUS, [A], A, (btn(d["hh_get_code"]), btn(d["hh_step"], True), btn(d["hh_end"], True)),
+                    act={x: d["hh_mk"] for x in LOTUS if x != A}, top=0)
+    other = _hh_card(d, _hn(d, HNAME2), [A, W], [W], A, (btn(d["hh_leave"], True),))
+    return _head(d) + sh(d["hh_list_h"]) + keep + other + fine(d["hh_only"])
+
+
+def N57(t, d):   # A asks C to be a keeper (no press: asking changes nothing; C's yes is the press)
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhk_h", addr(C)) +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p><p class="n-p">%s</p>%s%s' % (_hn(d), d["hhk_p"], d["hhk_what"], btn(d["hhk_go"]), btn(d["cancel"], True))))
+
+
+def N58(t, d):   # C: the bell's dot, the ask on C's own Family
+    return (_head(d) + card('<p class="n-t">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "hhk_ask", _hn(d)), d["hhk_what"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            sh(d["hh_list_h"]) + _hh_card(d, _hn(d), LOTUS, [A], C, (btn(d["hh_leave"], True),), top=0))
+
+
+def N59(t, d):   # C's press
+    return _hh_press(d, _(d, "k_hh_keeper", addr(A)))
+
+
+def N60(t, d):   # two keepers: C's Family
+    return (_head(d) + sh(d["hh_list_h"]) + _hh_card(d, _hn(d), LOTUS, [A, C], C, (btn(d["hh_get_code"]), btn(d["hh_step"], True), btn(d["hh_end"], True)),
+                                                      act={x: d["hh_mk"] for x in LOTUS if x not in (A, C)}, top=0))
+
+
+def N61(t, d):   # C steps down: the consequence said once
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhs_h", _hn(d)) +
+            card('<p class="n-p" style="margin:0">%s</p>%s%s' % (d["hhs_p"], btn(d["hhs_go"], key=True), btn(d["cancel"], True))))
+
+
+def N62(t, d):   # the press that steps down
+    return _hh_press(d, d["k_hh_step"])
+
+
+def N63(t, d):   # the only keeper, while others are in it, asks to step down: one line and one way on (printed where it would be broken)
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhs_h", _hn(d)) + card('<p class="n-p" style="margin:0">%s</p>%s' % (d["r_hh_last"], btn(d["hh_mk"]))))
+
+
+def N64(t, d):   # B leaves: the consequence said once
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhl_h", _hn(d)) +
+            card('<p class="n-p" style="margin:0">%s</p>%s%s' % (d["hhl_p"], btn(d["hhl_go"], key=True), btn(d["cancel"], True))))
+
+
+def N65(t, d):   # the press that leaves
+    return _hh_press(d, _(d, "k_hh_leave", addr(A)))
+
+
+def N66(t, d):   # a keeper ends it: only what login does is said (each member told, the apps told, a History line)
+    return ('<h1 class="n-h1">%s</h1>' % _(d, "hhe_h", _hn(d)) +
+            card('<p class="n-p" style="margin:0">%s</p>%s%s' % (d["hhe_p"], btn(d["end_go"], key=True), btn(d["cancel"], True))))
+
+
+def N67(t, d):   # the press that ends it
+    return _hh_press(d, d["k_hh_end"])
+
+
+def N68(t, d):   # F3: C, a keeper of a household both A and B are in, entered A's confirmer code (N10); the press is N12's, word for word
+    return ('<h1 class="n-h1">%s</h1>' % d["wq_h"] +
+            card('<p class="n-t">%s</p><p class="n-p">%s</p><p class="n-p">%s</p>%s%s' % (_(d, "wq_p", addr(A), addr(B)), _(d, "hh_wq_why", _hn(d)), d["wq_true"], btn(d["yes"], key=True), btn(d["no"], True))) +
+            fine(d["wq_kept"]))
+
+
+def N69(t, d):   # confirmed by the keeper: A's link says the same line as for a relative (nothing ranks one confirmation over another)
+    link = _link(d, B, d["your_child"], '<p class="n-p">%s</p>%s' % (_(d, "confirmed_by", addr(C)), btn(d["end"], True))).replace(' style="margin-top:12px"', "", 1)
+    return _head(d) + sh(d["links_h"]) + link
+
+
+def N70(t, d):   # a keeper's bell: facts only, never the household's name (a phone's lock screen is read by others), newest first
+    return N56(t, d) + _sheet(d, [("a_hh_left", "hw4"), ("a_hh_stepped", "hw3"), ("a_hh_kmade", "hw2"), ("a_hh_asked", "hw1")])
+
+
+def N71(t, d):   # a member's bell, over their Family now that the household has ended (no `only` line: it speaks of links alone)
+    return _head(d) + _add(d) + _enter(d) + sh(d["links_h"]) + '<p class="n-p">%s</p>' % d["links_none"] + _sheet(d, [("a_hh_ended", "hw4"), ("a_hh_kask", "hw2"), ("a_hh_joined", "hw1")])
+
+
+def N72(t, d):   # History: a household's rows (by the keeper's B:address, never the name: History outlives being in it)
+    km = d is DT["km"]
+    rows = [(_(d, "h_hh_ended", addr(A)), _(d, "h_when_hh", "16:18" if km else "4:18 PM")),
+            (_(d, "h_hh_left", addr(A)), _(d, "h_when_hh", "14:40" if km else "2:40 PM")),
+            (_(d, "h_hh_keeper", addr(A)), _(d, "h_when_hh", "13:12" if km else "1:12 PM")),
+            (_(d, "h_hh_joined", addr(A)), _(d, "h_when_hh", "13:05" if km else "1:05 PM")),
+            (d["h_hh_made"], _(d, "h_when_hh", "12:58" if km else "12:58 PM"))]
+    return ('<h1 class="n-h1">%s</h1>' % d["hist_h"] +
+            card("".join('<div class="n-row"><div class="t">%s</div><div class="s">%s</div></div>' % r for r in rows)))
+
+
+R5_REFUSALS = ["r_hh_adult", "r_hh_in", "r_hh_cap", "r_hh_kadult"]
+R5_WHO = {"r_hh_adult": "someone 13 to 17 pressing Make a household (only to them)",
+          "r_hh_in": "someone entering a code to a household they are already in",
+          "r_hh_cap": "someone at the cap, entering a code (only to them; no number)",
+          "r_hh_kadult": "a member under 18 opening an ask to be a keeper (only to them; the keeper who asked is told nothing)"}
+
+
+def N73(t, d):   # R5's refusal toasts, each read only by the person it is about (N49 and N63 are the two printed on their page)
+    return ('<h1 class="n-h1">%s</h1><p class="lede">%s</p><div class="n-toasts">' % (d["r5_list_h"], d["r_list_p"]) +
+            "".join('<div class="n-k">%s</div><div class="n-toast">%s</div>' % (R5_WHO[k], d[k]) for k in R5_REFUSALS) + "</div>")
+
+
 SCREENS = [  # (id, page, title, render(t, d))
     ("N1", "kinship", "Family, before any link (a plain line where links will show)", N1),
     ("N1p", "kinship", "Family, an account with no passkey yet (one line, one way on)", N1p),
@@ -670,14 +1027,58 @@ SCREENS = [  # (id, page, title, render(t, d))
     ("N33", "kinship", "R4 · Made: who looks after you (the preteen's Family, no End; the conduct address once)", N33),
     ("N34", "kinship", "R4 · Made: you look after (the guardian's Family)", N34),
     ("N35", "kinship", "R4 · Refusal lines for paying and looking after, each read only by the person it is about", N35),
+    ("N36", "kinship", "R5 · The app's hand-off arrives at Family (/family?for=household): make a household, or join one", N36),
+    ("N37", "kinship", "R5 · Name it: one private name; never public, never a #tag (printed where it would be broken)", N37),
+    ("N38", "kinship", "R5 · The maker's press (the press page never carries the name)", N38),
+    ("N39", "kinship", "R5 · Made: the maker's Family, the household and its first keeper", N39),
+    ("N40", "kinship", "R5 · The keeper's code to join (works once, within 30 minutes; never sent by us)", N40),
+    ("N41", "kinship", "R5 · B arrives from the app and enters the keeper's code", N41),
+    ("N42", "kinship", "R5 · B sees who keeps it, by B:address (not its name: B isn't in it yet)", N42),
+    ("N43", "kinship", "R5 · B's press (the one who entered the code presses first)", N43),
+    ("N44", "kinship", "R5 · B after pressing: what is, no clock; Take it back", N44),
+    ("N45", "kinship", "R5 · The keeper: the bell's dot, and B's yes (the keeper presses second)", N45),
+    ("N46", "kinship", "R5 · The keeper's press", N46),
+    ("N47", "kinship", "R5 · Joined: B's Family, the name now shown, Leave", N47),
+    ("N48", "kinship", "R5 · A teen joined, pressing their own (as N41 to N44): their Family", N48),
+    ("N49", "kinship", "R5 · A preteen at the door alone: one line (they join through their guardian's press)", N49),
+    ("N50", "kinship", "R5 · B, who looks after a preteen, entered the code: who joins (neither pre-selected)", N50),
+    ("N51", "kinship", "R5 · B's press on the preteen's side", N51),
+    ("N52", "kinship", "R5 · The keeper sees who said yes, and for whom (then N46's press)", N52),
+    ("N53", "kinship", "R5 · The preteen's own Family: no Leave; who can take them out, said once", N53),
+    ("N54", "kinship", "R5 · B's Family: Take them out, on the preteen's row, on B's screen only", N54),
+    ("N55", "kinship", "R5 · B's press taking the preteen out", N55),
+    ("N56", "kinship", "R5 · Family lists your households: keepers first, by B:address; Make a keeper on every other row (no age shown)", N56),
+    ("N57", "kinship", "R5 · A keeper asks another member to be a keeper (asking changes nothing: no press)", N57),
+    ("N58", "kinship", "R5 · The member: the bell's dot, the ask on their own Family", N58),
+    ("N59", "kinship", "R5 · The member's press: they become a keeper", N59),
+    ("N60", "kinship", "R5 · Two keepers: the new keeper's Family", N60),
+    ("N61", "kinship", "R5 · Stepping down: the consequence said once", N61),
+    ("N62", "kinship", "R5 · The press that steps down", N62),
+    ("N63", "kinship", "R5 · The only keeper, while others are in it, can't step down: one line, one way on", N63),
+    ("N64", "kinship", "R5 · Leaving: the consequence said once", N64),
+    ("N65", "kinship", "R5 · The press that leaves", N65),
+    ("N66", "kinship", "R5 · A keeper ends it: only what login does is said", N66),
+    ("N67", "kinship", "R5 · The press that ends it", N67),
+    ("N68", "kinship", "R5 · F3: a keeper of a household both share confirms a kinship link (the press is N12's)", N68),
+    ("N69", "kinship", "R5 · Confirmed by the keeper: the same line as for a relative", N69),
+    ("N70", "kinship", "R5 · A keeper's bell: facts only, never the household's name", N70),
+    ("N71", "kinship", "R5 · A member's bell: facts only", N71),
+    ("N72", "kinship", "R5 · History: a household's rows, by the keeper's B:address, never the name", N72),
+    ("N73", "kinship", "R5 · Refusal lines for households, each read only by the person it is about", N73),
 ]
 R4IDS = {"N%d" % i for i in range(20, 36)}
+R5IDS = {"N%d" % i for i in range(36, 74)}
 PUBLIC = set()   # a logged-in person's own pages: no page share button (Default 8: auth-gated pages get none)
 IDS = {s[0] for s in SCREENS}
-PRESS = {"N7", "N8p", "N12", "N15p", "N23", "N24", "N31", "N32"}       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
+PRESS = {"N7", "N8p", "N12", "N15p", "N23", "N24", "N31", "N32",       # sign.333.eco's Confirm page: its own frame (no nav, no bell, no Log out)
+         "N38", "N43", "N46", "N51", "N55", "N59", "N62", "N65", "N67"}
 CONSENT = {"N14"}           # a log-in flow: login's shell with no nav and no bell
-DOT = {"N8"}                # an alert just arrived: the bell's DOT, never a number (an open sheet is seen: no dot)
-CODE_LIFE = {"N4", "N10", "N17", "N18", "N21", "N29"}   # the only boards that may state a time: a code's own life, stated once
+DOT = {"N8", "N45", "N52", "N58"}   # an alert just arrived: the bell's DOT, never a number (an open sheet is seen: no dot)
+CODE_LIFE = {"N4", "N10", "N17", "N18", "N21", "N29", "N40"}   # the only boards that may state a time: a code's own life, stated once
+# R5: the boards a household's NAME may be drawn on: a member's own screens only (§10.30: seen only by its members). Never a press page
+# (sign.333.eco's), never a bell item, never History, never a person not yet in it (N42, N50), never a refusal toast.
+NAME_OK = {"N37", "N39", "N40", "N45", "N47", "N48", "N52", "N53", "N54", "N56", "N57", "N58", "N60", "N61", "N63", "N64", "N66", "N68", "N70"}
+HH_LIST = {"N39", "N45", "N47", "N48", "N53", "N54", "N56", "N58", "N60", "N70"}   # boards that draw who is in a household
 NAV_ON = 4                  # Family
 
 
@@ -746,7 +1147,8 @@ BARRED = [  # words these boards must never draw (markup stripped first; footer 
     (r"\bbirth parent|\badopt|\bstep-?(parent|mother|father|child)|\bbiological|\bfoster|ចិញ្ចឹម|ឪពុកចុង|ម្ដាយចុង", "a parent has no subtype (SPEC §10.3)"),
     (r"\bpending\b|\bunconfirmed\b|\bnot yet\b|\bstill (no|waiting)\b|\b1 of 2\b|\bincomplete\b|\bmissing\b", "nothing drawn missing (Sig-8)"),
     (r"\bfamily tree\b|\byour tree\b|ដើមឈើគ្រួសារ", "no tree: there is no root view (SPEC §10.11)"),
-    (r"\b\d+\s+(relatives?|links?|people|family links?)\b", "no count of links or relatives"),
+    (r"\b\d+\s+(relatives?|links?|people|family links?|members?|keepers?|households?)\b|[០-៩]+\s*(គ្រួសារ|សមាជិក)", "no count of links, relatives, members or households"),
+    (r"(?<![\w&])#(?!tag\b)\w", "a household is never a #tag: no #word is drawn (the noun \"#tag\" is allowed)"),
     (r"\bsign[\s-]?in\b", "Log in authenticates; 'sign in' is barred (Default 10)"),
     (r"[\w.+-]+@[\w-]+\.[\w.]+|(?<![\w])@(?!name\b)[a-z0-9]", "a person is shown only as a B:address: never an email or an @name (the product noun \"@name\" is allowed)"),
     (r"ធនាគារ", "the regulated word"),
@@ -779,7 +1181,9 @@ def _text(h):
 def check(sid, html):
     """Raise if a board breaks a ruling of the spec. `html` is the board's body plus its footer."""
     text = _text(html).replace("abuse@333.eco", "")   # the conduct address, named on N33: the one address a board may show
-    if sid in R4IDS:
+    if sid in R5IDS:
+        check_r5(sid, html, text)
+    if sid in R4IDS | R5IDS:
         # child stays allowed as the RELATION (Family's lede: "your parents and children"); barred as an AGE GROUP, and kid always
         m = re.search(r"\bkids?\b|\bchild(ren)?(\'s)?\s+(under|aged|page|account)|\bunder-13 child|កុមារ|កូនក្មេង", text, re.I)
         assert not m, "%s: %r: under 13 is a preteen, never child or kid as an age group (the age default)" % (sid, m.group(0))
@@ -799,6 +1203,43 @@ def check(sid, html):
             assert DT["en"][k] not in text and DT["km"][k] not in text, "%s: a refusal line belongs in its toast (%s)" % (sid, k)
     assert ("Download your links" in text or "ទាញយកការភ្ជាប់របស់អ្នក" in text) == (sid == "N13"), "%s: the export is drawn on N13" % sid
     return text
+
+
+NAMES = [HNAME["en"], HNAME["km"], HNAME2["en"], HNAME2["km"]]
+BAND = re.compile(r"\b(teens?|preteens?|minors?|adults?|grown-ups?)\b|13 to 17|under 13|18 or older|ពេញវ័យ|ក្រោម ១៣|១៣ ដល់ ១៧|១៨ ឆ្នាំ", re.I)
+
+
+def check_r5(sid, html, text):
+    """R5's own rules (login SPEC §10.30): the name only on a member's screens and never in an alert or a toast; the household lede on
+    its press pages; no line that speaks of links alone; never public; no member's age on a list; each refusal only where it arrives."""
+    for n in NAMES:
+        if n in text:
+            assert sid in NAME_OK, "%s: the household's name %r is drawn where a non-member, a press page or History would show it (§10.30)" % (sid, n)
+    for seg in re.findall(r'class="n-(?:item|toast)"[^>]*>(.*?)</div>', html, re.S):
+        assert not any(n in seg for n in NAMES), "%s: an alert or a toast names the household (a lock screen is read by others)" % sid
+    for lang in ("en", "km"):
+        D = DT[lang]
+        assert D["only"] not in text, "%s: the 'only' line says apps never see your links; our own apps read households" % sid
+        if sid in PRESS:
+            assert D["c_lede"] not in text, "%s: a household press needs the household lede, not the kinship one" % sid
+        for k in R5_REFUSALS:
+            if sid != "N73":
+                assert D[k] not in text, "%s: an R5 refusal line belongs in its toast (%s)" % (sid, k)
+        if sid != "N63":
+            assert D["r_hh_last"] not in text, "%s: the last keeper's line is printed on N63 only" % sid
+        if sid != "N49":
+            assert D["r_hh_u13"] not in text, "%s: the preteen's door line is printed on N49 only" % sid
+    if sid in PRESS:
+        assert DT["en"]["c_lede_hh"] in text or DT["km"]["c_lede_hh"] in text, "%s: a household press page carries the household lede" % sid
+    m = re.search(r"(?<!never )(?<!made )\bpublic\b|\bpublished\b|\bprofile\b|\bdirectory\b|\bsearch\b", text, re.I)
+    assert not m, "%s: %r: nothing about a household is public (§10.30)" % (sid, m.group(0))
+    if sid in HH_LIST:
+        rest = text
+        for lang in ("en", "km"):
+            for k in ("hhk_what", "hh_u13_card"):
+                rest = rest.replace(DT[lang][k], "")
+        m = BAND.search(rest)
+        assert not m, "%s: %r: a household list never tells one member another's age" % (sid, m.group(0))
 
 
 FRAME = {"bell", "logout", "nav", "foot", "founder", "legal", "theme", "sfoot"}   # drawn by page() on every board
@@ -832,5 +1273,26 @@ def selftest():
     except AssertionError:
         caught += 1
     assert caught == len(plants) + 1, "kinship check(): caught %d of %d planted breaches" % (caught, len(plants) + 1)
+    # R5: each household rule must catch a breach planted on an R5 board, and by ITS OWN message (an older rule firing proves nothing)
+    r5 = [("N72", "<p>Household joined · Lotus House</p>", "household's name"),                 # the name in History
+          ("N43", "<p>you join Lotus House</p><p>%s</p>" % DT["en"]["c_lede_hh"], "household's name"),  # the name on the press page
+          ("N70", '<div class="n-item"><div class="t">Lotus House was ended.</div></div>', "alert or a toast names"),
+          ("N56", "<p>#lotushouse</p>", "#tag"),
+          ("N56", "<p>5 members</p>", "no count"),
+          ("N56", "<p>B:8TVE-3MXP-6J2W · Adult</p>", "never tells one member another's age"),
+          ("N56", "<p>%s</p>" % DT["en"]["only"], "'only' line"),
+          ("N43", "<p>%s</p>" % DT["en"]["c_lede"], "household lede"),
+          ("N56", "<p>%s</p>" % DT["en"]["r_hh_cap"], "belongs in its toast"),
+          ("N56", "<p>%s</p>" % DT["en"]["r_hh_last"], "N63 only"),
+          ("N56", "<p>Lotus House has a public page</p>", "nothing about a household is public"),
+          ("N53", "<p>a kid in it</p>", "preteen")]
+    for sid, h, want in r5:
+        try:
+            check(sid, h)
+        except AssertionError as e:
+            assert want in str(e), "R5 plant on %s fired the wrong rule: %s" % (sid, e)
+            caught += 1
+            continue
+        raise AssertionError("R5 plant on %s was not caught: %r" % (sid, h))
     assert valid_address("4HNR7WQ2KD8M") and not valid_address("4HNR7WQ2KD8N")
     return caught

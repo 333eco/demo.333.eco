@@ -1148,7 +1148,7 @@ def main():
                            "w": W, "h": hh(f), "x": col[pg] * (W + 80), "y": rowy[lang]})
         col[pg] += 1
     dk = {}
-    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship")) + tuple((x, "agreement") for x in AG.DARK):  # one dark pass per surface (Default 6)
+    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship"), ("N56", "kinship")) + tuple((x, "agreement") for x in AG.DARK):  # one dark pass per surface (Default 6)
         f = "%sDark.html" % sid
         render = dict((s[0], s[3]) for s in SCREENS)[sid]
         io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(page(sid, render, "en", dark=True).replace("@CSSV@", cssv))
