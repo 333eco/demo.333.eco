@@ -5,8 +5,8 @@ build-boards.py, which injects the shared helpers (the wordmark, the B-Emblem he
 Boards (prefix AG), in the order the two parties walk them:
   agreement.333.eco, the composer (UNBUILT: these boards are its design source):
     AG1 the front door · AG2 compose: who's agreeing (person to person) · AG2b a business party (#tag, the person who presses for it)
-    · AG3 what each side gives · AG4 the details (open until, language, files by fingerprint) · AG5 the draft link out · AG6 the
-    draft back, with what changed · AG7 ready (the whole text, the match code) · AG8 a side left empty (a thank instead) · AG9 money
+    · AG3 what each side gives · AG4 the details (open until, language, files by fingerprint) · AG5 the draft link out · AG5b the
+    other party opens the draft (types only their own legal name) · AG6 the draft back, with what changed · AG7 ready (the whole text, the match code) · AG8 a side left empty (a thank instead) · AG9 money
     for money (refused, B-Promise) · AG10 two languages (which governs) · AG11 after the first press: the copies and the honest
     limit, once · AG12 the other party opens it · AG13 an edit is a new offer · AG14 accepted · AG15 lapsed · AG16 withdrawn
     before the second press · AG17 one person on both sides · AG18 ending it (both press) · AG19 ended · AG20 a notice · AG21
@@ -194,13 +194,13 @@ COPIED = {
   # login.333.eco e62e324 src/family-words.ts (the /age page, src/age.ts ask())
   "age_h": "Are you 18 or older?", "age_once_p": "We ask once. We keep only this answer, never your birthday.",
   "age_yes": "Yes, 18 or older", "age_no": "No, 13 to 17", "cont": "Continue", "age_later": "Later you can change it only to 18 or older.",
-  # login.333.eco src/ui.ts (as drawn in kinship_boards.py): the bell's label, Log out, the footer
+  # login.333.eco e62e324 src/ui.ts: bellButton's aria-label, the shell's Log out, FOOT + " · " + VISITS_EN (VISITS_KM in Khmer)
   "l_bell": "Alerts", "l_logout": "Log out",
   "l_foot": "login.333.eco · no passwords · only a passkey can sign · visits are counted with a random browser ID, never linked to your account",
   # explorer.333.eco 83d6f0d client/index.html: the app's name, Share, the menu, the footer
   "x_name": "B-Explorer", "x_share": "Share", "x_nav": ["B-Origin℠", "B-Mail", "Ledger", "Corpus", "Legal"],
   "x_foot": "explorer.333.eco · read-only · every check runs in your browser · visits are counted without cookies",
-  # explorer.333.eco client/bmail-tab.ts EMPTY_WORDS.button · client/app.ts bmailPage (the B-Mail check's fine print, its first two sentences)
+  # explorer.333.eco 83d6f0d client/bmail-tab.ts EMPTY_WORDS.button · client/app.ts bmailPage (the B-Mail check's fine print, its first two sentences)
   "x_check": "Check",
   "x_fine12": "This check runs in your browser at explorer.333.eco. A page at any other address, however alike it looks, is not this check.",
   # b-poh-statements v1.12 §9.6, the report table, word for word (a line's first letter capitalized)
@@ -221,8 +221,7 @@ COPIED = {
   "f_withdrawn": "the offer withdrawn before the second press", "f_lapsed": "the second press after open-until",
   "f_notconf": "a key not listed for its party", "f_same": "the same key or name on both sides", "f_ended": "both pressed an end",
   "f_notice": "a notice, or a withdrawal after both pressed", "f_chain": "an amendment", "f_down": "the log or the registry unreachable",
-  "f_parse": "anything §3.4 cannot parse", "f_signer": "a business party: its signer list",
-  # explorer.333.eco client/app.ts signerOf (B-Mail's "not confirmed" detail), reused for the key-not-listed finding
+  # explorer.333.eco 83d6f0d client/app.ts signerOf (B-Mail's "not confirmed" detail), reused for the key-not-listed finding
   "x_nc_p": "Its proof names a passkey that page doesn't show.",
 },
 "km": {
@@ -265,7 +264,6 @@ COPIED = {
   "f_withdrawn": "the offer withdrawn before the second press", "f_lapsed": "the second press after open-until",
   "f_notconf": "a key not listed for its party", "f_same": "the same key or name on both sides", "f_ended": "both pressed an end",
   "f_notice": "a notice, or a withdrawal after both pressed", "f_chain": "an amendment", "f_down": "the log or the registry unreachable",
-  "f_parse": "anything §3.4 cannot parse", "f_signer": "a business party: its signer list",
   "x_nc_p": "ភស្តុតាងរបស់វាដាក់ឈ្មោះ passkey ដែលទំព័រនោះមិនបង្ហាញ។",
 },
 }
@@ -317,6 +315,8 @@ NEW = {
   "send_lede": "The draft travels in its link, after the #, the part your browser never sends to a server. Nothing is recorded while you draft.",
   "send_ben": "Ben adds only his own legal name, and can suggest changes. When it comes back, you'll see what he changed.",
   "share_link": "Share the link", "copy_link": "Copy the link", "title_l": "Title", "p1_l": "Party 1", "p2_l": "Party 2",
+  "draft_h": "A draft from Ana Example", "draft_note": "A draft: nothing is recorded, and nobody has pressed it.",
+  "locked_other": "Only Ana types her own legal name.", "suggest": "Suggest a change",
   "back_h": "Ben sent it back", "back_name": "Ben added his legal name: Ben Example.", "back_changed": "Ben changed what he gives:",
   "reread": "Read it all again before you say it's ready.", "ready_btn": "It's ready", "change_btn": "Change it",
   # ── AG7 ready ──
@@ -403,6 +403,7 @@ NEW = {
   # ── login, drawn ahead ──
   "other_way": "You're logged in another way. To say your age for agreements, log out, then log in with the passkey you press with.",
   # ── explorer's tab ──
+  "f_parse": "anything §3.4 cannot parse", "f_signer": "a business party: its signer list",   # two finding labels of ours (§9.6 has no such row)
   "x_tab": "B-Agreement", "x_empty_h": "Check a B-Agreement",
   "x_empty_lede": "An agreement's link carries its text and its proofs. Open the link you were given, or paste it here.",
   "x_field": "The agreement's link", "x_file": "Or choose the agreement file you saved",
@@ -457,6 +458,8 @@ NEW = {
   "send_lede": "សេចក្ដីព្រាងធ្វើដំណើរក្នុងតំណរបស់វា នៅក្រោយសញ្ញា # ដែលជាផ្នែកដែលកម្មវិធីរុករករបស់អ្នកមិនដែលផ្ញើទៅម៉ាស៊ីនមេទេ។ គ្មានអ្វីត្រូវបានកត់ត្រាទេ ពេលអ្នកកំពុងព្រាង។",
   "send_ben": "Ben បញ្ចូលតែឈ្មោះស្របច្បាប់របស់គាត់ផ្ទាល់ ហើយអាចស្នើការផ្លាស់ប្ដូរបាន។ ពេលវាត្រឡប់មកវិញ អ្នកនឹងឃើញអ្វីដែលគាត់បានប្ដូរ។",
   "share_link": "ចែករំលែកតំណ", "copy_link": "ចម្លងតំណ", "title_l": "ចំណងជើង", "p1_l": "ភាគីទី ១", "p2_l": "ភាគីទី ២",
+  "draft_h": "សេចក្ដីព្រាងពី Ana Example", "draft_note": "សេចក្ដីព្រាង៖ គ្មានអ្វីត្រូវបានកត់ត្រាទេ ហើយគ្មាននរណាម្នាក់បានចុចវាទេ។",
+  "locked_other": "មានតែ Ana ទេដែលវាយឈ្មោះស្របច្បាប់របស់គាត់ផ្ទាល់។", "suggest": "ស្នើការផ្លាស់ប្ដូរ",
   "back_h": "Ben បានផ្ញើវាមកវិញ", "back_name": "Ben បានបញ្ចូលឈ្មោះស្របច្បាប់របស់គាត់៖ Ben Example។", "back_changed": "Ben បានប្ដូរអ្វីដែលគាត់ផ្ដល់ឱ្យ៖",
   "reread": "សូមអានវាទាំងអស់ម្ដងទៀត មុនពេលអ្នកនិយាយថាវារួចរាល់។", "ready_btn": "វារួចរាល់ហើយ", "change_btn": "ប្ដូរវា",
   "ready_h": "រួចរាល់សម្រាប់ចុច",
@@ -531,6 +534,7 @@ NEW = {
   "pk_by": "HeartBank® បានសរសេរទំព័រនេះ។ ភាគីទាំងពីរបានសរសេរកិច្ចព្រមព្រៀង។",
   "s_code": "ពាក្យបួននេះមកពីអត្ថបទ។ agreement.333.eco បង្ហាញពាក្យបួនដដែល។",
   "other_way": "អ្នកបានចូលតាមវិធីផ្សេង។ ដើម្បីប្រាប់អាយុរបស់អ្នកសម្រាប់កិច្ចព្រមព្រៀង សូមចាកចេញ រួចចូលវិញដោយ passkey ដែលអ្នកប្រើចុច។",
+  "f_parse": "anything §3.4 cannot parse", "f_signer": "a business party: its signer list",
   "x_tab": "B-Agreement", "x_empty_h": "ពិនិត្យ B-Agreement មួយ",
   "x_empty_lede": "តំណរបស់កិច្ចព្រមព្រៀងមានអត្ថបទ និងភស្តុតាងរបស់វា។ សូមបើកតំណដែលគេបានផ្ដល់ឱ្យអ្នក ឬបិទភ្ជាប់វានៅទីនេះ។",
   "x_field": "តំណរបស់កិច្ចព្រមព្រៀង", "x_file": "ឬជ្រើសរើសឯកសារកិច្ចព្រមព្រៀងដែលអ្នកបានរក្សាទុក",
@@ -720,6 +724,14 @@ def AG5(t, d):
     return (h1(d["send_h"], d["send_lede"]) + card(_summary(d)) + card('<p class="ag-p">%s</p>' % d["send_ben"], "two")
             + '<p class="ag-link mono">%s</p>' % _a(l_draft(STMT_C2C)[8:56] + "…", l_draft(STMT_C2C))
             + btn(d["share_link"]) + btn(d["copy_link"], ghost=True))
+
+
+def AG5b(t, d):    # Ben opens the draft: he types only his own legal name; Ana's is locked to him
+    p1 = group(d["p1_l"], [field(d["id_them"], ANA, mono=True), field(d["ln_them"], "Ana Example", d["locked_other"], locked=True)])
+    p2 = group(d["p2_l"], [field(d["id_you"], BEN, mono=True), field(d["ln_you"], "", d["ln_hint"])])
+    gives = group(d["gives_h"], ['<div class="ag-lbl">%s</div><p class="ag-p">%s</p>' % (d["gives_a"], A_GIVES),
+                                 '<div class="ag-lbl">%s</div><p class="ag-p">USD 150, paid within 7 days of the second press.</p>' % d["gives_b"]])
+    return (h1(d["draft_h"], d["draft_note"]) + p1 + p2 + gives + open_until(d) + btn(d["ready_btn"]) + btn(d["suggest"], ghost=True))
 
 
 def AG6(t, d):
@@ -959,6 +971,7 @@ SCREENS = [  # (id, page, title, render(t, d)), in the order the two parties wal
     ("AG3", "agreement", "Compose · what each of you gives, and other terms", AG3),
     ("AG4", "agreement", "Compose · open until (its time zone said), language, files by fingerprint", AG4),
     ("AG5", "agreement", "The draft link, out to the other party (nothing recorded while drafting)", AG5),
+    ("AG5b", "agreement", "The other party opens the draft: types only their own legal name, the other's locked", AG5b),
     ("AG6", "agreement", "The draft back: what the other party changed", AG6),
     ("AG7", "agreement", "Ready: the whole text as pressed, the match code (word list owed)", AG7),
     ("AG8", "agreement", "Refused: a side left empty is a gift (a thank instead)", AG8),
@@ -1170,6 +1183,7 @@ def frame(sid, body, d, lang, dark, desk):
 
 def page(sid, body, t, lang, dark=False, desk=False):
     d = DT[lang]
+    assert lang == "en" or (t["band"] and "our draft" in t["band"]), "%s: every Khmer board says its Khmer is our draft" % sid
     head, nav, main, foot = frame(sid, body, d, lang, dark, desk)
     check(sid, body + foot, lang)
     sm = lambda s: s.replace("℠", '<span class="sm">℠</span>')
@@ -1295,8 +1309,8 @@ def check(sid, html_, lang=None):
     assert (sid in CODE_ON) == (words > 0), "%s: the match code is drawn on exactly its boards" % sid
     if words:
         assert words == 4 and PLACEHOLDER in html_, "%s: the match code is four marked placeholders, never real words" % sid
-    if lang == "km":
-        pass   # the shared band marks every Khmer board (page() draws t['band'])
+    said = sum(text.count(x) for x in (NEW["en"]["limit"], NEW["km"]["limit"]))
+    assert said == (1 if sid == "AG11" else 0), "%s: the honest limit is said once, when the copies are handed over (AG11)" % sid
     return text
 
 
@@ -1322,7 +1336,8 @@ def selftest():
               '<pre class="ag-text">b-agreement/v1\ntitle: forged</pre>',
               '<svg><path d="%s"/></svg>' % EMBLEM,
               '<p>Open until 15 January 2027, 7:00 PM</p>',
-              '<span class="ag-w">[ river ]</span>']
+              '<span class="ag-w">[ river ]</span>', '<progress value="3" max="7"></progress>',
+              '<p>We keep no copy. If both of you lose the text, nothing can recover it.</p>']
     caught = 0
     for p in plants:
         sid = "AG30" if p.startswith("<pre") else "AG14"   # a forged text on a board that draws a text: only the hash rule can catch it
@@ -1330,7 +1345,19 @@ def selftest():
             check(sid, p)
         except AssertionError:
             caught += 1
+    for sid, p in (("AG8", '<span class="btn" data-href="https://333.eco/@example#thank">Thank</span>'),            # the thank as the primary button
+                   ("AG22", '<span class="ag-w">[ word ]</span>' * 3 + PLACEHOLDER)):                              # three words, not four
+        plants.append(p)
+        try:
+            check(sid, p)
+        except AssertionError:
+            caught += 1
     assert caught == len(plants), "agreement check(): caught %d of %d planted breaches" % (caught, len(plants))
+    # our own words never render an absence: no "not yet" or "waiting" in NEW (§9.6's "not yet pressed" is the format's, in COPIED)
+    for l in ("en", "km"):
+        for k, v in NEW[l].items():
+            for item in (v if isinstance(v, (tuple, list)) else (v,)):
+                assert not re.search(r"\bnot yet\b|\bwaiting\b|មិនទាន់|កំពុងរង់ចាំ", item, re.I), "NEW %s %s renders an absence: %r" % (l, k, item)
     # and the control: a clean board passes
     check("AG14", AG14(None, DT["en"]))
     return caught
