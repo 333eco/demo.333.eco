@@ -8,11 +8,11 @@ B-Skill, each one press for one named action, B-Studio as the app that asks.
 
 sign.333.eco is live, so its frame and every word it already says are COPIED from its code, each cited: the Sign page's words
 from `services/sign/src/sign-text.ts` SIGN_TEXT (file signing), Confirm's from `services/sign/src/app.ts` (the `confirm` table,
-lines 133-134, sign `7f1efa0`). Only the words in NEW are ours. The footer row and the language toggle are B-Agreement's
+lines 133-134, sign `7f1efa0`, its lede as changed in `1054ba2` / live `e299168`). Only the words in NEW are ours. The footer row and the language toggle are B-Agreement's
 frame (agreement_boards), drawn from the same live host.
 
-⚠️ Copied as live and flagged, never fixed here: Confirm's lede says the passkey "shows a person, not a program". MA memory's
-B-Mail ruling says a press shows a passkey, never a person. The words are sign.333.eco's; the question is the founder's.
+Confirm's lede follows sign.333.eco as live since b-00114-gfl (2026-12-07, founder: "change it"): a press shows that a passkey
+confirmed, never a person.
 
 Checked at build time (`check()`, the footer too; `selftest()` plants a breach of every rule first): never *sign in*; never
 *verified*, *safe* or *secure* (a scan reports, never vouches); never *fork* (lay copy says *your own version*); never a
@@ -77,7 +77,7 @@ COPIED = {  # sign.333.eco, as live (sign 7f1efa0)
         "foot": "sign.333.eco · no passwords · only a passkey can sign",
         # services/sign/src/app.ts, the confirm table (lines 133-134)
         "cf_title": "Confirm it's you", "cf_asks": "{app} asks you to confirm:",
-        "cf_lede": "Your passkey shows a person, not a program, is doing this. Nothing is made public, and the app learns only that you confirmed.",
+        "cf_lede": "This press shows that your passkey confirmed it, not who held it. Nothing is made public, and the app learns only that you confirmed.",
         "cf_go": "Confirm with your passkey", "cf_no": "Not now", "cf_as": "as {n}",
     },
     "km": {
@@ -89,7 +89,7 @@ COPIED = {  # sign.333.eco, as live (sign 7f1efa0)
         "cancelled": "មិនបានចុះហត្ថលេខាទេ។ មិនទាន់មាន passkey? សូមបង្កើតមួយខាងក្រោម។", "fingerprint": "ស្នាមម្រាមដៃ",
         "foot": "sign.333.eco · គ្មានពាក្យសម្ងាត់ · មានតែ passkey ទេដែលអាចចុះហត្ថលេខាបាន",
         "cf_title": "បញ្ជាក់ថាជាអ្នក", "cf_asks": "{app} សុំឱ្យអ្នកបញ្ជាក់៖",
-        "cf_lede": "សោសម្ងាត់របស់អ្នកបង្ហាញថាមនុស្សម្នាក់ មិនមែនកម្មវិធីទេ ដែលកំពុងធ្វើរឿងនេះ។ គ្មានអ្វីត្រូវបានផ្សព្វផ្សាយជាសាធារណៈទេ ហើយកម្មវិធីដឹងតែថាអ្នកបានបញ្ជាក់ប៉ុណ្ណោះ។",
+        "cf_lede": "ការចុចនេះបង្ហាញថា សោសម្ងាត់របស់អ្នកបានបញ្ជាក់វា មិនមែនថាអ្នកណាកាន់វាទេ។ គ្មានអ្វីត្រូវបានផ្សព្វផ្សាយជាសាធារណៈទេ ហើយកម្មវិធីដឹងតែថាអ្នកបានបញ្ជាក់ប៉ុណ្ណោះ។",
         "cf_go": "បញ្ជាក់ដោយសោសម្ងាត់របស់អ្នក", "cf_no": "មិនមែនពេលនេះ", "cf_as": "ជា {n}",
     },
 }
