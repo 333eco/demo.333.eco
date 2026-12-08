@@ -28,6 +28,7 @@ import minors_boards as Y
 import kinship_boards as N
 import forest_boards as F
 import agreement_boards as AG
+import bskill_boards as BS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 390, 844
@@ -1050,6 +1051,13 @@ def _ag(f):
     return lambda t: f(t, AG.DT["km" if t is T["km"] else "en"])
 SCREENS += [(i, p, n, _ag(f)) for i, p, n, f in AG.SCREENS]
 DESKTOP += [(i, p, n, _ag(f)) for i, p, n, f in AG.DESKTOP]
+# B-Studio's presses on sign.333.eco (A801, drawn before built): sign's own frame (BS.page), its live words copied and cited, only B-Studio's
+# lines new; its rules (BS.check, with a self-test that plants every breach first) run on every board. Its stylesheet is agreement.css, unchanged.
+BS.MARK = mark()
+BS.selftest()
+def _bs(f):
+    return lambda t: f(t, BS.DT["km" if t is T["km"] else "en"])
+SCREENS += [(i, p, n, _bs(f)) for i, p, n, f in BS.SCREENS]
 
 
 def page(sid, render, lang, dark=False, desk=False):
@@ -1058,6 +1066,8 @@ def page(sid, render, lang, dark=False, desk=False):
         return PH.page(sid, render(t), t, "km" if lang == "km" else "en", dark)
     if sid in AG.IDS:
         return AG.page(sid, render(t), t, "km" if lang == "km" else "en", dark, desk)
+    if sid in BS.IDS:
+        return BS.page(sid, render(t), t, "km" if lang == "km" else "en", dark)
     if sid in N.IDS:
         body = render(t)
         assert "notar" not in body.lower(), "%s: 'notary' is barred in public copy" % sid
@@ -1137,8 +1147,8 @@ def main():
     def hh(f): return max(H, int(hts.get(f, H)))
     tall_en = max([H] + [int(v) for k, v in hts.items() if not k.endswith("Km.html")])
     tall_km = max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html")])
-    boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0, "agreement": 0}
-    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}, {"id": "agreement", "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"}]
+    boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0, "agreement": 0, "bskill": 0}
+    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}, {"id": "agreement", "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"}, BS.PAGE]
     rowy = {"en": 0, "km": tall_en + 160}
     for sid, pg, title, render in SCREENS:
         for lang in ("en", "km"):
@@ -1148,7 +1158,7 @@ def main():
                            "w": W, "h": hh(f), "x": col[pg] * (W + 80), "y": rowy[lang]})
         col[pg] += 1
     dk = {}
-    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship"), ("N56", "kinship")) + tuple((x, "agreement") for x in AG.DARK):  # one dark pass per surface (Default 6)
+    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship"), ("N56", "kinship")) + tuple((x, "agreement") for x in AG.DARK) + tuple((x, "bskill") for x in BS.DARK):  # one dark pass per surface (Default 6)
         f = "%sDark.html" % sid
         render = dict((s[0], s[3]) for s in SCREENS)[sid]
         io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(page(sid, render, "en", dark=True).replace("@CSSV@", cssv))

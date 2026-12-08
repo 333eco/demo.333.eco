@@ -55,6 +55,10 @@
   {
    "id": "agreement",
    "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"
+  },
+  {
+   "id": "bskill",
+   "name": "B-Studio's presses · sign.333.eco (A801)"
   }
  ],
  "artboards": [
@@ -5549,6 +5553,168 @@
    "y": 2676
   },
   {
+   "file": "SK1.html",
+   "page": "bskill",
+   "title": "SK1 · Sign a B-Skill version (sign.333.eco), English",
+   "w": 390,
+   "h": 1653,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "SK1Km.html",
+   "page": "bskill",
+   "title": "SK1 · Sign a B-Skill version (sign.333.eco), Khmer",
+   "w": 390,
+   "h": 1793,
+   "x": 0,
+   "y": 2676
+  },
+  {
+   "file": "SK2.html",
+   "page": "bskill",
+   "title": "SK2 · Sign your own version of someone's B-Skill, English",
+   "w": 390,
+   "h": 1801,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "SK2Km.html",
+   "page": "bskill",
+   "title": "SK2 · Sign your own version of someone's B-Skill, Khmer",
+   "w": 390,
+   "h": 1921,
+   "x": 470,
+   "y": 2676
+  },
+  {
+   "file": "SK3.html",
+   "page": "bskill",
+   "title": "SK3 · Sign with a scan finding showing, English",
+   "w": 390,
+   "h": 1766,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "SK3Km.html",
+   "page": "bskill",
+   "title": "SK3 · Sign with a scan finding showing, Khmer",
+   "w": 390,
+   "h": 1915,
+   "x": 940,
+   "y": 2676
+  },
+  {
+   "file": "SK4.html",
+   "page": "bskill",
+   "title": "SK4 · Signed, English",
+   "w": 390,
+   "h": 844,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "SK4Km.html",
+   "page": "bskill",
+   "title": "SK4 · Signed, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1410,
+   "y": 2676
+  },
+  {
+   "file": "SK5.html",
+   "page": "bskill",
+   "title": "SK5 · That passkey doesn't sign as @you, English",
+   "w": 390,
+   "h": 1707,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "SK5Km.html",
+   "page": "bskill",
+   "title": "SK5 · That passkey doesn't sign as @you, Khmer",
+   "w": 390,
+   "h": 1876,
+   "x": 1880,
+   "y": 2676
+  },
+  {
+   "file": "SK6.html",
+   "page": "bskill",
+   "title": "SK6 · The request timed out, English",
+   "w": 390,
+   "h": 1686,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "SK6Km.html",
+   "page": "bskill",
+   "title": "SK6 · The request timed out, Khmer",
+   "w": 390,
+   "h": 1853,
+   "x": 2350,
+   "y": 2676
+  },
+  {
+   "file": "SK7.html",
+   "page": "bskill",
+   "title": "SK7 · Confirm: installing a B-Skill, English",
+   "w": 390,
+   "h": 844,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "SK7Km.html",
+   "page": "bskill",
+   "title": "SK7 · Confirm: installing a B-Skill, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2820,
+   "y": 2676
+  },
+  {
+   "file": "SK8.html",
+   "page": "bskill",
+   "title": "SK8 · Confirm: buying a B-Skill, English",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "SK8Km.html",
+   "page": "bskill",
+   "title": "SK8 · Confirm: buying a B-Skill, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3290,
+   "y": 2676
+  },
+  {
+   "file": "SK9.html",
+   "page": "bskill",
+   "title": "SK9 · Confirm: giving a B-Skill privately, English",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "SK9Km.html",
+   "page": "bskill",
+   "title": "SK9 · Confirm: giving a B-Skill privately, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3760,
+   "y": 2676
+  },
+  {
    "file": "R1Dark.html",
    "page": "registry",
    "title": "R1 · dark pass, English",
@@ -5717,6 +5883,15 @@
    "w": 390,
    "h": 1797,
    "x": 1410,
+   "y": 5576
+  },
+  {
+   "file": "SK1Dark.html",
+   "page": "bskill",
+   "title": "SK1 · dark pass, English",
+   "w": 390,
+   "h": 1653,
+   "x": 0,
    "y": 5576
   },
   {
