@@ -59,6 +59,10 @@
   {
    "id": "bskill",
    "name": "B-Studio's presses · sign.333.eco (A801)"
+  },
+  {
+   "id": "vault",
+   "name": "B-Vault · files locked with your passkey · sign.333.eco (A796 M1)"
   }
  ],
  "artboards": [
@@ -5715,6 +5719,222 @@
    "y": 2676
   },
   {
+   "file": "V1.html",
+   "page": "vault",
+   "title": "V1 · Lock your files with your passkey (first visit, /vault), English",
+   "w": 390,
+   "h": 844,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "V1Km.html",
+   "page": "vault",
+   "title": "V1 · Lock your files with your passkey (first visit, /vault), Khmer",
+   "w": 390,
+   "h": 946,
+   "x": 0,
+   "y": 2676
+  },
+  {
+   "file": "V2.html",
+   "page": "vault",
+   "title": "V2 · Set up: add your other phone too (second passkey), English",
+   "w": 390,
+   "h": 844,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "V2Km.html",
+   "page": "vault",
+   "title": "V2 · Set up: add your other phone too (second passkey), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 470,
+   "y": 2676
+  },
+  {
+   "file": "V3.html",
+   "page": "vault",
+   "title": "V3 · Set up: a code only you keep (optional, printed), English",
+   "w": 390,
+   "h": 922,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "V3Km.html",
+   "page": "vault",
+   "title": "V3 · Set up: a code only you keep (optional, printed), Khmer",
+   "w": 390,
+   "h": 1107,
+   "x": 940,
+   "y": 2676
+  },
+  {
+   "file": "V4.html",
+   "page": "vault",
+   "title": "V4 · Your locked files, English",
+   "w": 390,
+   "h": 1106,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "V4Km.html",
+   "page": "vault",
+   "title": "V4 · Your locked files, Khmer",
+   "w": 390,
+   "h": 1361,
+   "x": 1410,
+   "y": 2676
+  },
+  {
+   "file": "V5.html",
+   "page": "vault",
+   "title": "V5 · A file locked, English",
+   "w": 390,
+   "h": 844,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "V5Km.html",
+   "page": "vault",
+   "title": "V5 · A file locked, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1880,
+   "y": 2676
+  },
+  {
+   "file": "V6.html",
+   "page": "vault",
+   "title": "V6 · A file opened on this device, English",
+   "w": 390,
+   "h": 844,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "V6Km.html",
+   "page": "vault",
+   "title": "V6 · A file opened on this device, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2350,
+   "y": 2676
+  },
+  {
+   "file": "V7.html",
+   "page": "vault",
+   "title": "V7 · This device can't lock a file (F2: nothing kept), English",
+   "w": 390,
+   "h": 866,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "V7Km.html",
+   "page": "vault",
+   "title": "V7 · This device can't lock a file (F2: nothing kept), Khmer",
+   "w": 390,
+   "h": 1014,
+   "x": 2820,
+   "y": 2676
+  },
+  {
+   "file": "V8.html",
+   "page": "vault",
+   "title": "V8 · Back up your secrets (/vault/backup, for anyone), English",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "V8Km.html",
+   "page": "vault",
+   "title": "V8 · Back up your secrets (/vault/backup, for anyone), Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3290,
+   "y": 2676
+  },
+  {
+   "file": "V9.html",
+   "page": "vault",
+   "title": "V9 · Your secrets backup, opened on a new device, English",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "V9Km.html",
+   "page": "vault",
+   "title": "V9 · Your secrets backup, opened on a new device, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3760,
+   "y": 2676
+  },
+  {
+   "file": "V10.html",
+   "page": "vault",
+   "title": "V10 · An agreement copy handed over by agreement.333.eco, English",
+   "w": 390,
+   "h": 844,
+   "x": 4230,
+   "y": 0
+  },
+  {
+   "file": "V10Km.html",
+   "page": "vault",
+   "title": "V10 · An agreement copy handed over by agreement.333.eco, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 4230,
+   "y": 2676
+  },
+  {
+   "file": "V11.html",
+   "page": "vault",
+   "title": "V11 · Remove a passkey, English",
+   "w": 390,
+   "h": 1094,
+   "x": 4700,
+   "y": 0
+  },
+  {
+   "file": "V11Km.html",
+   "page": "vault",
+   "title": "V11 · Remove a passkey, Khmer",
+   "w": 390,
+   "h": 1349,
+   "x": 4700,
+   "y": 2676
+  },
+  {
+   "file": "V12.html",
+   "page": "vault",
+   "title": "V12 · Your locked files: logged out · no balance, English",
+   "w": 390,
+   "h": 844,
+   "x": 5170,
+   "y": 0
+  },
+  {
+   "file": "V12Km.html",
+   "page": "vault",
+   "title": "V12 · Your locked files: logged out · no balance, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 5170,
+   "y": 2676
+  },
+  {
    "file": "R1Dark.html",
    "page": "registry",
    "title": "R1 · dark pass, English",
@@ -5891,6 +6111,15 @@
    "title": "SK1 · dark pass, English",
    "w": 390,
    "h": 1653,
+   "x": 0,
+   "y": 5576
+  },
+  {
+   "file": "V4Dark.html",
+   "page": "vault",
+   "title": "V4 · dark pass, English",
+   "w": 390,
+   "h": 1106,
    "x": 0,
    "y": 5576
   },
