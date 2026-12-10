@@ -105,7 +105,7 @@ NEW = {
         "v11_keep": "Keep it", "v11_rm": "Remove the passkey",
         # V12, the other states
         "v12_h": "Your locked files: two other states",
-        "v12_a": "Not logged in", "v12_ap": "Log in to see the files you locked.", "v12_ab": "Log in",
+        "v12_a": "Before your press", "v12_ap": "Press your passkey to see the files you locked. The press is how this page knows it's you.", "v12_ab": "Open with your passkey",
         "v12_b": "No balance connected", "v12_bp": "Keeping a locked copy needs a connected balance at billing.thonly.com.", "v12_bb": "Connect your balance",
     },
     "km": {
@@ -170,7 +170,7 @@ NEW = {
         "v11_l": "ទូរសព្ទ Android នឹងលែងបើកឯកសារដែលអ្នកបានចាក់សោទៀតហើយ។ ឯកសាររបស់អ្នកនៅដដែល ហើយ passkey ផ្សេងទៀតរបស់អ្នកនៅតែបើកវាបាន។",
         "v11_keep": "ទុកវា", "v11_rm": "ដក passkey ចេញ",
         "v12_h": "ឯកសារដែលអ្នកបានចាក់សោ៖ ស្ថានភាពពីរផ្សេងទៀត",
-        "v12_a": "មិនទាន់ចូល", "v12_ap": "ចូល ដើម្បីមើលឯកសារដែលអ្នកបានចាក់សោ។", "v12_ab": "ចូល",
+        "v12_a": "មុនពេលអ្នកចុច", "v12_ap": "ចុច passkey របស់អ្នក ដើម្បីមើលឯកសារដែលអ្នកបានចាក់សោ។ ការចុចគឺជារបៀបដែលទំព័រនេះដឹងថាជាអ្នក។", "v12_ab": "បើកដោយ passkey របស់អ្នក",
         "v12_b": "មិនទាន់ភ្ជាប់សមតុល្យ", "v12_bp": "ការរក្សាច្បាប់ចម្លងដែលបានចាក់សោ ត្រូវការសមតុល្យដែលបានភ្ជាប់នៅ billing.thonly.com។", "v12_bb": "ភ្ជាប់សមតុល្យរបស់អ្នក",
     },
 }
@@ -302,7 +302,7 @@ SCREENS = [  # (id, page, title, render(t, d))
     ("V9", "vault", "Your secrets backup, opened on a new device", V9),
     ("V10", "vault", "An agreement copy handed over by agreement.333.eco", V10),
     ("V11", "vault", "Remove a passkey", V11),
-    ("V12", "vault", "Your locked files: logged out · no balance", V12),
+    ("V12", "vault", "Your locked files: before the press · no balance (founder 2026-12-10: the press is the log-in)", V12),
 ]
 IDS = {s[0] for s in SCREENS}
 DARK = ("V4",)
