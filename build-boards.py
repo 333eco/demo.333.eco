@@ -30,6 +30,7 @@ import forest_boards as F
 import agreement_boards as AG
 import bskill_boards as BS
 import vault_boards as VB
+import news_boards as NW
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 390, 844
@@ -1066,6 +1067,13 @@ VB.selftest()
 def _vb(f):
     return lambda t: f(t, VB.DT["km" if t is T["km"] else "en"])
 SCREENS += [(i, p, n, _vb(f)) for i, p, n, f in VB.SCREENS]
+# news.333.eco (SPEC draft 2, founder 2026-12-21 "approve all"): the public What's New, drawn before it is built.
+NW.selftest()
+def _nw(f):
+    return lambda t: f(t, NW.DT["km" if t is T["km"] else "en"])
+SCREENS += [(i, p, n, _nw(f)) for i, p, n, f in NW.SCREENS]
+DESKTOP += [(i, p, n, _nw(f)) for i, p, n, f in NW.DESKTOP]
+PUBLIC |= NW.PUBLIC
 
 
 def page(sid, render, lang, dark=False, desk=False):
@@ -1078,6 +1086,37 @@ def page(sid, render, lang, dark=False, desk=False):
         return BS.page(sid, render(t), t, "km" if lang == "km" else "en", dark)
     if sid in VB.IDS:
         return VB.page(sid, render(t), t, "km" if lang == "km" else "en", dark)
+    if sid in NW.IDS:
+        body = render(t).replace("℠", '<span class="sm">℠</span>')
+        foot = NW.DT["km" if lang == "km" else "en"]["foot"]
+        NW.check(sid, body + "<footer>" + foot + "</footer>")
+        assert not re.search(r"\bsign[\s-]?in\b", body, re.I), "%s: 'sign in' is barred (Default 10)" % sid
+        themes = "".join('<span%s>%s</span>' % (' class="on"' if i == (2 if dark else 0) else "", x) for i, x in enumerate(t["theme"]))
+        langs = "".join('<span%s>%s</span>' % (' class="on"' if (i == 0) == (lang == "en") else "", x) for i, x in enumerate(t["lang"]))
+        prod = NW.DT["km" if lang == "km" else "en"]["prod"]
+        return ("""<!doctype html>
+<html lang="%s" class="%s%s%s">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=%d">
+<meta name="googlebot" content="noindex,nofollow"><meta name="bingbot" content="noindex,nofollow">
+<meta name="slurp" content="noindex,nofollow"><meta name="yandex" content="noindex,nofollow">
+<title>333.eco drawings · %s</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="board.css?v=@CSSV@">
+</head>
+<body>
+%s<div class="app">
+<header><span class="hl">%s <span class="prod">%s</span></span><span class="hr"><span class="seg">%s</span>%s</span></header>
+%s
+<footer><span>%s</span><span class="seg">%s</span></footer>
+</div>
+</body>
+</html>
+""" % ("km" if lang == "km" else "en", "km" if lang == "km" else "en", " dark" if dark else "", " desk" if desk else "", 1280 if desk else W, sid,
+       '<div class="band">%s</div>' % t["band"] if t["band"] else "", mark(), prod,
+       langs, ('<span class="sharebtn" aria-label="%s">%s</span>' % (t["o_share"], SHARE)) if sid in PUBLIC else "", body, foot, themes))
     if sid in N.IDS:
         body = render(t)
         assert "notar" not in body.lower(), "%s: 'notary' is barred in public copy" % sid
@@ -1147,7 +1186,7 @@ def page(sid, render, lang, dark=False, desk=False):
 
 
 def main():
-    css = brand_css(CSS + R.CSS + DV.CSS + BL.CSS + KP.CSS + GV.CSS + MK.CSS + LG.CSS + PH.CSS + BT.CSS + Y.CSS + N.CSS) + motion()
+    css = brand_css(CSS + R.CSS + DV.CSS + BL.CSS + KP.CSS + GV.CSS + MK.CSS + LG.CSS + PH.CSS + BT.CSS + Y.CSS + N.CSS + NW.CSS) + motion()
     io.open(os.path.join(HERE, "board.css"), "w", encoding="utf-8").write(css)
     AG.write_css(HERE)  # agreement.css, B-Agreement's own (its boards stamp its own hash)
     import hashlib
@@ -1157,8 +1196,8 @@ def main():
     def hh(f): return max(H, int(hts.get(f, H)))
     tall_en = max([H] + [int(v) for k, v in hts.items() if not k.endswith("Km.html")])
     tall_km = max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html")])
-    boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0, "agreement": 0, "bskill": 0, "vault": 0}
-    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}, {"id": "agreement", "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"}, BS.PAGE, VB.PAGE]
+    boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0, "agreement": 0, "bskill": 0, "vault": 0, "news": 0}
+    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}, {"id": "agreement", "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"}, BS.PAGE, VB.PAGE, {"id": "news", "name": "news.333.eco"}]
     rowy = {"en": 0, "km": tall_en + 160}
     for sid, pg, title, render in SCREENS:
         for lang in ("en", "km"):
@@ -1168,7 +1207,7 @@ def main():
                            "w": W, "h": hh(f), "x": col[pg] * (W + 80), "y": rowy[lang]})
         col[pg] += 1
     dk = {}
-    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship"), ("N56", "kinship")) + tuple((x, "agreement") for x in AG.DARK) + tuple((x, "bskill") for x in BS.DARK) + tuple((x, "vault") for x in VB.DARK):  # one dark pass per surface (Default 6)
+    for sid, pg in (("R1", "registry"), ("L1", "login"), ("S1", "sign"), ("E1", "explorer"), ("D1", "developers"), ("B1", "blink"), ("K1", "origin"), ("G7", "origin"), ("M4", "origin"), ("T2", "legal"), ("P6", "poh"), ("CS2", "bmail"), ("Y10", "minors"), ("N13", "kinship"), ("N56", "kinship")) + tuple((x, "agreement") for x in AG.DARK) + tuple((x, "bskill") for x in BS.DARK) + tuple((x, "vault") for x in VB.DARK) + tuple((x, "news") for x in NW.DARK):  # one dark pass per surface (Default 6)
         f = "%sDark.html" % sid
         render = dict((s[0], s[3]) for s in SCREENS)[sid]
         io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(page(sid, render, "en", dark=True).replace("@CSSV@", cssv))
@@ -1180,7 +1219,7 @@ def main():
     ydesk = rowy["km"] + tall_km + 160 + tall_dark + 160
     # the Khmer desktop row sits below the TALLEST English desktop board, never a fixed 1100
     tall_desk_en = max([800] + [int(hts.get("%s.html" % d[0], 800)) for d in DESKTOP])
-    dcol = {"registry": 0, "explorer": 0, "origin": 0, "developers": 0, "legal": 0, "agreement": 0}
+    dcol = {"registry": 0, "explorer": 0, "origin": 0, "developers": 0, "legal": 0, "agreement": 0, "news": 0}
     for sid, pg, title, render in DESKTOP:
         for lang in ("en", "km"):
             f = "%s%s.html" % (sid, "" if lang == "en" else "Km")

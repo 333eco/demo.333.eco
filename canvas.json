@@ -63,6 +63,10 @@
   {
    "id": "vault",
    "name": "B-Vault · files locked with your passkey · sign.333.eco (A796 M1)"
+  },
+  {
+   "id": "news",
+   "name": "news.333.eco"
   }
  ],
  "artboards": [
@@ -5777,7 +5781,7 @@
    "page": "vault",
    "title": "V4 · Your locked files, English",
    "w": 390,
-   "h": 1106,
+   "h": 1093,
    "x": 1410,
    "y": 0
   },
@@ -5786,7 +5790,7 @@
    "page": "vault",
    "title": "V4 · Your locked files, Khmer",
    "w": 390,
-   "h": 1361,
+   "h": 1348,
    "x": 1410,
    "y": 2676
   },
@@ -5903,7 +5907,7 @@
    "page": "vault",
    "title": "V11 · Remove a passkey, English",
    "w": 390,
-   "h": 1094,
+   "h": 1081,
    "x": 4700,
    "y": 0
   },
@@ -5912,7 +5916,7 @@
    "page": "vault",
    "title": "V11 · Remove a passkey, Khmer",
    "w": 390,
-   "h": 1349,
+   "h": 1336,
    "x": 4700,
    "y": 2676
   },
@@ -5932,6 +5936,132 @@
    "w": 390,
    "h": 869,
    "x": 5170,
+   "y": 2676
+  },
+  {
+   "file": "NW1.html",
+   "page": "news",
+   "title": "NW1 · What's new, the list, English",
+   "w": 390,
+   "h": 844,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "NW1Km.html",
+   "page": "news",
+   "title": "NW1 · What's new, the list, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 0,
+   "y": 2676
+  },
+  {
+   "file": "NW2.html",
+   "page": "news",
+   "title": "NW2 · One note, with Share on X, English",
+   "w": 390,
+   "h": 844,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "NW2Km.html",
+   "page": "news",
+   "title": "NW2 · One note, with Share on X, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 470,
+   "y": 2676
+  },
+  {
+   "file": "NW3.html",
+   "page": "news",
+   "title": "NW3 · A correction, and the earlier note it names, English",
+   "w": 390,
+   "h": 844,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "NW3Km.html",
+   "page": "news",
+   "title": "NW3 · A correction, and the earlier note it names, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 940,
+   "y": 2676
+  },
+  {
+   "file": "NW4.html",
+   "page": "news",
+   "title": "NW4 · An address that is not a note, English",
+   "w": 390,
+   "h": 844,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "NW4Km.html",
+   "page": "news",
+   "title": "NW4 · An address that is not a note, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1410,
+   "y": 2676
+  },
+  {
+   "file": "NW5.html",
+   "page": "news",
+   "title": "NW5 · A note about a named person, with no share button, English",
+   "w": 390,
+   "h": 844,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "NW5Km.html",
+   "page": "news",
+   "title": "NW5 · A note about a named person, with no share button, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 1880,
+   "y": 2676
+  },
+  {
+   "file": "NW6.html",
+   "page": "news",
+   "title": "NW6 · Terms of use, a draft, English",
+   "w": 390,
+   "h": 844,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "NW6Km.html",
+   "page": "news",
+   "title": "NW6 · Terms of use, a draft, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2350,
+   "y": 2676
+  },
+  {
+   "file": "NW7.html",
+   "page": "news",
+   "title": "NW7 · Privacy policy, a draft, English",
+   "w": 390,
+   "h": 844,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "NW7Km.html",
+   "page": "news",
+   "title": "NW7 · Privacy policy, a draft, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 2820,
    "y": 2676
   },
   {
@@ -6119,7 +6249,16 @@
    "page": "vault",
    "title": "V4 · dark pass, English",
    "w": 390,
-   "h": 1106,
+   "h": 1093,
+   "x": 0,
+   "y": 5576
+  },
+  {
+   "file": "NW1Dark.html",
+   "page": "news",
+   "title": "NW1 · dark pass, English",
+   "w": 390,
+   "h": 844,
    "x": 0,
    "y": 5576
   },
@@ -6355,6 +6494,24 @@
    "w": 1280,
    "h": 1119,
    "x": 1400,
+   "y": 9359
+  },
+  {
+   "file": "NW1D.html",
+   "page": "news",
+   "title": "NW1D · What's new, the list, desktop, English",
+   "w": 1280,
+   "h": 800,
+   "x": 0,
+   "y": 7726
+  },
+  {
+   "file": "NW1DKm.html",
+   "page": "news",
+   "title": "NW1D · What's new, the list, desktop, Khmer",
+   "w": 1280,
+   "h": 811,
+   "x": 0,
    "y": 9359
   },
   {

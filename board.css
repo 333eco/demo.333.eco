@@ -493,6 +493,15 @@ footer.nf p{margin:0 0 8px}
 .nf .frow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .nf .frow p{margin:0}
 .nf .lnk{color:var(--ink-dim);text-decoration:underline}
+
+.nwrow{display:block;padding:14px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.nwrow .d{color:var(--ink-dim);font-size:13px;margin:0 0 4px}
+.nwrow .t{font-size:16px;line-height:1.4;margin:0}
+.nwrow .s{color:var(--accent);font-size:13px;margin:6px 0 0}
+.nwaddr{font:13px/1.4 var(--font-mono);color:var(--ink-dim);word-break:break-all;margin:8px 0 14px}
+.nwshare{display:inline-flex;width:max-content;margin:8px 12px 0 0;padding:8px 14px;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);font-size:14px}
+.nwopen{display:inline-block;margin:8px 0 0;color:var(--accent);font-size:15px}
+.nwbanner{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;color:var(--ink-dim);font-size:14px}
 html{--beat-duration:1.5s;--beat-delay:0s}
 /* ============================================================================
    MOTION — the heartbeat
