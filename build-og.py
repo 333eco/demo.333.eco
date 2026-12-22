@@ -79,6 +79,12 @@ def emblem(size_em=".92em"):
             '<path fill="currentColor" d="%s"/></svg>' % (size_em, size_em, EMBLEM))
 
 
+def hearts():
+    """333.eco's own logo, the three hearts (brand.333.eco/logos; founder 2026-12-22)."""
+    s = io.open(os.path.join(HERE, "..", "brand.333.eco", "logos", "factory333-dark.svg"), encoding="utf-8").read()
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="3 22 94 56" style="width:1.75em;height:1.04em;flex:none"', s, count=1)
+
+
 # The live site's card: the front door's own line and ladder, in the site's dark colors. No "demo", no "drawings".
 SITE_CARD = """<style>
   :root{--ink:@D_INK@;--ink-dim:@D_INK_DIM@;--ink-faint:@D_INK_FAINT@;--surface:@D_SURFACE@;
@@ -104,7 +110,7 @@ CARDS = {
               '<h1 style="font-size:70px;margin-bottom:22px;white-space:nowrap">Pay now. Pay later. Thank after.</h1>'
               '<p class="wide">Hold an @name or a #tag, and make your page. Drawings, in English and Khmer.</p></div>',
     "og-site.png": SITE_CARD + '<div class="inner">'
-              '<div class="site">' + emblem("1em") + '333.eco</div>'
+              '<div class="site">' + hearts() + '333.eco</div>'
               '<h1 class="one">Pay now. Pay later. Thank after.</h1>'
               + rb.ladder() + '</div>',
 }
