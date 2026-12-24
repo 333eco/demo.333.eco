@@ -37,7 +37,7 @@ def motes(desk):
     """Letters from the scripts the library is written in, rising in the light."""
     r = random.Random(7); L = list("aeghknrsty") + ["ā", "ñ", "ṭ", "ក", "ខ", "ធ", "ម", "ស", "&", "?", "“"]; o = []
     for i in range(30 if desk else 15):
-        x = r.uniform(54, 97) if desk else r.uniform(30, 96); y = r.uniform(4, 52) if desk else r.uniform(48, 60)
+        x = r.uniform(62, 97) if desk else r.uniform(30, 96); y = r.uniform(4, 52) if desk else r.uniform(48, 60)
         o.append('<i style="left:%.1f%%;top:%.1f%%;font-size:%dpx;opacity:%.2f;transform:rotate(%ddeg)">%s</i>' % (x, y, r.choice((12, 14, 16, 20, 28)), r.uniform(.16, .5), r.randint(-24, 24), L[i % len(L)]))
     return '<div class="motes" aria-hidden="true">%s</div>' % "".join(o)
 

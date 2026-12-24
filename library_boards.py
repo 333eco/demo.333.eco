@@ -148,6 +148,7 @@ def landing(t, km, desk):
 
 
 def rows(ps, t, km, ex=None):
+    newest_first(ps)
     return '<ul class="list">%s</ul>' % "".join('<li><a href="%s"><span class="m"><i class="dot %s"></i>%s · %s%s</span><b>%s</b>%s</a></li>' % (
         p["u"], p["s"], t["sh"][p["s"]][0], date(p, t, km), '<span class="pill">%s</span>' % t["held"] if p.get("h") else "", esc(p["t"]), ("<p lang='en'>%s</p>" % ex[p["g"]]) if ex else "") for p in ps)
 
@@ -163,7 +164,7 @@ def one(t, km, desk):
 def found(t, km, desk):
     s = D["search"]; by = {p["g"]: p for p in P}
     ex = {f["g"]: re.sub(r"(?i)(%s\w*)" % s["q"], r"<mark>\1</mark>", esc(f["x"])) for f in s["found"]}
-    return top(t, km, t["found"] % s["q"], "", s["q"]) + rows([by[f["g"]] for f in s["found"]], t, km, ex)
+    return top(t, km, t["found"] % s["q"], "", s["q"]) + rows(sorted((by[f["g"]] for f in s["found"]), key=lambda p: p["d"], reverse=True), t, km, ex)
 
 
 def empty(h, p, b, href, tag="h2"):
@@ -211,6 +212,12 @@ BARRED = ((r"read it here", "the reader isn't built"), (r"(match|same as|equal)\
           (r"visits are counted", "this page counts none"), (r"\bsign[\s-]?in\b", "Default 10"), (r"\bthe estate\b", "never in public copy"), (r"fonts\.g(oogleapis|static)", "nothing loads from outside"), (r"min(ute)? read|continue reading", "refused in the spec"))
 
 
+def newest_first(ps):
+    """The only order the library uses, search included: never relevance, never most read."""
+    d = [p["d"] for p in ps]
+    assert d == sorted(d, reverse=True), "a list that is not newest first"
+
+
 def check(sid, page):
     text = re.sub(r"<svg.*?</svg>", "", page, flags=re.S); own = re.sub(r'<(a class="b |li>).*?</(a|li)>', "", text, flags=re.S)
     for pat, why in BARRED:
@@ -220,6 +227,12 @@ def check(sid, page):
 
 
 def selftest():
+    try:
+        newest_first([{"d": "2026-05-22"}, {"d": "2026-08-13"}])
+    except AssertionError:
+        pass
+    else:
+        raise AssertionError("library check missed: a list out of order")
     for bad in ("<p>Read it here</p>", "<p>It matches its fingerprint</p>", "<p>155 papers</p>", "<p>Visits are counted without cookies.</p>", "<div>"):
         try:
             check("SELFTEST", bad)
