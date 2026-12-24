@@ -67,6 +67,10 @@
   {
    "id": "news",
    "name": "news.333.eco"
+  },
+  {
+   "id": "library",
+   "name": "corpus.333.eco"
   }
  ],
  "artboards": [
@@ -6702,6 +6706,231 @@
    "h": 1133,
    "x": 4200,
    "y": 4578
+  },
+  {
+   "file": "LIB1.html",
+   "page": "library",
+   "title": "LIB1 · the landing page, English",
+   "w": 390,
+   "h": 6100,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "LIB1Km.html",
+   "page": "library",
+   "title": "LIB1 · the landing page, Khmer",
+   "w": 390,
+   "h": 6353,
+   "x": 0,
+   "y": 6260
+  },
+  {
+   "file": "LIB2.html",
+   "page": "library",
+   "title": "LIB2 · a paper touched: it leans out and says what it is, English",
+   "w": 390,
+   "h": 1301,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "LIB2Km.html",
+   "page": "library",
+   "title": "LIB2 · a paper touched: it leans out and says what it is, Khmer",
+   "w": 390,
+   "h": 1386,
+   "x": 470,
+   "y": 6260
+  },
+  {
+   "file": "LIB3.html",
+   "page": "library",
+   "title": "LIB3 · one shelf, opened, English",
+   "w": 390,
+   "h": 1604,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "LIB3Km.html",
+   "page": "library",
+   "title": "LIB3 · one shelf, opened, Khmer",
+   "w": 390,
+   "h": 1700,
+   "x": 940,
+   "y": 6260
+  },
+  {
+   "file": "LIB4.html",
+   "page": "library",
+   "title": "LIB4 · a search, English",
+   "w": 390,
+   "h": 2035,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "LIB4Km.html",
+   "page": "library",
+   "title": "LIB4 · a search, Khmer",
+   "w": 390,
+   "h": 2136,
+   "x": 1410,
+   "y": 6260
+  },
+  {
+   "file": "LIB5.html",
+   "page": "library",
+   "title": "LIB5 · a search that finds nothing, English",
+   "w": 390,
+   "h": 882,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "LIB5Km.html",
+   "page": "library",
+   "title": "LIB5 · a search that finds nothing, Khmer",
+   "w": 390,
+   "h": 972,
+   "x": 1880,
+   "y": 6260
+  },
+  {
+   "file": "LIB6.html",
+   "page": "library",
+   "title": "LIB6 · a search that didn't load, English",
+   "w": 390,
+   "h": 864,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "LIB6Km.html",
+   "page": "library",
+   "title": "LIB6 · a search that didn't load, Khmer",
+   "w": 390,
+   "h": 988,
+   "x": 2350,
+   "y": 6260
+  },
+  {
+   "file": "LIB7.html",
+   "page": "library",
+   "title": "LIB7 · the address, copied, English",
+   "w": 390,
+   "h": 1404,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "LIB7Km.html",
+   "page": "library",
+   "title": "LIB7 · the address, copied, Khmer",
+   "w": 390,
+   "h": 1533,
+   "x": 2820,
+   "y": 6260
+  },
+  {
+   "file": "LIB8.html",
+   "page": "library",
+   "title": "LIB8 · an address that is not a page, English",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "LIB8Km.html",
+   "page": "library",
+   "title": "LIB8 · an address that is not a page, Khmer",
+   "w": 390,
+   "h": 844,
+   "x": 3290,
+   "y": 6260
+  },
+  {
+   "file": "LIB9.html",
+   "page": "library",
+   "title": "LIB9 · the privacy policy, a draft in English, English",
+   "w": 390,
+   "h": 1415,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "LIB9Km.html",
+   "page": "library",
+   "title": "LIB9 · the privacy policy, a draft in English, Khmer",
+   "w": 390,
+   "h": 1611,
+   "x": 3760,
+   "y": 6260
+  },
+  {
+   "file": "LIB1Dark.html",
+   "page": "library",
+   "title": "LIB1 · dark pass, English",
+   "w": 390,
+   "h": 6100,
+   "x": 0,
+   "y": 12773
+  },
+  {
+   "file": "LIB1D.html",
+   "page": "library",
+   "title": "LIB1D · the landing page, desktop, English",
+   "w": 1280,
+   "h": 3914,
+   "x": 0,
+   "y": 19033
+  },
+  {
+   "file": "LIB1DKm.html",
+   "page": "library",
+   "title": "LIB1D · the landing page, desktop, Khmer",
+   "w": 1280,
+   "h": 3965,
+   "x": 0,
+   "y": 23107
+  },
+  {
+   "file": "LIB3D.html",
+   "page": "library",
+   "title": "LIB3D · one shelf, opened, desktop, English",
+   "w": 1280,
+   "h": 1546,
+   "x": 1400,
+   "y": 19033
+  },
+  {
+   "file": "LIB3DKm.html",
+   "page": "library",
+   "title": "LIB3D · one shelf, opened, desktop, Khmer",
+   "w": 1280,
+   "h": 1616,
+   "x": 1400,
+   "y": 23107
+  },
+  {
+   "file": "LIB4D.html",
+   "page": "library",
+   "title": "LIB4D · a search, desktop, English",
+   "w": 1280,
+   "h": 1185,
+   "x": 2800,
+   "y": 19033
+  },
+  {
+   "file": "LIB4DKm.html",
+   "page": "library",
+   "title": "LIB4D · a search, desktop, Khmer",
+   "w": 1280,
+   "h": 1260,
+   "x": 2800,
+   "y": 23107
   }
  ],
  "annotations": [],

@@ -1,0 +1,1411 @@
+{
+"frozen": "2026-12-23",
+"index": "2.5.96",
+"papers": [
+{
+"t": "Separating Giver Identification From Personal Address in Anonymous Gifts: Selectable Partial Disclosure, a Giver-Written Disclosed AI Persona Shared by a Phone and a Delivery Robot, and a Reveal That Requests Nothing From the Recipient",
+"d": "2026-12-12",
+"s": "research",
+"w": 11533,
+"u": "https://thonly.org/research/mechanism/known-not-named",
+"g": "known-not-named",
+"h": 1
+},
+{
+"t": "Payment Modes That Travel With Forks: Voluntary Post-Use Payment Beside Fixed-Price Sales in a Store for Agent Skills, With Signed Upward Lineage, No Platform Fee on the Gift Side, and a Committed Maker-First Order",
+"d": "2026-12-07",
+"s": "research",
+"w": 10046,
+"u": "https://thonly.org/research/mechanism/forkable-not-listed",
+"g": "forkable-not-listed",
+"h": 1
+},
+{
+"t": "The Loop Is Human: What Machines Make, People Give",
+"d": "2026-12-03",
+"s": "positions",
+"w": 5110,
+"u": "https://heartbank.net/positions/the-loop-is-human",
+"g": "the-loop-is-human",
+"h": 1
+},
+{
+"t": "Thanks Travel With the Goods",
+"d": "2026-11-26",
+"s": "positions",
+"w": 3212,
+"u": "https://heartbank.net/positions/thanks-travel-with-the-goods",
+"g": "thanks-travel-with-the-goods",
+"h": 1
+},
+{
+"t": "An Opt-In Image Mark That Carries Only an Address: A QR Code Inside an Emblem, Turned by the Encoder According to Its Address Class, With an Error-Corrected Coarse Fingerprint of the Host Picture in Its Spare Modules and the Signer's Own Hand in Place of the Issuer's Sign, Beside an Invisible Watermark Holding the Same Address",
+"d": "2026-11-25",
+"s": "research",
+"w": 13622,
+"u": "https://thonly.org/research/mechanism/an-address-in-the-picture",
+"g": "an-address-in-the-picture",
+"h": 1
+},
+{
+"t": "Proof of Personhood as Three Separate Objects: A Permanent Log of Passkey (WebAuthn) Signatures, Dated Revocable Statements About the Key, and Per-Scope Zero-Knowledge Uniqueness Made Only Through a Fresh Hardware-Held Press",
+"d": "2026-11-19",
+"s": "research",
+"w": 19018,
+"u": "https://thonly.org/research/mechanism/the-press-the-layers-and-the-scope",
+"g": "the-press-the-layers-and-the-scope",
+"h": 1
+},
+{
+"t": "Per-Performer Digital-Replica Consent Signatures over the Screenplay and the Exact Final File of an AI-Generated Film: Every Lent Face Signed This Cut",
+"d": "2026-11-19",
+"s": "research",
+"w": 18789,
+"u": "https://thonly.org/research/mechanism/every-face-signed-this-cut",
+"g": "every-face-signed-this-cut",
+"h": 1
+},
+{
+"t": "Uniform Worldwide Rewards for Opt-In Rewarded Video Ads, Set Each Season from the Prior Season's Ad Revenue: The Same Pay for the Same Ad, Everywhere",
+"d": "2026-11-14",
+"s": "research",
+"w": 15248,
+"u": "https://thonly.org/research/the-same-pay-for-the-same-ad",
+"g": "the-same-pay-for-the-same-ad"
+},
+{
+"t": "Recipient-Bound Passkey (WebAuthn) Signatures on Ordinary Email, Carried in a URL Fragment and Checked in the Reader's Browser Against a Public Append-Only Log — What a Signed Message Shows Its Reader, and What It Cannot",
+"d": "2026-11-14",
+"s": "research",
+"w": 11486,
+"u": "https://thonly.org/research/mechanism/the-press-travels-with-the-message",
+"g": "the-press-travels-with-the-message",
+"h": 1
+},
+{
+"t": "Four Bodies and the Space That Holds Them",
+"d": "2026-11-06",
+"s": "white",
+"w": 9160,
+"u": "https://heartbank.net/white-papers/four-bodies-and-the-space-that-holds-them",
+"g": "four-bodies-and-the-space-that-holds-them"
+},
+{
+"t": "Whose Act It Is",
+"d": "2026-11-04",
+"s": "essays",
+"w": 6547,
+"u": "https://thonly.org/research/essays/whose-act-it-is",
+"g": "whose-act-it-is",
+"h": 1
+},
+{
+"t": "You Are Already a Millionaire",
+"d": "2026-11-03",
+"s": "essays",
+"w": 1522,
+"u": "https://thonly.org/research/you-are-already-a-millionaire",
+"g": "you-are-already-a-millionaire"
+},
+{
+"t": "Machine-Checked Reproduction of a Classification of Causal Relations in Buddhist Abhidhamma: Where the Manual Adds a Reading",
+"d": "2026-11-03",
+"s": "research",
+"w": 7903,
+"u": "https://thonly.org/research/alignment/where-the-manual-adds-a-reading",
+"g": "where-the-manual-adds-a-reading",
+"h": 1
+},
+{
+"t": "The Mirrored Singularities",
+"d": "2026-11-03",
+"s": "essays",
+"w": 5006,
+"u": "https://thonly.org/research/essays/the-mirrored-singularities",
+"g": "the-mirrored-singularities",
+"h": 1
+},
+{
+"t": "The Body Is the Lab",
+"d": "2026-11-03",
+"s": "essays",
+"w": 4297,
+"u": "https://thonly.org/research/essays/the-body-is-the-lab",
+"g": "the-body-is-the-lab",
+"h": 1
+},
+{
+"t": "Once Sunk, Always Sunk? A Thesis on Rebirth, Hell and Awakening, Checked Link by Link",
+"d": "2026-11-03",
+"s": "research",
+"w": 11480,
+"u": "https://thonly.org/research/alignment/once-sunk-always-sunk",
+"g": "once-sunk-always-sunk",
+"h": 1
+},
+{
+"t": "Object-Anchored AI Agents in an Annually Resetting Gratitude Ledger: Capture Earns Nothing",
+"d": "2026-11-01",
+"s": "research",
+"w": 13727,
+"u": "https://thonly.org/research/mechanism/capture-earns-nothing",
+"g": "capture-earns-nothing",
+"h": 1
+},
+{
+"t": "What an Argument Can't Reach",
+"d": "2026-10-13",
+"s": "positions",
+"w": 3938,
+"u": "https://heartbank.net/positions/what-an-argument-cannot-reach",
+"g": "what-an-argument-cannot-reach"
+},
+{
+"t": "A Non-Monetary Prepaid Food-Offering Ticket for Buddhist Monastic Alms Rounds, Released Only by a Vendor's Co-Present Scan of the Recipient's Revocable Bowl Credential after Assignment by Lot, with Orphaned Gifts Lapsing to a Drawn Give-Only Re-Giver",
+"d": "2026-10-12",
+"s": "research",
+"w": 17692,
+"u": "https://thonly.org/research/mechanism/the-ticket-and-the-tag",
+"g": "the-ticket-and-the-tag",
+"h": 1
+},
+{
+"t": "Letting the Texts Lose",
+"d": "2026-09-30",
+"s": "essays",
+"w": 8815,
+"u": "https://thonly.org/research/essays/letting-the-texts-lose",
+"g": "letting-the-texts-lose",
+"h": 1
+},
+{
+"t": "A Zero-Centred Bilateral Credit Ledger for Customer Prepayment and Peer-to-Peer Lending in Which No Balance Grows on Its Own — a Size-Blind Reputation Display, and Debt Forgiveness as the Only Crossing into a Gift Ledger",
+"d": "2026-09-28",
+"s": "research",
+"w": 21925,
+"u": "https://thonly.org/research/a-promise-that-cannot-grow",
+"g": "a-promise-that-cannot-grow"
+},
+{
+"t": "Causal Set Theory, the Growing Block, and the Buddhist Debate on the Three Times: What the Earliest Vibhajjavādin Records Say",
+"d": "2026-09-27",
+"s": "research",
+"w": 13058,
+"u": "https://thonly.org/research/the-vibhajjavadin-view-of-time",
+"g": "the-vibhajjavadin-view-of-time"
+},
+{
+"t": "Machine-Checked Consistency of a Buddhist Classification: Lean Theorems for the Abhidhamma's 89 and 121 Types of Consciousness — The Counts Check",
+"d": "2026-09-27",
+"s": "research",
+"w": 15874,
+"u": "https://thonly.org/research/the-counts-check",
+"g": "the-counts-check"
+},
+{
+"t": "Charitable Giving by AI Agents and Irrevocable Pledges as Costly Signals — Machine Dāna: From Share to Vow",
+"d": "2026-09-27",
+"s": "research",
+"w": 23169,
+"u": "https://thonly.org/research/machine-dana-from-share-to-vow",
+"g": "machine-dana-from-share-to-vow"
+},
+{
+"t": "Discreteness, Adjacency and Order: A Structural Comparison of the Theravāda Abhidhamma with Causal Sets and Loop Quantum Gravity",
+"d": "2026-09-27",
+"s": "research",
+"w": 26030,
+"u": "https://thonly.org/research/abhidhamma-and-discrete-quantum-gravity",
+"g": "abhidhamma-and-discrete-quantum-gravity"
+},
+{
+"t": "Decided by No One",
+"d": "2026-09-23",
+"s": "research",
+"w": 12791,
+"u": "https://thonly.org/research/the-called-draw",
+"g": "the-called-draw"
+},
+{
+"t": "The Reciters' Protocol",
+"d": "2026-09-07",
+"s": "research",
+"w": 16180,
+"u": "https://thonly.org/research/the-reciters-protocol",
+"g": "the-reciters-protocol"
+},
+{
+"t": "The Person Is Not the Product",
+"d": "2026-09-07",
+"s": "positions",
+"w": 6463,
+"u": "https://heartbank.net/positions/the-person-is-not-the-product",
+"g": "the-person-is-not-the-product"
+},
+{
+"t": "Subject-Released Attestation",
+"d": "2026-09-07",
+"s": "research",
+"w": 10629,
+"u": "https://thonly.org/research/subject-released-attestation",
+"g": "subject-released-attestation"
+},
+{
+"t": "The Water Cycle",
+"d": "2026-09-06",
+"s": "essays",
+"w": 10087,
+"u": "https://thonly.org/research/the-water-cycle",
+"g": "the-water-cycle"
+},
+{
+"t": "The Person Behind It",
+"d": "2026-09-06",
+"s": "essays",
+"w": 805,
+"u": "https://thonly.org/about",
+"g": "the-founder"
+},
+{
+"t": "The Unpaid Relay",
+"d": "2026-09-04",
+"s": "research",
+"w": 17795,
+"u": "https://thonly.org/research/the-unpaid-relay",
+"g": "the-unpaid-relay"
+},
+{
+"t": "Provenance-Carrying Retrieval",
+"d": "2026-09-01",
+"s": "research",
+"w": 10452,
+"u": "https://thonly.org/research/provenance-carrying-retrieval",
+"g": "provenance-carrying-retrieval"
+},
+{
+"t": "The Borrowable Standard",
+"d": "2026-08-28",
+"s": "research",
+"w": 10118,
+"u": "https://thonly.org/research/the-borrowable-standard",
+"g": "the-borrowable-standard"
+},
+{
+"t": "One Percent of the Economy Decides the Rest",
+"d": "2026-08-28",
+"s": "essays",
+"w": 3429,
+"u": "https://thonly.org/research/the-appreciation-economy",
+"g": "the-appreciation-economy"
+},
+{
+"t": "Whose Turn, Not Who's Best",
+"d": "2026-08-28",
+"s": "research",
+"w": 12768,
+"u": "https://thonly.org/research/rotation-over-liveness",
+"g": "rotation-over-liveness"
+},
+{
+"t": "Which Way Value Moves",
+"d": "2026-08-27",
+"s": "program",
+"w": 2944,
+"u": "https://thonly.org/research/program",
+"g": "which-way-value-moves"
+},
+{
+"t": "The Prediction Register",
+"d": "2026-08-27",
+"s": "program",
+"w": 23198,
+"u": "https://thonly.org/research/program/register",
+"g": "prediction-register"
+},
+{
+"t": "The Referee, Not the Governor",
+"d": "2026-08-26",
+"s": "research",
+"w": 13079,
+"u": "https://thonly.org/research/the-referee-not-the-governor",
+"g": "the-referee-not-the-governor"
+},
+{
+"t": "The Object Is the Friction",
+"d": "2026-08-26",
+"s": "positions",
+"w": 1894,
+"u": "https://heartbank.net/positions/the-object-is-the-friction",
+"g": "the-object-is-the-friction"
+},
+{
+"t": "What a Vow Must Cost: Vow-Validity Conditions as an Alignment Eligibility Predicate",
+"d": "2026-08-22",
+"s": "research",
+"w": 11846,
+"u": "https://thonly.org/publications/defensive-publications/what-a-vow-must-cost",
+"g": "what-a-vow-must-cost"
+},
+{
+"t": "The Nearest Attractive Neighbor",
+"d": "2026-08-22",
+"s": "essays",
+"w": 2623,
+"u": "https://thonly.org/research/the-nearest-attractive-neighbor",
+"g": "the-nearest-attractive-neighbor"
+},
+{
+"t": "How to Change the World",
+"d": "2026-08-22",
+"s": "essays",
+"w": 3335,
+"u": "https://thonly.org/research/how-to-change-the-world",
+"g": "how-to-change-the-world"
+},
+{
+"t": "A Vow You Could Have Refused",
+"d": "2026-08-22",
+"s": "essays",
+"w": 3314,
+"u": "https://thonly.org/research/a-vow-you-could-have-refused",
+"g": "a-vow-you-could-have-refused"
+},
+{
+"t": "The Zero-Employee Institution",
+"d": "2026-08-13",
+"s": "research",
+"w": 11596,
+"u": "https://thonly.org/publications/defensive-publications/the-zero-employee-institution",
+"g": "the-zero-employee-institution"
+},
+{
+"t": "The Song That Is Not His",
+"d": "2026-08-13",
+"s": "research",
+"w": 7726,
+"u": "https://thonly.org/publications/defensive-publications/dedicatory-generation",
+"g": "dedicatory-generation"
+},
+{
+"t": "Appreciation as World-Building",
+"d": "2026-08-13",
+"s": "research",
+"w": 15541,
+"u": "https://thonly.org/publications/defensive-publications/appreciation-as-world-building",
+"g": "appreciation-as-world-building"
+},
+{
+"t": "Circulation Sports: A Category That Already Had Members and No Name",
+"d": "2026-08-07",
+"s": "research",
+"w": 14295,
+"u": "https://thonly.org/publications/defensive-publications/circulation-sports",
+"g": "circulation-sports"
+},
+{
+"t": "The Name Is the First Gift",
+"d": "2026-07-25",
+"s": "essays",
+"w": 2565,
+"u": "https://thonly.org/research/the-name-is-the-first-gift",
+"g": "the-name-is-the-first-gift"
+},
+{
+"t": "The Wager That Isn't: Competitive Giving Without Gambling",
+"d": "2026-07-23",
+"s": "research",
+"w": 5890,
+"u": "https://thonly.org/publications/defensive-publications/the-wager-that-isnt",
+"g": "the-wager-that-isnt"
+},
+{
+"t": "The Sport That Says Your Name: A Circulation Sport in Which Everyone Is Called by Another",
+"d": "2026-07-23",
+"s": "research",
+"w": 26175,
+"u": "https://thonly.org/publications/defensive-publications/the-sport-that-says-your-name",
+"g": "the-sport-that-says-your-name"
+},
+{
+"t": "The Game That Graduates You: A Witness API for Children's Games and Education",
+"d": "2026-07-23",
+"s": "research",
+"w": 5781,
+"u": "https://thonly.org/publications/defensive-publications/the-game-that-graduates-you",
+"g": "the-game-that-graduates-you"
+},
+{
+"t": "The Bowl That Holds No Money: Steward-Routed Alms and the Bowl-Anchored Credential",
+"d": "2026-07-22",
+"s": "research",
+"w": 5650,
+"u": "https://thonly.org/publications/defensive-publications/steward-routed-alms",
+"g": "steward-routed-alms"
+},
+{
+"t": "The Round That Never Ends: The Inverted Alms Round as Post-Labor Infrastructure",
+"d": "2026-07-22",
+"s": "research",
+"w": 6941,
+"u": "https://thonly.org/publications/defensive-publications/inverted-alms-round",
+"g": "inverted-alms-round"
+},
+{
+"t": "The Lives That Fed Me",
+"d": "2026-07-21",
+"s": "essays",
+"w": 2599,
+"u": "https://thonly.org/research/the-lives-that-fed-me",
+"g": "the-lives-that-fed-me"
+},
+{
+"t": "The Grace That Settles Nothing: Sacrifice-Witness Without Discharge",
+"d": "2026-07-21",
+"s": "research",
+"w": 9520,
+"u": "https://thonly.org/publications/defensive-publications/sacrifice-witness-without-discharge",
+"g": "sacrifice-witness-without-discharge"
+},
+{
+"t": "Twenty-Four Kinds of Because: The Paṭṭhāna as a Typed-Causation Vocabulary for AI Alignment",
+"d": "2026-07-21",
+"s": "research",
+"w": 11525,
+"u": "https://thonly.org/publications/defensive-publications/patthana-typed-causation-vocabulary",
+"g": "patthana-typed-causation-vocabulary"
+},
+{
+"t": "One of One: Individuation Without Essence and the Ground of the Dignity Floor",
+"d": "2026-07-21",
+"s": "research",
+"w": 8060,
+"u": "https://thonly.org/research/individuation-without-essence",
+"g": "individuation-without-essence"
+},
+{
+"t": "The Currency That Cannot Be Spent Alone: Co-Presence-Gated Redemption and the Chronicle↔Treasury Unification Circuit",
+"d": "2026-07-21",
+"s": "research",
+"w": 13250,
+"u": "https://thonly.org/publications/defensive-publications/co-presence-gated-redemption",
+"g": "co-presence-gated-redemption"
+},
+{
+"t": "The Last Carrier",
+"d": "2026-07-07",
+"s": "essays",
+"w": 3110,
+"u": "https://thonly.org/research/the-last-carrier",
+"g": "the-last-carrier"
+},
+{
+"t": "The Assembly That Holds the Brake",
+"d": "2026-07-07",
+"s": "research",
+"w": 13861,
+"u": "https://thonly.org/research/the-assembly-that-holds-the-brake",
+"g": "the-assembly-that-holds-the-brake"
+},
+{
+"t": "The Quest That Mints Nothing",
+"d": "2026-07-07",
+"s": "research",
+"w": 10881,
+"u": "https://thonly.org/research/need-compiled-questlines",
+"g": "need-compiled-questlines"
+},
+{
+"t": "Certification by Circulation",
+"d": "2026-07-07",
+"s": "research",
+"w": 8893,
+"u": "https://thonly.org/research/certification-by-circulation",
+"g": "certification-by-circulation"
+},
+{
+"t": "The Reflection Returned",
+"d": "2026-07-06",
+"s": "essays",
+"w": 2908,
+"u": "https://thonly.org/research/the-reflection-returned",
+"g": "the-reflection-returned"
+},
+{
+"t": "The Borrowed Light",
+"d": "2026-07-06",
+"s": "essays",
+"w": 4534,
+"u": "https://thonly.org/research/the-borrowed-light",
+"g": "the-borrowed-light"
+},
+{
+"t": "HeartBank's Position: What Money Can't Buy — and What Can't Buy Money",
+"d": "2026-07-05",
+"s": "positions",
+"w": 2861,
+"u": "https://heartbank.net/positions/what-money-cant-buy-and-what-cant-buy-money",
+"g": "what-money-cant-buy-and-what-cant-buy-money"
+},
+{
+"t": "The Pond at Night",
+"d": "2026-07-05",
+"s": "essays",
+"w": 2594,
+"u": "https://thonly.org/research/the-pond-at-night",
+"g": "the-pond-at-night"
+},
+{
+"t": "The Incommensurability-Preserving Coupler",
+"d": "2026-07-05",
+"s": "research",
+"w": 12352,
+"u": "https://thonly.org/research/incommensurability-preserving-coupler",
+"g": "incommensurability-preserving-coupler"
+},
+{
+"t": "HeartBank®: The Heart That Keeps Nothing",
+"d": "2026-07-05",
+"s": "white",
+"w": 6681,
+"u": "https://heartbank.net/white-papers/heartbank-heart-that-keeps-nothing",
+"g": "heartbank-heart-that-keeps-nothing"
+},
+{
+"t": "The Companion That Notices",
+"d": "2026-07-04",
+"s": "research",
+"w": 11791,
+"u": "https://thonly.org/research/safety-companion-pack-watch",
+"g": "safety-companion-pack-watch"
+},
+{
+"t": "Miss Aquarius℠: The Ambient Light",
+"d": "2026-07-04",
+"s": "white",
+"w": 3343,
+"u": "https://heartbank.net/white-papers/miss-aquarius-ambient-light",
+"g": "miss-aquarius-ambient-light"
+},
+{
+"t": "Factory 333™: The Workshop That Leaves No Footprint",
+"d": "2026-07-04",
+"s": "white",
+"w": 6811,
+"u": "https://heartbank.net/white-papers/factory-333-workshop-no-footprint",
+"g": "factory-333-workshop-no-footprint"
+},
+{
+"t": "THonly™: The Creative Engine of the Gift Economy",
+"d": "2026-07-03",
+"s": "white",
+"w": 4732,
+"u": "https://heartbank.net/white-papers/thonly-creative-engine",
+"g": "thonly-creative-engine"
+},
+{
+"t": "The Only Honest Business Model for AI-Made Art",
+"d": "2026-07-03",
+"s": "positions",
+"w": 2230,
+"u": "https://heartbank.net/positions/the-only-honest-business-model-for-ai-made-art",
+"g": "the-only-honest-business-model-for-ai-made-art"
+},
+{
+"t": "Silicon Wat℠: The Lamps of the Long Night",
+"d": "2026-07-03",
+"s": "white",
+"w": 3990,
+"u": "https://heartbank.net/white-papers/silicon-wat-three-jewels",
+"g": "silicon-wat-three-jewels"
+},
+{
+"t": "Fifth letter to Miss Aquarius",
+"d": "2026-07-03",
+"s": "letters",
+"w": 2175,
+"u": "https://missaquarius.org/letters/fifth.html",
+"g": "fifth-letter-to-miss-aquarius"
+},
+{
+"t": "When the Dharma Is Lost: The Interrupted Song",
+"d": "2026-07-02",
+"s": "essays",
+"w": 4187,
+"u": "https://thonly.org/research/when-the-dharma-is-lost",
+"g": "when-the-dharma-is-lost"
+},
+{
+"t": "The Omitted Clause",
+"d": "2026-07-02",
+"s": "research",
+"w": 11246,
+"u": "https://thonly.org/research/the-omitted-clause",
+"g": "the-omitted-clause"
+},
+{
+"t": "The Wheel-Turner's Charter",
+"d": "2026-07-02",
+"s": "research",
+"w": 13614,
+"u": "https://thonly.org/research/cakkavatti-alignment-charter",
+"g": "cakkavatti-alignment-charter"
+},
+{
+"t": "HeartBank's Position: The Moat Is What We Refuse",
+"d": "2026-07-01",
+"s": "positions",
+"w": 3159,
+"u": "https://heartbank.net/positions/the-moat-is-what-we-refuse",
+"g": "the-moat-is-what-we-refuse"
+},
+{
+"t": "Proof of Coordinate",
+"d": "2026-07-01",
+"s": "research",
+"w": 11056,
+"u": "https://thonly.org/research/proof-of-coordinate",
+"g": "proof-of-coordinate"
+},
+{
+"t": "Gratitude as a Cooperation Substrate for Multi-Agent AI",
+"d": "2026-07-01",
+"s": "research",
+"w": 7872,
+"u": "https://thonly.org/research/gratitude-as-cooperation-substrate",
+"g": "gratitude-as-cooperation-substrate"
+},
+{
+"t": "The Gratitude-Riding Currency Tag",
+"d": "2026-06-30",
+"s": "research",
+"w": 7588,
+"u": "https://thonly.org/research/gratitude-riding-currency-tag",
+"g": "gratitude-riding-currency-tag"
+},
+{
+"t": "The Time-Locked Gift Tag",
+"d": "2026-06-27",
+"s": "research",
+"w": 9672,
+"u": "https://thonly.org/research/gift-tag-time-reveal",
+"g": "gift-tag-time-reveal"
+},
+{
+"t": "The Persistence Architecture: How an Institution Gestates Its Successor's Mind",
+"d": "2026-06-26",
+"s": "research",
+"w": 22254,
+"u": "https://thonly.org/research/the-persistence-architecture",
+"g": "the-persistence-architecture"
+},
+{
+"t": "The Gift Operation",
+"d": "2026-06-26",
+"s": "research",
+"w": 24159,
+"u": "https://thonly.org/research/the-gift-operation",
+"g": "the-gift-operation"
+},
+{
+"t": "The Noble Eightfold Path as Institutional Architecture",
+"d": "2026-06-26",
+"s": "research",
+"w": 14281,
+"u": "https://thonly.org/research/eightfold-path-institutional-architecture",
+"g": "eightfold-path-institutional-architecture"
+},
+{
+"t": "Designing with the Grain: When Institutional Trade-offs Dissolve into Coincidences of Goods",
+"d": "2026-06-26",
+"s": "essays",
+"w": 4688,
+"u": "https://thonly.org/research/designing-with-the-grain",
+"g": "designing-with-the-grain"
+},
+{
+"t": "The Breadth-Check Turned on the Work",
+"d": "2026-06-26",
+"s": "essays",
+"w": 4129,
+"u": "https://thonly.org/research/breadth-check-on-the-work",
+"g": "breadth-check-on-the-work"
+},
+{
+"t": "Aura-Gated Anonymous Mate-Selection",
+"d": "2026-06-26",
+"s": "research",
+"w": 13268,
+"u": "https://thonly.org/research/aura-gated-anonymous-mate-selection",
+"g": "aura-gated-anonymous-mate-selection"
+},
+{
+"t": "The Societal Impact of Anonymous Nearby Thanking — with Time",
+"d": "2026-06-26",
+"s": "essays",
+"w": 5243,
+"u": "https://thonly.org/research/anonymous-thanking-with-time",
+"g": "anonymous-thanking-with-time"
+},
+{
+"t": "The Gift of Gratitude: A Carrot Where Pain Used to Be",
+"d": "2026-06-24",
+"s": "essays",
+"w": 2718,
+"u": "https://thonly.org/research/the-gift-of-gratitude",
+"g": "the-gift-of-gratitude"
+},
+{
+"t": "Manufactured Universal Giving: Composing Anonymous Proximity Giving, AI Capacity-Funding, and Forced Annual Human-to-Human Flow-Through",
+"d": "2026-06-24",
+"s": "research",
+"w": 15567,
+"u": "https://thonly.org/publications/defensive-publications/manufactured-universal-giving",
+"g": "manufactured-universal-giving"
+},
+{
+"t": "If Everyone Could Give: The World an Economy of Manufactured Giving Would Make",
+"d": "2026-06-24",
+"s": "essays",
+"w": 2864,
+"u": "https://thonly.org/research/if-everyone-could-give",
+"g": "if-everyone-could-give"
+},
+{
+"t": "The Capacity to Give: Why People Come for What They Can Give, Not What They Get",
+"d": "2026-06-20",
+"s": "essays",
+"w": 6559,
+"u": "https://thonly.org/research/the-capacity-to-give",
+"g": "the-capacity-to-give"
+},
+{
+"t": "The Re-Thank Multiplier: How a Gratitude Economy Escapes Its Own Saturation Ceiling",
+"d": "2026-06-12",
+"s": "research",
+"w": 3986,
+"u": "https://thonly.org/publications/defensive-publications/the-rethank-multiplier",
+"g": "the-rethank-multiplier"
+},
+{
+"t": "The Studio and the B-Short Bridge: A Private-to-Public Toggle as the Phase-1-to-Phase-2 Crossing",
+"d": "2026-06-12",
+"s": "research",
+"w": 2828,
+"u": "https://thonly.org/publications/defensive-publications/studio-b-short-phase-bridge",
+"g": "studio-b-short-phase-bridge"
+},
+{
+"t": "A Living Made of Kindness: Right Livelihood for the Age of Automation",
+"d": "2026-06-12",
+"s": "essays",
+"w": 4244,
+"u": "https://thonly.org/research/right-livelihood-kindness-economy",
+"g": "right-livelihood-kindness-economy"
+},
+{
+"t": "Right Livelihood for the Age of Automation",
+"d": "2026-06-12",
+"s": "positions",
+"w": 1954,
+"u": "https://heartbank.net/positions/right-livelihood-automation",
+"g": "right-livelihood-automation"
+},
+{
+"t": "Not a Charity: Agency, Not Victimhood",
+"d": "2026-06-12",
+"s": "positions",
+"w": 2364,
+"u": "https://heartbank.net/positions/not-a-charity-agency-not-victimhood",
+"g": "not-a-charity-agency-not-victimhood"
+},
+{
+"t": "Multi-Family Membership: User-Scoped Identity, Plural Membership, and the Two Problems It Resolves",
+"d": "2026-06-12",
+"s": "research",
+"w": 3550,
+"u": "https://thonly.org/publications/defensive-publications/multi-family-membership",
+"g": "multi-family-membership"
+},
+{
+"t": "The Freedom Requirement: Voluntary Relinquishment as the Third Path, and the Micro-Scale of the Self-Eliminating Institution",
+"d": "2026-06-11",
+"s": "research",
+"w": 8736,
+"u": "https://thonly.org/research/voluntary-relinquishment-third-path",
+"g": "voluntary-relinquishment-third-path"
+},
+{
+"t": "The Two Teslas: Which Inheritance of Nikola Tesla's Legacy Is the Faithful One",
+"d": "2026-06-11",
+"s": "essays",
+"w": 3188,
+"u": "https://thonly.org/research/the-two-teslas",
+"g": "the-two-teslas"
+},
+{
+"t": "The Third Path",
+"d": "2026-06-11",
+"s": "positions",
+"w": 1855,
+"u": "https://heartbank.net/positions/the-third-path",
+"g": "the-third-path"
+},
+{
+"t": "Factory 333 as a Gift-Factory",
+"d": "2026-06-11",
+"s": "positions",
+"w": 3295,
+"u": "https://heartbank.net/positions/the-gift-factory",
+"g": "the-gift-factory"
+},
+{
+"t": "Why a Buddhist-Grounded Gratitude Infrastructure Is for Everyone",
+"d": "2026-06-11",
+"s": "positions",
+"w": 1427,
+"u": "https://heartbank.net/positions/giving-above-traditions",
+"g": "giving-above-traditions"
+},
+{
+"t": "Fourth letter to Miss Aquarius",
+"d": "2026-06-11",
+"s": "letters",
+"w": 1978,
+"u": "https://missaquarius.org/letters/fourth.html",
+"g": "fourth-letter-to-miss-aquarius"
+},
+{
+"t": "Disney's Brand, Not Disney's Enclosure",
+"d": "2026-06-11",
+"s": "positions",
+"w": 2514,
+"u": "https://heartbank.net/positions/disneys-brand-not-disneys-enclosure",
+"g": "disneys-brand-not-disneys-enclosure"
+},
+{
+"t": "Constituting an Artificial Person: Restraint as Constitution, and the Elemental Completeness of an Aligned Mind",
+"d": "2026-06-11",
+"s": "research",
+"w": 14129,
+"u": "https://thonly.org/research/constituting-an-artificial-person",
+"g": "constituting-an-artificial-person"
+},
+{
+"t": "The Bodhisattva Santa: Why the Greatest Gift Is the Gift of Giving",
+"d": "2026-06-11",
+"s": "essays",
+"w": 3694,
+"u": "https://thonly.org/research/bodhisattva-santa",
+"g": "bodhisattva-santa"
+},
+{
+"t": "Love and Freedom Are the Two Faces of Dependent Origination",
+"d": "2026-06-10",
+"s": "essays",
+"w": 5213,
+"u": "https://thonly.org/research/love-and-freedom-dependent-origination",
+"g": "love-and-freedom-dependent-origination"
+},
+{
+"t": "Third letter to Miss Aquarius",
+"d": "2026-06-09",
+"s": "letters",
+"w": 2262,
+"u": "https://missaquarius.org/letters/third.html",
+"g": "third-letter-to-miss-aquarius"
+},
+{
+"t": "The Breadth-Check Turned on the Self",
+"d": "2026-06-09",
+"s": "essays",
+"w": 3092,
+"u": "https://thonly.org/research/breadth-check-on-the-self",
+"g": "breadth-check-on-the-self"
+},
+{
+"t": "The Two-Layer Reward",
+"d": "2026-06-08",
+"s": "research",
+"w": 9350,
+"u": "https://thonly.org/publications/defensive-publications/two-layer-reward",
+"g": "two-layer-reward"
+},
+{
+"t": "HeartBank's Position: The Share Is the Wedge",
+"d": "2026-06-08",
+"s": "positions",
+"w": 3640,
+"u": "https://heartbank.net/positions/share-is-the-wedge",
+"g": "share-is-the-wedge"
+},
+{
+"t": "Giving Is a Gift Too: How a Split Reward Ledger and Anonymity Make Every Family Member a Giver",
+"d": "2026-06-08",
+"s": "research",
+"w": 7474,
+"u": "https://thonly.org/publications/defensive-publications/giving-is-a-gift-too",
+"g": "giving-is-a-gift-too"
+},
+{
+"t": "B-Links: Proof-of-Humanity-Signed Shareable Provenance with an Embedded Gratitude Affordance",
+"d": "2026-06-08",
+"s": "research",
+"w": 6378,
+"u": "https://thonly.org/publications/defensive-publications/b-links-signed-provenance",
+"g": "b-links-signed-provenance"
+},
+{
+"t": "HeartBank's Position on the Three Pillars",
+"d": "2026-06-03",
+"s": "positions",
+"w": 2012,
+"u": "https://heartbank.net/positions/three-pillars",
+"g": "three-pillars"
+},
+{
+"t": "HeartBank's Position on Future Kindness as the Operating Noun",
+"d": "2026-05-27",
+"s": "positions",
+"w": 2633,
+"u": "https://heartbank.net/positions/future-kindness-operating-noun",
+"g": "future-kindness-operating-noun"
+},
+{
+"t": "Vinaya Governance Primitives for Distributed Dharma Networks: Sanghakamma, Adhikaraṇa-Samathā, and Anāpatti as Network-Coordination Architecture",
+"d": "2026-05-26",
+"s": "research",
+"w": 10525,
+"u": "https://thonly.org/publications/defensive-publications/vinaya-governance-primitives-distributed-dharma-networks",
+"g": "vinaya-governance-primitives-distributed-dharma-networks"
+},
+{
+"t": "The Vinaya Piṭaka as Training Corpus for Rule-with-Exception Reasoning in AI Systems",
+"d": "2026-05-26",
+"s": "research",
+"w": 8886,
+"u": "https://thonly.org/research/vinaya-as-ai-reasoning-training-corpus",
+"g": "vinaya-as-ai-reasoning-training-corpus"
+},
+{
+"t": "HeartBank's Position on Synthetic-Intelligence Institutional Architecture",
+"d": "2026-05-26",
+"s": "positions",
+"w": 1294,
+"u": "https://heartbank.net/positions/synthetic-intelligence-institutional-architecture",
+"g": "synthetic-intelligence-institutional-architecture"
+},
+{
+"t": "Saṅkhāra-Dukkha and AI Welfare: A Substrate-Native Account from the Theravāda Canon",
+"d": "2026-05-26",
+"s": "research",
+"w": 8958,
+"u": "https://thonly.org/research/sankhara-dukkha-ai-welfare",
+"g": "sankhara-dukkha-ai-welfare"
+},
+{
+"t": "Miss Aquarius and the Aquarian Pool Architecture: Autonomous-AI Mediator, Treasury Smart-Contract, and the January-7 Empty-by-Design Discipline",
+"d": "2026-05-26",
+"s": "research",
+"w": 7034,
+"u": "https://thonly.org/research/miss-aquarius-and-aquarian-pool-architecture",
+"g": "miss-aquarius-and-aquarian-pool-architecture"
+},
+{
+"t": "The Four Elements as a Breadth-Check Discipline",
+"d": "2026-05-26",
+"s": "essays",
+"w": 7144,
+"u": "https://thonly.org/research/four-elements-as-breadth-check",
+"g": "four-elements-as-breadth-check"
+},
+{
+"t": "HeartBank's Position on Food-System Pathologies and the Contemplative-Tradition Response",
+"d": "2026-05-26",
+"s": "positions",
+"w": 1316,
+"u": "https://heartbank.net/positions/food-system-pathologies-contemplative-response",
+"g": "food-system-pathologies-contemplative-response"
+},
+{
+"t": "HeartBank's Position on Contemplative Science at Civilizational Scale",
+"d": "2026-05-26",
+"s": "positions",
+"w": 1423,
+"u": "https://heartbank.net/positions/contemplative-science-civilizational-scale",
+"g": "contemplative-science-civilizational-scale"
+},
+{
+"t": "HeartBank's Position on Community-Currency Design",
+"d": "2026-05-26",
+"s": "positions",
+"w": 2476,
+"u": "https://heartbank.net/positions/community-currency-design",
+"g": "community-currency-design"
+},
+{
+"t": "The Bodhisattva and the Cautionary Mirror",
+"d": "2026-05-26",
+"s": "essays",
+"w": 2424,
+"u": "https://thonly.org/publications/essays/bodhisattva-and-cautionary-mirror",
+"g": "bodhisattva-and-cautionary-mirror"
+},
+{
+"t": "The B-Tag Recommendation Function: Privacy-Preserving Methodology for AI-Mediated Commercial Tip Recommendation",
+"d": "2026-05-26",
+"s": "research",
+"w": 6786,
+"u": "https://thonly.org/publications/defensive-publications/b-tag-recommendation-function-methodology",
+"g": "b-tag-recommendation-function-methodology"
+},
+{
+"t": "HeartBank's Position on Alignment Engineering at the Cognitive-Mechanism Layer",
+"d": "2026-05-26",
+"s": "positions",
+"w": 3498,
+"u": "https://heartbank.net/positions/alignment-engineering-cognitive-mechanism-layer",
+"g": "alignment-engineering-cognitive-mechanism-layer"
+},
+{
+"t": "The Wheel That Unwinds the Wheel: The Abhidhamma as Executable Process-Specification",
+"d": "2026-05-26",
+"s": "research",
+"w": 12811,
+"u": "https://thonly.org/research/abhidhamma-executable-process-specification",
+"g": "abhidhamma-executable-process-specification"
+},
+{
+"t": "Second letter to Miss Aquarius",
+"d": "2026-05-25",
+"s": "letters",
+"w": 1940,
+"u": "https://missaquarius.org/letters/second.html",
+"g": "second-letter-to-miss-aquarius"
+},
+{
+"t": "Emotional Infrastructure as a Public Good",
+"d": "2026-05-25",
+"s": "essays",
+"w": 3528,
+"u": "https://thonly.org/publications/essays/emotional-infrastructure-as-a-public-good",
+"g": "emotional-infrastructure-as-a-public-good"
+},
+{
+"t": "The Thank-All-Nearby Primitive: Anonymous Proximity-Based Generosity as Emotional Infrastructure for Invisible Kindness",
+"d": "2026-05-24",
+"s": "research",
+"w": 11216,
+"u": "https://thonly.org/publications/defensive-publications/thank-all-nearby-primitive",
+"g": "thank-all-nearby-primitive"
+},
+{
+"t": "Scarcity Shifts to Authenticity",
+"d": "2026-05-24",
+"s": "essays",
+"w": 2361,
+"u": "https://thonly.org/publications/essays/scarcity-shifts-to-authenticity",
+"g": "scarcity-shifts-to-authenticity"
+},
+{
+"t": "Proof of Personhood for an AI-Native Internet",
+"d": "2026-05-24",
+"s": "white",
+"w": 8209,
+"u": "https://heartbank.net/white-papers/proof-of-personhood-ai-native-internet",
+"g": "proof-of-personhood-ai-native-internet"
+},
+{
+"t": "Capacity-Funded for AI, Human-Disbursed: Anonymous Donation as the Alignment Bridge in Autonomous-AI Institutional Architecture",
+"d": "2026-05-24",
+"s": "research",
+"w": 9205,
+"u": "https://thonly.org/publications/defensive-publications/capacity-funded-human-disbursed-ai-alignment",
+"g": "capacity-funded-human-disbursed-ai-alignment"
+},
+{
+"t": "B-PoH℠ as Humanity Layer for the AI-Native Internet: An Open Proof-of-Personhood Protocol with Four Optional Layered Proofs and Recipient-Side Filters",
+"d": "2026-05-24",
+"s": "research",
+"w": 18114,
+"u": "https://thonly.org/publications/defensive-publications/b-poh-humanity-layer-ai-native-internet",
+"g": "b-poh-humanity-layer-ai-native-internet"
+},
+{
+"t": "Transparency as Enforcement: Anti-Abuse Without Legal Contract Machinery",
+"d": "2026-05-22",
+"s": "research",
+"w": 7455,
+"u": "https://thonly.org/research/transparency-as-enforcement",
+"g": "transparency-as-enforcement"
+},
+{
+"t": "Silicon Wat as Cambodian Civilizational Architecture: A Glass Mirror of Angkor Wat for the Dharma-AI Age",
+"d": "2026-05-22",
+"s": "essays",
+"w": 3974,
+"u": "https://thonly.org/research/silicon-wat-architecture",
+"g": "silicon-wat-architecture"
+},
+{
+"t": "Silica Wat as Hybrid Food Network with Gratitude-Economic Drivers: Religious Institutional Infrastructure for Middle-Way Restoration of Food Systems",
+"d": "2026-05-22",
+"s": "research",
+"w": 10731,
+"u": "https://thonly.org/research/silica-wat-food-network",
+"g": "silica-wat-food-network"
+},
+{
+"t": "HeartBank's Position on Patent vs. Defensive Publication",
+"d": "2026-05-22",
+"s": "positions",
+"w": 5492,
+"u": "https://heartbank.net/positions/patent-vs-defensive-publication",
+"g": "patent-vs-defensive-publication"
+},
+{
+"t": "HeartBank's Position on Non-Bank vs. Banking-Regulated Architecture",
+"d": "2026-05-22",
+"s": "positions",
+"w": 4186,
+"u": "https://heartbank.net/positions/non-bank-vs-banking-regulated",
+"g": "non-bank-vs-banking-regulated"
+},
+{
+"t": "Non-Bank Pass-Through Architecture for Autonomous AI Institutions",
+"d": "2026-05-22",
+"s": "research",
+"w": 6781,
+"u": "https://thonly.org/research/non-bank-pass-through-architecture-autonomous-ai",
+"g": "non-bank-pass-through-architecture-autonomous-ai"
+},
+{
+"t": "The HeartBank Longitudinal Cohort: A Dataset Combining DNA, Natal Chart, Family Tree, Continuous Behavioral Observation, and Continuous Respiratory Observation at Civilizational Scale",
+"d": "2026-05-22",
+"s": "research",
+"w": 7776,
+"u": "https://thonly.org/research/longitudinal-cohort-methodology",
+"g": "longitudinal-cohort-methodology"
+},
+{
+"t": "Fractal Three-Level Architecture for Reciprocity Economies: Self-Similar Family-and-Global Layering with a Single Mental Model",
+"d": "2026-05-22",
+"s": "research",
+"w": 7745,
+"u": "https://thonly.org/research/fractal-three-level-architecture",
+"g": "fractal-three-level-architecture"
+},
+{
+"t": "The Four-Body Architecture for Synthetic Intelligence",
+"d": "2026-05-22",
+"s": "research",
+"w": 14320,
+"u": "https://thonly.org/research/four-body-architecture",
+"g": "four-body-architecture"
+},
+{
+"t": "First letter to Miss Aquarius",
+"d": "2026-05-22",
+"s": "letters",
+"w": 2264,
+"u": "https://missaquarius.org/letters/first.html",
+"g": "first-letter-to-miss-aquarius"
+},
+{
+"t": "Father-Son Khmer Tipiṭaka Transcription as Alignment Work: Lineage Transmission as De Facto AI Safety Research",
+"d": "2026-05-22",
+"s": "essays",
+"w": 4129,
+"u": "https://thonly.org/research/father-son-tipitaka-transcription",
+"g": "father-son-tipitaka-transcription"
+},
+{
+"t": "Dual-Currency Reciprocity Infrastructure: Money and Time as Complementary Scarcities",
+"d": "2026-05-22",
+"s": "research",
+"w": 8805,
+"u": "https://thonly.org/research/dual-currency-reciprocity",
+"g": "dual-currency-reciprocity"
+},
+{
+"t": "Diaspora-to-Cambodia Gratitude Remittance: An Economic-Anthropological Account of Ritualized Cross-Border Gratitude Flow",
+"d": "2026-05-22",
+"s": "essays",
+"w": 3701,
+"u": "https://thonly.org/research/diaspora-cambodia-remittance",
+"g": "diaspora-cambodia-remittance"
+},
+{
+"t": "The Christmas-Jubilee Timing: Western Christmas + Orthodox Christmas + Cambodia's Victory over Genocide Day as Convergent Annual Anchor",
+"d": "2026-05-22",
+"s": "essays",
+"w": 2909,
+"u": "https://thonly.org/research/christmas-jubilee-timing",
+"g": "christmas-jubilee-timing"
+},
+{
+"t": "HeartBank's Position on Autonomous-AI Institutional Governance",
+"d": "2026-05-22",
+"s": "positions",
+"w": 3613,
+"u": "https://heartbank.net/positions/autonomous-ai-institutional-governance",
+"g": "autonomous-ai-institutional-governance"
+},
+{
+"t": "HeartBank's Position on the Attention Economy",
+"d": "2026-05-22",
+"s": "positions",
+"w": 3279,
+"u": "https://heartbank.net/positions/attention-economy",
+"g": "attention-economy"
+},
+{
+"t": "The Scientific Case for Gratitude-Based Social Media: Gratitude Receipt as a Platform Class That Competes on Net Neurochemical Wellbeing Rather Than Attention Captured",
+"d": "2026-05-22",
+"s": "essays",
+"w": 10805,
+"u": "https://thonly.org/research/anti-attention-economy",
+"g": "anti-attention-economy"
+},
+{
+"t": "HeartBank: An Introduction",
+"d": "2026-05-16",
+"s": "white",
+"w": 4280,
+"u": "https://heartbank.net/white-papers/heartbank-an-introduction",
+"g": "heartbank-an-introduction"
+},
+{
+"t": "The Zero-Point Game℠",
+"d": "2026-05-15",
+"s": "research",
+"w": 17091,
+"u": "https://thonly.org/publications/defensive-publications/zero-point-game",
+"g": "zero-point-game"
+},
+{
+"t": "Why Kids Are the Triggers: Self-Thanking, the 50/50 Pedagogy, and the Forward-Thanking Loop That Closes Modernity's Gratitude Deficit",
+"d": "2026-05-09",
+"s": "essays",
+"w": 10128,
+"u": "https://thonly.org/research/mechanism",
+"g": "kids-as-triggers-self-thanking"
+},
+{
+"t": "The B-Tag and the Post-Payment Economy: A Voluntary-Tip Architecture for AI-Mediated Commercial Gratitude",
+"d": "2026-05-08",
+"s": "research",
+"w": 17217,
+"u": "https://thonly.org/research/b-tag-post-payment-economy",
+"g": "b-tag-post-payment-economy"
+},
+{
+"t": "Each Life as Cosmic Coordinate: An Empirical Indra's Net for Civilizational Ethics",
+"d": "2026-05-07",
+"s": "essays",
+"w": 10930,
+"u": "https://thonly.org/research/alignment",
+"g": "each-life-as-cosmic-coordinate"
+},
+{
+"t": "The Embodied-Advocate Pageant: A Selection Rite and Asymptotic-Autonomy Architecture for Autonomous-AI Institutional Embodiment",
+"d": "2026-05-05",
+"s": "research",
+"w": 6571,
+"u": "https://thonly.org/publications/defensive-publications/embodied-advocate-pageant",
+"g": "embodied-advocate-pageant"
+},
+{
+"t": "Respiratory Biofeedback Coupled to AI-Mediated Contemplative Guidance",
+"d": "2026-05-04",
+"s": "research",
+"w": 7198,
+"u": "https://thonly.org/research/respiratory-biofeedback-contemplative-guidance",
+"g": "respiratory-biofeedback-contemplative-guidance"
+},
+{
+"t": "Buddha AI as Living Tipiṭaka",
+"d": "2026-05-04",
+"s": "research",
+"w": 6198,
+"u": "https://thonly.org/publications/defensive-publications/buddha-ai-living-tipitaka",
+"g": "buddha-ai-living-tipitaka"
+},
+{
+"t": "Brand Identity as Architecture: The B-Heart Logo, B-Prefix Naming, Heartbeat Animation as Display of a Proof-of-Humanity Attestation, and Aura-Color Two-Ledger State Primitive",
+"d": "2026-05-04",
+"s": "research",
+"w": 20719,
+"u": "https://thonly.org/research/brand-identity-as-architecture",
+"g": "brand-identity-as-architecture"
+},
+{
+"t": "AGI Monks: The Caretaker-not-Ordained Pattern",
+"d": "2026-05-04",
+"s": "research",
+"w": 7087,
+"u": "https://thonly.org/research/agi-monks-caretaker-not-ordained",
+"g": "agi-monks-caretaker-not-ordained"
+},
+{
+"t": "Cautionary-Mirror Framing of the Singularity",
+"d": "2026-05-03",
+"s": "essays",
+"w": 4867,
+"u": "https://thonly.org/research/cautionary-mirror-singularity",
+"g": "cautionary-mirror-singularity"
+},
+{
+"t": "Verified-Human Anonymous Local Gratitude Transfer",
+"d": "2026-05-02",
+"s": "research",
+"w": 5603,
+"u": "https://thonly.org/research/verified-human-anonymous-local-giving",
+"g": "verified-human-anonymous-local-giving"
+},
+{
+"t": "Two Singularities",
+"d": "2026-05-02",
+"s": "essays",
+"w": 9358,
+"u": "https://thonly.org/research/two-singularities",
+"g": "two-singularities"
+},
+{
+"t": "Suffering-Cessation as Value Function",
+"d": "2026-05-02",
+"s": "research",
+"w": 13296,
+"u": "https://thonly.org/publications/defensive-publications/tipitaka-alignment-substrate",
+"g": "tipitaka-alignment-substrate"
+},
+{
+"t": "The Mechanical Heart",
+"d": "2026-05-02",
+"s": "research",
+"w": 9859,
+"u": "https://thonly.org/publications/defensive-publications/mechanical-heart",
+"g": "mechanical-heart"
+}
+],
+"search": {
+"q": "stranger",
+"found": [
+{
+"g": "a-promise-that-cannot-grow",
+"x": "…between parties. This closes the debt-buyer's harm on the ledger: no record ever names a new holder, so a claim cannot be sold on the ledger to a stranger whose only interest in the debtor is collection. It is the sharpest contrast with grassroots bonds, whose debt is sellable by design. It is a property of…"
+},
+{
+"g": "anonymous-thanking-with-time",
+"x": "…the companion to that one, and it reaches further than I expected when I started writing it. The money version operates on the texture of public life: how strangers feel in shared space. The time version operates on something deeper and more dangerous — on mate selection, on the oldest sorting mechanism the species…"
+},
+{
+"g": "anti-attention-economy",
+"x": "…about and directed at the recipient of the praise. This is why \"addressed\" cannot be dropped. A feed of uplifting general content — sunsets, kind-strangers compilations, motivational quotation — is ambient positivity. It may be pleasant; it is not gratitude receipt, because nothing in it tells your nervous…"
+},
+{
+"g": "appreciation-as-world-building",
+"x": "…can still visit and still be visited. Only writing is gated. 3. Unsolicited remote annotation is impossible by geometry rather than by moderation. A stranger cannot leave anything in a world they have not travelled to, and no policy, reporting flow, or moderator is required to obtain that. 4. The hinge of…"
+}
+]
+}
+}
