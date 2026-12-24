@@ -33,7 +33,7 @@ T = {
         "letters": ("Letters", "Thon Ly's letters to Miss Aquarius℠, the AI named to look after this work one day. They are drafts, and each says so."),
         "program": ("The research program", "Predictions written down before the test, each with what would prove it wrong.")},
  "under": "Newest first. The papers are in English. A few of the newest aren't archived yet; those are marked, and your assistant can't open them until they are.",
- "held": "Not archived yet",
+ "held": "Not yet archived",
  "ask": "Read with your AI assistant", "askp": "An AI assistant can search these papers, open them in full and quote them with the source. We hand it the paper's own words, never a summary.",
  "s1": ("Copy the address.", ""), "copy": "Copy", "copied": "Copied",
  "s2": ("Add it to your assistant.", "In its settings, add a custom connector and paste the address. Some plans don't allow this."),
