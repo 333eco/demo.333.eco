@@ -282,4 +282,6 @@ def boards():
     for sid in DESK:
         for l in ("en", "km"):
             o.append((sid + "D" + ("Km" if l == "km" else "") + ".html", "%sD · %s, desktop, %s" % (sid, S[sid][0], L[l]), page(sid, l, False, True, v), 1280, "desk" if l == "en" else "deskkm"))
-    return o
+    # Live since 2026-12-23: these are a dated record (/build Default 18). LIB9's privacy words were replaced before launch.
+    live = lambda i: " · STALE: the live corpus.333.eco%s is the source" % ("/privacy" if i.startswith("LIB9") else "")
+    return [(f, t + live(f), h, w, l) for f, t, h, w, l in o]
