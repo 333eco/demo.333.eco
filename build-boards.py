@@ -32,6 +32,7 @@ import bskill_boards as BS
 import vault_boards as VB
 import news_boards as NW
 import library_boards as LIB
+import reader_boards as RD
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 390, 844
@@ -1195,10 +1196,10 @@ def main():
     hpath = os.path.join(HERE, "heights.json")  # measured by measure.py; a frame is max(844, its content)
     hts = json.load(io.open(hpath)) if os.path.exists(hpath) else {}
     def hh(f): return max(H, int(hts.get(f, H)))
-    tall_en = max([H] + [int(v) for k, v in hts.items() if not k.endswith("Km.html") and not k.startswith("LIB")])  # the library has lanes of its own
-    tall_km = max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html") and not k.startswith("LIB")])
+    tall_en = max([H] + [int(v) for k, v in hts.items() if not k.endswith("Km.html") and not k.startswith(("LIB", "RD"))])  # the library has lanes of its own
+    tall_km = max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html") and not k.startswith(("LIB", "RD"))])
     boards, col = [], {"registry": 0, "login": 0, "sign": 0, "origin": 0, "explorer": 0, "developers": 0, "blink": 0, "legal": 0, "poh": 0, "bmail": 0, "minors": 0, "kinship": 0, "agreement": 0, "bskill": 0, "vault": 0, "news": 0}
-    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}, {"id": "agreement", "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"}, BS.PAGE, VB.PAGE, {"id": "news", "name": "news.333.eco"}, {"id": "library", "name": "corpus.333.eco"}]
+    pages = [{"id": "registry", "name": "B-Registry℠"}, {"id": "login", "name": "Log in with HeartBank®"}, {"id": "sign", "name": "Sign with HeartBank®"}, {"id": "origin", "name": "origin.333.eco"}, {"id": "explorer", "name": "explorer.333.eco"}, {"id": "developers", "name": "developers.333.eco"}, {"id": "blink", "name": "B-Link · B.333.eco"}, {"id": "legal", "name": "legal.333.eco"}, {"id": "poh", "name": "B-PoH℠ app (Android)"}, {"id": "bmail", "name": "B-Mail thanks"}, {"id": "minors", "name": "333.eco · @names paid by a parent (A757)"}, {"id": "kinship", "name": "login.333.eco · Family, the kinship layer (A759)"}, {"id": "forest", "name": "humankind.333.eco · Forest of Humankind (A763)"}, {"id": "agreement", "name": "B-Agreement℠ · agreement.333.eco, the press, the age question, the explorer tab (A616)"}, BS.PAGE, VB.PAGE, {"id": "news", "name": "news.333.eco"}, {"id": "library", "name": "corpus.333.eco"}, {"id": "library-reader", "name": "corpus.333.eco, the reader"}]
     rowy = {"en": 0, "km": tall_en + 160}
     for sid, pg, title, render in SCREENS:
         for lang in ("en", "km"):
@@ -1252,6 +1253,17 @@ def main():
         io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(html)
         boards.append({"file": f, "page": "library", "title": title, "w": w, "h": max(844 if w != 1280 else 800, int(hts.get(f, 844))), "x": lx.get(lane, 0), "y": ly[lane]})
         lx[lane] = lx.get(lane, 0) + w + (120 if w == 1280 else 80)
+    # the reader (A858, M3): a frame of its own, laid out as the library is
+    RD.selftest()
+    rd = RD.boards(); y = 0
+    for lane in ("en", "km", "dark", "desk", "deskkm"):
+        x, tall = 0, 800
+        for f, title, html, w, _ in (b for b in rd if b[4] == lane):
+            io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(html)
+            h = max(844 if w != 1280 else 800, int(hts.get(f, 844))); tall = max(tall, h)
+            boards.append({"file": f, "page": "library-reader", "title": title, "w": w, "h": h, "x": x, "y": y})
+            x += w + (120 if w == 1280 else 80)
+        y += tall + 160
     canvas = {"pages": pages, "artboards": boards, "annotations": [], "launch": {"page": "registry", "view": "canvas"}}
     io.open(os.path.join(HERE, "canvas.json"), "w", encoding="utf-8").write(json.dumps(canvas, ensure_ascii=False, indent=1))
     print("%d artboards written · board.css v=%s" % (len(boards), cssv))

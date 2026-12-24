@@ -71,6 +71,10 @@
   {
    "id": "library",
    "name": "corpus.333.eco"
+  },
+  {
+   "id": "library-reader",
+   "name": "corpus.333.eco, the reader"
   }
  ],
  "artboards": [
@@ -6931,6 +6935,456 @@
    "h": 1260,
    "x": 2800,
    "y": 23107
+  },
+  {
+   "file": "RD1.html",
+   "page": "library-reader",
+   "title": "RD1 · a paper, opened, English",
+   "w": 390,
+   "h": 3720,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "RD2.html",
+   "page": "library-reader",
+   "title": "RD2 · the contents, English",
+   "w": 390,
+   "h": 3654,
+   "x": 470,
+   "y": 0
+  },
+  {
+   "file": "RD3.html",
+   "page": "library-reader",
+   "title": "RD3 · a table and a drawing wider than the screen, English",
+   "w": 390,
+   "h": 2881,
+   "x": 940,
+   "y": 0
+  },
+  {
+   "file": "RD4.html",
+   "page": "library-reader",
+   "title": "RD4 · the end of a paper, and how to check it, English",
+   "w": 390,
+   "h": 2851,
+   "x": 1410,
+   "y": 0
+  },
+  {
+   "file": "RD5.html",
+   "page": "library-reader",
+   "title": "RD5 · a paper that asks you to name its author, with no archive copy, English",
+   "w": 390,
+   "h": 1848,
+   "x": 1880,
+   "y": 0
+  },
+  {
+   "file": "RD6.html",
+   "page": "library-reader",
+   "title": "RD6 · opened at words an assistant quoted, English",
+   "w": 390,
+   "h": 2880,
+   "x": 2350,
+   "y": 0
+  },
+  {
+   "file": "RD7.html",
+   "page": "library-reader",
+   "title": "RD7 · a quote that isn't in the paper, English",
+   "w": 390,
+   "h": 3815,
+   "x": 2820,
+   "y": 0
+  },
+  {
+   "file": "RD8.html",
+   "page": "library-reader",
+   "title": "RD8 · a letter, with its draft marks, English",
+   "w": 390,
+   "h": 2742,
+   "x": 3290,
+   "y": 0
+  },
+  {
+   "file": "RD9.html",
+   "page": "library-reader",
+   "title": "RD9 · opening, English",
+   "w": 390,
+   "h": 844,
+   "x": 3760,
+   "y": 0
+  },
+  {
+   "file": "RD10.html",
+   "page": "library-reader",
+   "title": "RD10 · an address with no paper, English",
+   "w": 390,
+   "h": 844,
+   "x": 4230,
+   "y": 0
+  },
+  {
+   "file": "RD11.html",
+   "page": "library-reader",
+   "title": "RD11 · a paper that didn't load, English",
+   "w": 390,
+   "h": 844,
+   "x": 4700,
+   "y": 0
+  },
+  {
+   "file": "RD12.html",
+   "page": "library-reader",
+   "title": "RD12 · the front page, the day the reader opens: its two new sentences, English",
+   "w": 390,
+   "h": 1799,
+   "x": 5170,
+   "y": 0
+  },
+  {
+   "file": "RD13.html",
+   "page": "library-reader",
+   "title": "RD13 · in a chat: the paper as a card, English",
+   "w": 390,
+   "h": 950,
+   "x": 5640,
+   "y": 0
+  },
+  {
+   "file": "RD14.html",
+   "page": "library-reader",
+   "title": "RD14 · in a chat: full screen, English",
+   "w": 390,
+   "h": 3338,
+   "x": 6110,
+   "y": 0
+  },
+  {
+   "file": "RD15.html",
+   "page": "library-reader",
+   "title": "RD15 · in a chat that has no full screen, English",
+   "w": 390,
+   "h": 950,
+   "x": 6580,
+   "y": 0
+  },
+  {
+   "file": "RD16.html",
+   "page": "library-reader",
+   "title": "RD16 · in a chat: papers that mention a word, English",
+   "w": 390,
+   "h": 968,
+   "x": 7050,
+   "y": 0
+  },
+  {
+   "file": "RD17.html",
+   "page": "library-reader",
+   "title": "RD17 · in a chat: one shelf, English",
+   "w": 390,
+   "h": 844,
+   "x": 7520,
+   "y": 0
+  },
+  {
+   "file": "RD18.html",
+   "page": "library-reader",
+   "title": "RD18 · in a terminal: words and a link, English",
+   "w": 390,
+   "h": 844,
+   "x": 7990,
+   "y": 0
+  },
+  {
+   "file": "RD19.html",
+   "page": "library-reader",
+   "title": "RD19 · in a chat: the end of a paper, and what is counted, English",
+   "w": 390,
+   "h": 2619,
+   "x": 8460,
+   "y": 0
+  },
+  {
+   "file": "RD1Km.html",
+   "page": "library-reader",
+   "title": "RD1 · a paper, opened, Khmer",
+   "w": 390,
+   "h": 3845,
+   "x": 0,
+   "y": 3975
+  },
+  {
+   "file": "RD2Km.html",
+   "page": "library-reader",
+   "title": "RD2 · the contents, Khmer",
+   "w": 390,
+   "h": 3779,
+   "x": 470,
+   "y": 3975
+  },
+  {
+   "file": "RD3Km.html",
+   "page": "library-reader",
+   "title": "RD3 · a table and a drawing wider than the screen, Khmer",
+   "w": 390,
+   "h": 2996,
+   "x": 940,
+   "y": 3975
+  },
+  {
+   "file": "RD4Km.html",
+   "page": "library-reader",
+   "title": "RD4 · the end of a paper, and how to check it, Khmer",
+   "w": 390,
+   "h": 3038,
+   "x": 1410,
+   "y": 3975
+  },
+  {
+   "file": "RD5Km.html",
+   "page": "library-reader",
+   "title": "RD5 · a paper that asks you to name its author, with no archive copy, Khmer",
+   "w": 390,
+   "h": 1994,
+   "x": 1880,
+   "y": 3975
+  },
+  {
+   "file": "RD6Km.html",
+   "page": "library-reader",
+   "title": "RD6 · opened at words an assistant quoted, Khmer",
+   "w": 390,
+   "h": 3010,
+   "x": 2350,
+   "y": 3975
+  },
+  {
+   "file": "RD7Km.html",
+   "page": "library-reader",
+   "title": "RD7 · a quote that isn't in the paper, Khmer",
+   "w": 390,
+   "h": 3921,
+   "x": 2820,
+   "y": 3975
+  },
+  {
+   "file": "RD8Km.html",
+   "page": "library-reader",
+   "title": "RD8 · a letter, with its draft marks, Khmer",
+   "w": 390,
+   "h": 2867,
+   "x": 3290,
+   "y": 3975
+  },
+  {
+   "file": "RD9Km.html",
+   "page": "library-reader",
+   "title": "RD9 · opening, Khmer",
+   "w": 390,
+   "h": 869,
+   "x": 3760,
+   "y": 3975
+  },
+  {
+   "file": "RD10Km.html",
+   "page": "library-reader",
+   "title": "RD10 · an address with no paper, Khmer",
+   "w": 390,
+   "h": 844,
+   "x": 4230,
+   "y": 3975
+  },
+  {
+   "file": "RD11Km.html",
+   "page": "library-reader",
+   "title": "RD11 · a paper that didn't load, Khmer",
+   "w": 390,
+   "h": 863,
+   "x": 4700,
+   "y": 3975
+  },
+  {
+   "file": "RD12Km.html",
+   "page": "library-reader",
+   "title": "RD12 · the front page, the day the reader opens: its two new sentences, Khmer",
+   "w": 390,
+   "h": 1847,
+   "x": 5170,
+   "y": 3975
+  },
+  {
+   "file": "RD13Km.html",
+   "page": "library-reader",
+   "title": "RD13 · in a chat: the paper as a card, Khmer",
+   "w": 390,
+   "h": 1042,
+   "x": 5640,
+   "y": 3975
+  },
+  {
+   "file": "RD14Km.html",
+   "page": "library-reader",
+   "title": "RD14 · in a chat: full screen, Khmer",
+   "w": 390,
+   "h": 3427,
+   "x": 6110,
+   "y": 3975
+  },
+  {
+   "file": "RD15Km.html",
+   "page": "library-reader",
+   "title": "RD15 · in a chat that has no full screen, Khmer",
+   "w": 390,
+   "h": 1042,
+   "x": 6580,
+   "y": 3975
+  },
+  {
+   "file": "RD16Km.html",
+   "page": "library-reader",
+   "title": "RD16 · in a chat: papers that mention a word, Khmer",
+   "w": 390,
+   "h": 1059,
+   "x": 7050,
+   "y": 3975
+  },
+  {
+   "file": "RD17Km.html",
+   "page": "library-reader",
+   "title": "RD17 · in a chat: one shelf, Khmer",
+   "w": 390,
+   "h": 905,
+   "x": 7520,
+   "y": 3975
+  },
+  {
+   "file": "RD19Km.html",
+   "page": "library-reader",
+   "title": "RD19 · in a chat: the end of a paper, and what is counted, Khmer",
+   "w": 390,
+   "h": 2757,
+   "x": 7990,
+   "y": 3975
+  },
+  {
+   "file": "RD1Dark.html",
+   "page": "library-reader",
+   "title": "RD1 · a paper, opened, dark",
+   "w": 390,
+   "h": 3720,
+   "x": 0,
+   "y": 8056
+  },
+  {
+   "file": "RD3Dark.html",
+   "page": "library-reader",
+   "title": "RD3 · a table and a drawing wider than the screen, dark",
+   "w": 390,
+   "h": 2881,
+   "x": 470,
+   "y": 8056
+  },
+  {
+   "file": "RD13Dark.html",
+   "page": "library-reader",
+   "title": "RD13 · in a chat: the paper as a card, dark",
+   "w": 390,
+   "h": 950,
+   "x": 940,
+   "y": 8056
+  },
+  {
+   "file": "RD1D.html",
+   "page": "library-reader",
+   "title": "RD1D · a paper, opened, desktop, English",
+   "w": 1280,
+   "h": 2433,
+   "x": 0,
+   "y": 11936
+  },
+  {
+   "file": "RD2D.html",
+   "page": "library-reader",
+   "title": "RD2D · the contents, desktop, English",
+   "w": 1280,
+   "h": 2312,
+   "x": 1400,
+   "y": 11936
+  },
+  {
+   "file": "RD4D.html",
+   "page": "library-reader",
+   "title": "RD4D · the end of a paper, and how to check it, desktop, English",
+   "w": 1280,
+   "h": 2021,
+   "x": 2800,
+   "y": 11936
+  },
+  {
+   "file": "RD13D.html",
+   "page": "library-reader",
+   "title": "RD13D · in a chat: the paper as a card, desktop, English",
+   "w": 1280,
+   "h": 868,
+   "x": 4200,
+   "y": 11936
+  },
+  {
+   "file": "RD14D.html",
+   "page": "library-reader",
+   "title": "RD14D · in a chat: full screen, desktop, English",
+   "w": 1280,
+   "h": 2127,
+   "x": 5600,
+   "y": 11936
+  },
+  {
+   "file": "RD1DKm.html",
+   "page": "library-reader",
+   "title": "RD1D · a paper, opened, desktop, Khmer",
+   "w": 1280,
+   "h": 2530,
+   "x": 0,
+   "y": 14529
+  },
+  {
+   "file": "RD2DKm.html",
+   "page": "library-reader",
+   "title": "RD2D · the contents, desktop, Khmer",
+   "w": 1280,
+   "h": 2408,
+   "x": 1400,
+   "y": 14529
+  },
+  {
+   "file": "RD4DKm.html",
+   "page": "library-reader",
+   "title": "RD4D · the end of a paper, and how to check it, desktop, Khmer",
+   "w": 1280,
+   "h": 2167,
+   "x": 2800,
+   "y": 14529
+  },
+  {
+   "file": "RD13DKm.html",
+   "page": "library-reader",
+   "title": "RD13D · in a chat: the paper as a card, desktop, Khmer",
+   "w": 1280,
+   "h": 937,
+   "x": 4200,
+   "y": 14529
+  },
+  {
+   "file": "RD14DKm.html",
+   "page": "library-reader",
+   "title": "RD14D · in a chat: full screen, desktop, Khmer",
+   "w": 1280,
+   "h": 2196,
+   "x": 5600,
+   "y": 14529
   }
  ],
  "annotations": [],

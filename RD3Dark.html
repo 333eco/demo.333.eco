@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" class="js en dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390">
+<meta name="googlebot" content="noindex,nofollow"><meta name="bingbot" content="noindex,nofollow">
+<meta name="slurp" content="noindex,nofollow"><meta name="yandex" content="noindex,nofollow">
+<title>The Corpus, a drawing · RD3</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="reader-live.css?v=30d925e3">
+<link rel="stylesheet" href="reader.css?v=a462adb1">
+</head>
+<body><div class="w"><header><a class="nm" href="LIB1.html"><svg class="body-logo" viewBox="3 7 92 84" style="width:1.37em;height:1.25em" aria-hidden="true"><g style="display:var(--bl-l,inline)"><g fill="#0c8fd0"><circle cx="26.5" cy="16.5" r="7.5"/><circle cx="60" cy="16.5" r="7.5"/><circle cx="88" cy="16.5" r="7.5"/></g><path fill="none" stroke="#0c8fd0" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" d="M9 36H44M26.5 36V85M60 36V85M88 36V85M60 57H88"/></g><g style="display:var(--bl-d,none)"><g fill="#38bdf8"><circle cx="26.5" cy="16.5" r="7.5"/><circle cx="60" cy="16.5" r="7.5"/><circle cx="88" cy="16.5" r="7.5"/></g><path fill="none" stroke="#38bdf8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" d="M9 36H44M26.5 36V85M60 36V85M88 36V85M60 57H88"/></g></svg><span>The Corpus</span></a><nav class="lg" aria-label="Language"><a href="RD3.html" lang="en" aria-current="page">EN</a><a href="RD3Km.html" lang="km">ខ្មែរ</a></nav><button class="ic" aria-label="Share"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12.5V2.5M6.5 5.5 10 2.5l3.5 3M5 9H4v8.5h12V9h-1"/></svg></button></header><main><div class="book"><div><article class="txt" lang="en"><h3>3.2 · The invariants</h3>
+<div class="wide" tabindex="0" role="group" aria-label="Moves sideways"><table><thead><tr><th>Invariant</th><th>What it rules out</th></tr></thead><tbody><tr><td><strong>Determined.</strong> Output = f(committed inputs, beacon output); whoever holds the disclosed inputs — anyone in the public regime, the quorum in the sealed — can recompute it.</td><td>An operator's discretion, however well described.</td></tr><tr><td><strong>No weights.</strong> Nothing enters but the committed inputs and the beacon.</td><td>Weights, scores, ranks, preferences, bids-as-priority, and any history of service or performance — the previous round's committed closer, used only by the boundary rule, being the one prior-round value that enters. A surface that needs one is not turn-shaped.</td></tr><tr><td><strong>Commit before the seed.</strong> Every choosable input is fixed while the seed is unknowable.</td><td>Trying rosters, orders, rounds or admission counts until the result suits.</td></tr><tr><td><strong>External seed.</strong> For anything of value: a beacon round named at commitment — or, where no beacon is reachable, a salted commit–reveal whose holder controls neither the roster nor its timing. Play order alone may use a locally held seed (§6(c)).</td><td>A seed the operator picks after seeing the roster, or holds while the roster is still open.</td></tr><tr><td><strong>The regime belongs to the surface.</strong></td><td>Publishing an order that would identify someone who must stay anonymous — or sealing one a participant is entitled to know.</td></tr></tbody></table></div>
+<h3>3.3 · The timeline of one round</h3>
+<div class="wide" tabindex="0" role="group" aria-label="Moves sideways"><pre><code>  operator                                    beacon                 anyone / quorum
+  ────────                                    ──────                 ───────────────
+  cutoff: freeze roster R_t,
+  name future round r, choose salt s,
+  set previousLast = last(order_{t-1})
+        │
+        │  C = H(tag ‖ net ‖ r ‖ drawId ‖ form ‖ regime ‖ s ‖ R_t ‖ prevLast ‖ admit)
+        ▼
+  publish C  ──────────────────────────────────────────────────────────▶  append-only,
+  (public: + s, R_t, fields;                                              timestamped log
+   sealed:  + sealed reveal = tlock_r_reset( age_to_quorum(s, R_t, …) ))
+        │
+        │   ◀── must precede roundTime(r) ──▶
+        │                                   emits randomness_r
+        │                                         │
+        ▼                                         ▼
+  K = H(tag ‖ C ‖ randomness_r ‖ s) ─── HMAC counter stream ─── uniform indices
+        │
+        ▼
+  order_t = Fisher–Yates(R_t) then boundary SWAP        public: anyone recomputes now
+  serve turns in order; absent ⇒ recorded skip          sealed: quorum recomputes at reset</code></pre></div>
+<p>Every choice in the diagram is made before <em>roundTime(r)</em>: the roster, its order, the round, the salt, the admission count and the previous closer are all fixed before the beacon speaks. The only input that arrives afterwards is the one nobody chooses.</p>
+<hr></article><button class="here" data-toc><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg><span lang="en">3.2 · The invariants</span></button></div></div></main><footer><span>Part of THonly™</span><nav><a href="https://corpus.333.eco/privacy">Privacy</a><a href="https://github.com/333eco/corpus.333.eco">Source</a><a href="https://thonly.org/research/mcp">For AI agents</a></nav><p class="by"><span class="nb"><a href="https://thonly.org/">Thon Ly</a> is the Founder</span><i> · </i><span class="nb"><a href="https://missaquarius.org/">Miss Aquarius</a><span class="sm">℠</span> is the CEO of HeartBank®</span></p><div class="seg"><button data-theme="auto" aria-pressed="false">System</button><button data-theme="light" aria-pressed="false">Light</button><button data-theme="dark" aria-pressed="true">Dark</button></div></footer></div><div class="toast" role="status" hidden>Copied</div><script type="module" src="library.js?v=e4648f5e"></script></body>
+</html>
