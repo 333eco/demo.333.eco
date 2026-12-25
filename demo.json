@@ -1,0 +1,328 @@
+{
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/). Groups follow canvas.json's pages; a page no group names stops the build.",
+ "host": "demo.333.eco",
+ "name": "333.eco",
+ "body": "factory333",
+ "accent": [
+  "#0f52ba",
+  "#7fa6e6"
+ ],
+ "canvases": [
+  {},
+  {
+   "dir": "earth"
+  }
+ ],
+ "hero": {
+  "pins": [
+   "R1.html",
+   "O1.html",
+   "NW1.html",
+   "E1.html",
+   "P1.html"
+  ],
+  "lede": {
+   "en": "The 333.eco screens in English and Khmer. These are drawings. They charge nobody.",
+   "km": "អេក្រង់របស់ 333.eco ជាភាសាអង់គ្លេស និងភាសាខ្មែរ។ ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ។"
+  }
+ },
+ "og": {
+  "title": "333.eco: drawings",
+  "description": "Hold an @name or a #tag, and make your page. The 333.eco screens, drawn in English and Khmer. These are drawings. They charge nobody.",
+  "alt": "A woman draws a phone screen at a table. Real 333.eco screens hang from a line on the wall above her."
+ },
+ "groups": [
+  {
+   "id": "registry",
+   "pages": [
+    "registry"
+   ],
+   "name": {
+    "en": "B-Registry℠",
+    "km": "B-Registry℠"
+   },
+   "say": {
+    "en": "Hold an @name or a #tag and make your page.",
+    "km": "កាន់ @name ឬ #tag មួយ ហើយបង្កើតទំព័ររបស់អ្នក។"
+   }
+  },
+  {
+   "id": "login",
+   "pages": [
+    "login"
+   ],
+   "name": {
+    "en": "Log in with HeartBank®",
+    "km": "ចូលដោយ HeartBank®"
+   },
+   "say": {
+    "en": "Proves who you are.",
+    "km": "បញ្ជាក់ថាអ្នកជានរណា។"
+   }
+  },
+  {
+   "id": "sign",
+   "pages": [
+    "sign"
+   ],
+   "name": {
+    "en": "Sign with HeartBank®",
+    "km": "ចុះហត្ថលេខាដោយ HeartBank®"
+   },
+   "say": {
+    "en": "Puts your name to one file.",
+    "km": "ដាក់ឈ្មោះរបស់អ្នកលើឯកសារមួយ។"
+   }
+  },
+  {
+   "id": "origin",
+   "pages": [
+    "origin"
+   ],
+   "name": {
+    "en": "origin.333.eco",
+    "km": "origin.333.eco"
+   },
+   "say": {
+    "en": "Check a file, sign your own, pricing, and the dashboard for businesses.",
+    "km": "ពិនិត្យឯកសារ ចុះហត្ថលេខាលើឯកសាររបស់អ្នក តម្លៃ និងផ្ទាំងគ្រប់គ្រងសម្រាប់អាជីវកម្ម។"
+   }
+  },
+  {
+   "id": "explorer",
+   "pages": [
+    "explorer"
+   ],
+   "name": {
+    "en": "explorer.333.eco",
+    "km": "explorer.333.eco"
+   },
+   "say": {
+    "en": "The public logs, checkpoint by checkpoint.",
+    "km": "កំណត់ត្រាសាធារណៈ មួយចំណុចត្រួតពិនិត្យម្តងៗ។"
+   }
+  },
+  {
+   "id": "developers",
+   "pages": [
+    "developers"
+   ],
+   "name": {
+    "en": "developers.333.eco",
+    "km": "developers.333.eco"
+   },
+   "say": {
+    "en": "One site for every HeartBank® API, its MCP server and its sandbox.",
+    "km": "គេហទំព័រតែមួយសម្រាប់ API ទាំងអស់របស់ HeartBank® ម៉ាស៊ីនមេ MCP និងកន្លែងសាកល្បង។"
+   }
+  },
+  {
+   "id": "agreement",
+   "pages": [
+    "agreement"
+   ],
+   "name": {
+    "en": "B-Agreement℠",
+    "km": "B-Agreement℠"
+   },
+   "say": {
+    "en": "Two people or businesses agree to one text, each with their own passkey.",
+    "km": "មនុស្ស ឬអាជីវកម្មពីរ យល់ព្រមលើអត្ថបទតែមួយ ដោយម្នាក់ៗប្រើ passkey ផ្ទាល់ខ្លួន។"
+   }
+  },
+  {
+   "id": "blink",
+   "pages": [
+    "blink"
+   ],
+   "name": {
+    "en": "B-Link",
+    "km": "B-Link"
+   },
+   "say": {
+    "en": "What a B-Link is, its preview card, and the page about each link.",
+    "km": "អ្វីជា B-Link កាតមើលជាមុន និងទំព័រអំពីតំណនីមួយៗ។"
+   }
+  },
+  {
+   "id": "legal",
+   "pages": [
+    "legal"
+   ],
+   "name": {
+    "en": "legal.333.eco",
+    "km": "legal.333.eco"
+   },
+   "say": {
+    "en": "Every service's documents, under the body that runs it.",
+    "km": "ឯកសារនៃសេវានីមួយៗ នៅក្រោមអង្គភាពដែលដំណើរការវា។"
+   }
+  },
+  {
+   "id": "poh",
+   "pages": [
+    "poh"
+   ],
+   "name": {
+    "en": "The B-PoH℠ app",
+    "km": "កម្មវិធី B-PoH℠"
+   },
+   "say": {
+    "en": "A press made in a phone's own secure chip, with the exact words on its screen.",
+    "km": "ការចុចដែលធ្វើក្នុងបន្ទះឈីបសុវត្ថិភាពរបស់ទូរសព្ទ ដោយមានពាក្យពិតប្រាកដនៅលើអេក្រង់។"
+   }
+  },
+  {
+   "id": "bmail",
+   "pages": [
+    "bmail"
+   ],
+   "name": {
+    "en": "B-Mail thanks",
+    "km": "ការអរគុណតាម B-Mail"
+   },
+   "say": {
+    "en": "Sign a mail, check one, and thank the person who signed it.",
+    "km": "ចុះហត្ថលេខាលើសំបុត្រ ពិនិត្យសំបុត្រ ហើយអរគុណអ្នកដែលបានចុះហត្ថលេខា។"
+   }
+  },
+  {
+   "id": "minors",
+   "pages": [
+    "minors"
+   ],
+   "name": {
+    "en": "@names a parent pays for",
+    "km": "@name ដែលឪពុកម្តាយបង់ប្រាក់ឱ្យ"
+   },
+   "say": {
+    "en": "For people under 18: the teen's, the parent's and the guardian's Settings.",
+    "km": "សម្រាប់អ្នកអាយុក្រោម 18 ឆ្នាំ៖ ការកំណត់របស់ក្មេងជំទង់ ឪពុកម្តាយ និងអាណាព្យាបាល។"
+   }
+  },
+  {
+   "id": "kinship",
+   "pages": [
+    "kinship"
+   ],
+   "name": {
+    "en": "Family",
+    "km": "គ្រួសារ"
+   },
+   "say": {
+    "en": "Two people link as parent and child with their own passkeys, and a relative confirms it.",
+    "km": "មនុស្សពីរនាក់ភ្ជាប់គ្នាជាឪពុកម្តាយ និងកូន ដោយប្រើ passkey ផ្ទាល់ខ្លួន ហើយសាច់ញាតិម្នាក់បញ្ជាក់។"
+   }
+  },
+  {
+   "id": "forest",
+   "pages": [
+    "forest"
+   ],
+   "name": {
+    "en": "Forest of Humankind",
+    "km": "ព្រៃឈើនៃមនុស្សជាតិ"
+   },
+   "say": {
+    "en": "An ordinary day, dawn, and night, when Tonsay™ holds the moon.",
+    "km": "ថ្ងៃធម្មតា ពេលព្រឹកព្រលឹម និងពេលយប់ ពេលដែល Tonsay™ កាន់ព្រះចន្ទ។"
+   }
+  },
+  {
+   "id": "bskill",
+   "pages": [
+    "bskill"
+   ],
+   "name": {
+    "en": "B-Studio's presses",
+    "km": "ការចុចរបស់ B-Studio"
+   },
+   "say": {
+    "en": "Sign a B-Skill version, or your own version of someone's.",
+    "km": "ចុះហត្ថលេខាលើកំណែ B-Skill ឬកំណែរបស់អ្នកពី B-Skill របស់អ្នកដទៃ។"
+   }
+  },
+  {
+   "id": "vault",
+   "pages": [
+    "vault"
+   ],
+   "name": {
+    "en": "B-Vault",
+    "km": "B-Vault"
+   },
+   "say": {
+    "en": "Files locked with your passkey.",
+    "km": "ឯកសារដែលចាក់សោដោយ passkey របស់អ្នក។"
+   }
+  },
+  {
+   "id": "library",
+   "pages": [
+    "library",
+    "library-reader"
+   ],
+   "name": {
+    "en": "corpus.333.eco",
+    "km": "corpus.333.eco"
+   },
+   "say": {
+    "en": "The library: papers you can check for yourself, read on the web, in a chat or in a terminal.",
+    "km": "បណ្ណាល័យ៖ ឯកសារដែលអ្នកអាចពិនិត្យដោយខ្លួនឯង អានលើគេហទំព័រ ក្នុងការជជែក ឬក្នុង terminal។"
+   },
+   "covers": [
+    "RD1.html",
+    "RD2.html",
+    "RD3.html",
+    "RD13.html"
+   ]
+  },
+  {
+   "id": "news",
+   "pages": [
+    "news"
+   ],
+   "name": {
+    "en": "news.333.eco",
+    "km": "news.333.eco"
+   },
+   "say": {
+    "en": "What's new: the list, one note, and a correction.",
+    "km": "អ្វីដែលថ្មី៖ បញ្ជី កំណត់ចំណាំមួយ និងការកែតម្រូវ។"
+   }
+  },
+  {
+   "id": "earth",
+   "pages": [
+    "earth/front",
+    "earth/you"
+   ],
+   "name": {
+    "en": "earth.333.eco",
+    "km": "earth.333.eco"
+   },
+   "say": {
+    "en": "The public sea of Kiitos and Kiitti, and your record, where a person opens their own entries and receipts.",
+    "km": "សមុទ្រសាធារណៈនៃ Kiitos និង Kiitti និងកំណត់ត្រារបស់អ្នក ដែលម្នាក់ៗបើកមើលធាតុ និងបង្កាន់ដៃរបស់ខ្លួន។"
+   },
+   "covers": [
+    "earth/LandingEnPhone.html",
+    "earth/RecordEnPhone.html",
+    "earth/StatesEn.html"
+   ],
+   "links": [
+    {
+     "href": "earth/Earth.html",
+     "name": {
+      "en": "The Earth",
+      "km": "ផែនដី"
+     },
+     "say": {
+      "en": "The prototype: every balance in the world as a sea around zero. Every number is made up.",
+      "km": "គំរូសាកល្បង៖ សមតុល្យទាំងអស់ក្នុងលោកជាសមុទ្រជុំវិញសូន្យ។ លេខទាំងអស់គ្រាន់តែប្រឌិត។"
+     }
+    }
+   ]
+  }
+ ]
+}

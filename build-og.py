@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Render the Open Graph link-preview cards to PNG.
 
-    python3 build-og.py     ->  og.png (this demo) + og-site.png (333.eco's own card, copied to its static/assets/og.png)
+    python3 build-og.py     ->  og-site.png (333.eco's own card, copied to its static/assets/og.png)
 
-Both are 1200x630, the size every platform crops from. They are rendered by
+It is 1200x630, the size every platform crops from. It is rendered by
 headless Chrome from the same tokens, fonts and emblem path the site uses, so a
 preview card cannot drift from the pages it advertises — the alternative is a
 hand-made image that silently goes stale.
@@ -104,18 +104,14 @@ SITE_CARD = """<style>
 </style>"""
 
 CARDS = {
-    # The registry leads: 333.eco is the B-Registry's home, so the card names the site, not a body's wordmark.
-    "og.png": '<div class="inner">'
-              '<div class="site">' + emblem("1em") + '333.eco</div>'
-              '<h1 style="font-size:70px;margin-bottom:22px;white-space:nowrap">Pay now. Pay later. Thank after.</h1>'
-              '<p class="wide">Hold an @name or a #tag, and make your page. Drawings, in English and Khmer.</p></div>',
+    # demo.333.eco's own card (og.png) is a picture of its front page now: node kit/shots.mjs --og
     "og-site.png": SITE_CARD + '<div class="inner">'
               '<div class="site">' + hearts() + '333.eco</div>'
               '<h1 class="one">Pay now. Pay later. Thank after.</h1>'
               + rb.ladder() + '</div>',
 }
 
-DISCLOSED = {"og.png": "https://demo.333.eco/", "og-site.png": "https://333.eco/"}
+DISCLOSED = {"og-site.png": "https://333.eco/"}
 
 
 def main():

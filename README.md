@@ -15,10 +15,12 @@ python3 -m http.server 8333 &      # measure.py reads the boards over HTTP
 python3 build-boards.py            # the boards + board.css + canvas.json, from the brand layer
 python3 measure.py                 # each board's real height → heights.json (a Khmer screen is never cut)
 python3 build-boards.py            # again, so canvas.json carries the measured heights
-python3 build-og.py                # the link-preview card (before the index: the index stamps its hash)
-python3 build-index.py && python3 build-wall.py   # the front door and the wall, generated from canvas.json
+node kit/shots.mjs                 # the covers whose drawing changed, both front pages, the wall and the link-preview card
+python3 kit/check.py               # the template is the released one, untouched
 node scripts/check-brand.mjs       # the vendored brand layer still matches brand.lock
 ```
+
+The front page and the wall come from the template every demo site shares: `kit/` is a copy of `brand.333.eco/demo/`, never edited here. This site's own words, colors and groups are in `demo.json`. Earth's drawings are on the same two pages; `earth/wall.html` forwards there.
 
 ⛔ Never hand-edit a generated file (`*.html`, `board.css`, `agreement.css`, `canvas.json`, `heights.json`). Edit `build-boards.py` (or the module).
 ⚠️ Two things a rebuild touches that are not yours to commit: the Forest boards (`F*.html`) follow the sibling `humankind.333.eco` checkout, so restore them (`git diff --name-only | grep -E '^F[0-9]' | xargs git checkout --`) before `measure.py` and before committing, unless the forest is what you are rebuilding; and `build-og.py` also writes `../333.eco/static/assets/og.png`, so run it only when a card's content changed, and restore that file in the sibling repo otherwise.

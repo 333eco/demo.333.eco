@@ -13,6 +13,6 @@ Review site for `earth.333.eco`: static artboards of its public front page and o
 
     python3 build-boards.py && python3 build-icons.py && python3 build-og.py
     python3 -m http.server 8333 &
-    python3 measure.py && python3 build-boards.py && python3 build-index.py && python3 build-wall.py
+    python3 measure.py && python3 build-boards.py && cd .. && node kit/shots.mjs   # the front page and the wall are the parent site's
 
 `Earth.html` is the 3D prototype for earth.333.eco (`earth/`, built with `npm run build` there). Every number in it is made up. It bundles three.js (MIT) and the Natural Earth land outlines (public domain, through world-atlas, ISC). It draws no national borders.
