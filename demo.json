@@ -168,8 +168,8 @@
     "km": "កម្មវិធី B-PoH℠"
    },
    "say": {
-    "en": "A press made in a phone's own secure chip, with the exact words on its screen.",
-    "km": "ការចុចដែលធ្វើក្នុងបន្ទះឈីបសុវត្ថិភាពរបស់ទូរសព្ទ ដោយមានពាក្យពិតប្រាកដនៅលើអេក្រង់។"
+    "en": "A press made in a phone's own secure chip, with the exact words on its screen. The app isn't out yet.",
+    "km": "ការចុចដែលធ្វើក្នុងបន្ទះឈីបសុវត្ថិភាពរបស់ទូរសព្ទ ដោយមានពាក្យពិតប្រាកដនៅលើអេក្រង់។ កម្មវិធីនេះមិនទាន់ចេញទេ។"
    }
   },
   {
@@ -324,5 +324,9 @@
     }
    ]
   }
- ]
+ ],
+ "small": {
+  "en": "These are drawings. They charge nobody, and nothing here is live. Prices are placeholders. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.",
+  "km": "ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ ហើយគ្មានអ្វីនៅទីនេះដំណើរការពិតឡើយ។ តម្លៃទាំងអស់គ្រាន់តែជាគំរូ។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។ ទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។"
+ }
 }
