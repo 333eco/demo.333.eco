@@ -1,5 +1,5 @@
 {
- "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/). Groups follow canvas.json's pages; a page no group names stops the build.",
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/). One group per subdomain, its products as parts; a canvas page no group names stops the build.",
  "host": "demo.333.eco",
  "name": "333.eco",
  "body": "factory333",
@@ -33,46 +33,135 @@
  },
  "groups": [
   {
-   "id": "registry",
-   "pages": [
-    "registry"
-   ],
+   "id": "names",
    "name": {
-    "en": "B-Registry℠",
-    "km": "B-Registry℠"
+    "en": "333.eco",
+    "km": "333.eco"
    },
-   "say": {
-    "en": "Hold an @name or a #tag and make your page.",
-    "km": "កាន់ @name ឬ #tag មួយ ហើយបង្កើតទំព័ររបស់អ្នក។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "registry"
+     ],
+     "name": {
+      "en": "B-Registry℠",
+      "km": "B-Registry℠"
+     },
+     "say": {
+      "en": "Hold an @name or a #tag and make your page.",
+      "km": "កាន់ @name ឬ #tag មួយ ហើយបង្កើតទំព័ររបស់អ្នក។"
+     }
+    },
+    {
+     "pages": [
+      "minors"
+     ],
+     "name": {
+      "en": "@names a parent pays for",
+      "km": "@name ដែលឪពុកម្តាយបង់ប្រាក់ឱ្យ"
+     },
+     "say": {
+      "en": "For people under 18: the teen's, the parent's and the guardian's Settings.",
+      "km": "សម្រាប់អ្នកអាយុក្រោម 18 ឆ្នាំ៖ ការកំណត់របស់ក្មេងជំទង់ ឪពុកម្តាយ និងអាណាព្យាបាល។"
+     }
+    }
+   ]
   },
   {
    "id": "login",
-   "pages": [
-    "login"
-   ],
    "name": {
-    "en": "Log in with HeartBank®",
-    "km": "ចូលដោយ HeartBank®"
+    "en": "login.333.eco",
+    "km": "login.333.eco"
    },
-   "say": {
-    "en": "Proves who you are.",
-    "km": "បញ្ជាក់ថាអ្នកជានរណា។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "login"
+     ],
+     "name": {
+      "en": "Log in with HeartBank®",
+      "km": "ចូលដោយ HeartBank®"
+     },
+     "say": {
+      "en": "Proves who you are.",
+      "km": "បញ្ជាក់ថាអ្នកជានរណា។"
+     }
+    },
+    {
+     "pages": [
+      "kinship"
+     ],
+     "name": {
+      "en": "Family",
+      "km": "គ្រួសារ"
+     },
+     "say": {
+      "en": "Two people link as parent and child with their own passkeys, and a relative confirms it.",
+      "km": "មនុស្សពីរនាក់ភ្ជាប់គ្នាជាឪពុកម្តាយ និងកូន ដោយប្រើ passkey ផ្ទាល់ខ្លួន ហើយសាច់ញាតិម្នាក់បញ្ជាក់។"
+     }
+    }
+   ]
   },
   {
    "id": "sign",
-   "pages": [
-    "sign"
-   ],
    "name": {
-    "en": "Sign with HeartBank®",
-    "km": "ចុះហត្ថលេខាដោយ HeartBank®"
+    "en": "sign.333.eco",
+    "km": "sign.333.eco"
    },
-   "say": {
-    "en": "Puts your name to one file.",
-    "km": "ដាក់ឈ្មោះរបស់អ្នកលើឯកសារមួយ។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "sign"
+     ],
+     "name": {
+      "en": "Sign with HeartBank®",
+      "km": "ចុះហត្ថលេខាដោយ HeartBank®"
+     },
+     "say": {
+      "en": "Puts your name to one file.",
+      "km": "ដាក់ឈ្មោះរបស់អ្នកលើឯកសារមួយ។"
+     }
+    },
+    {
+     "pages": [
+      "bmail"
+     ],
+     "name": {
+      "en": "B-Mail thanks",
+      "km": "ការអរគុណតាម B-Mail"
+     },
+     "say": {
+      "en": "Sign a mail, check one, and thank the person who signed it.",
+      "km": "ចុះហត្ថលេខាលើសំបុត្រ ពិនិត្យសំបុត្រ ហើយអរគុណអ្នកដែលបានចុះហត្ថលេខា។"
+     }
+    },
+    {
+     "pages": [
+      "vault"
+     ],
+     "name": {
+      "en": "B-Vault",
+      "km": "B-Vault"
+     },
+     "say": {
+      "en": "Files locked with your passkey.",
+      "km": "ឯកសារដែលចាក់សោដោយ passkey របស់អ្នក។"
+     }
+    },
+    {
+     "pages": [
+      "bskill"
+     ],
+     "name": {
+      "en": "B-Studio's presses",
+      "km": "ការចុចរបស់ B-Studio"
+     },
+     "say": {
+      "en": "Sign a B-Skill version, or your own version of someone's.",
+      "km": "ចុះហត្ថលេខាលើកំណែ B-Skill ឬកំណែរបស់អ្នកពី B-Skill របស់អ្នកដទៃ។"
+     }
+    }
+   ]
   },
   {
    "id": "origin",
@@ -118,31 +207,47 @@
   },
   {
    "id": "agreement",
-   "pages": [
-    "agreement"
-   ],
    "name": {
-    "en": "B-Agreement℠",
-    "km": "B-Agreement℠"
+    "en": "agreement.333.eco",
+    "km": "agreement.333.eco"
    },
-   "say": {
-    "en": "Two people or businesses agree to one text, each with their own passkey.",
-    "km": "មនុស្ស ឬអាជីវកម្មពីរ យល់ព្រមលើអត្ថបទតែមួយ ដោយម្នាក់ៗប្រើ passkey ផ្ទាល់ខ្លួន។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "agreement"
+     ],
+     "name": {
+      "en": "B-Agreement℠",
+      "km": "B-Agreement℠"
+     },
+     "say": {
+      "en": "Two people or businesses agree to one text, each with their own passkey.",
+      "km": "មនុស្ស ឬអាជីវកម្មពីរ យល់ព្រមលើអត្ថបទតែមួយ ដោយម្នាក់ៗប្រើ passkey ផ្ទាល់ខ្លួន។"
+     }
+    }
+   ]
   },
   {
-   "id": "blink",
-   "pages": [
-    "blink"
-   ],
+   "id": "b",
    "name": {
-    "en": "B-Link",
-    "km": "B-Link"
+    "en": "b.333.eco",
+    "km": "b.333.eco"
    },
-   "say": {
-    "en": "What a B-Link is, its preview card, and the page about each link.",
-    "km": "អ្វីជា B-Link កាតមើលជាមុន និងទំព័រអំពីតំណនីមួយៗ។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "blink"
+     ],
+     "name": {
+      "en": "B-Link",
+      "km": "B-Link"
+     },
+     "say": {
+      "en": "What a B-Link is, its preview card, and the page about each link.",
+      "km": "អ្វីជា B-Link កាតមើលជាមុន និងទំព័រអំពីតំណនីមួយៗ។"
+     }
+    }
+   ]
   },
   {
    "id": "legal",
@@ -160,104 +265,50 @@
   },
   {
    "id": "poh",
-   "pages": [
-    "poh"
-   ],
    "name": {
-    "en": "The B-PoH℠ app",
-    "km": "កម្មវិធី B-PoH℠"
+    "en": "poh.333.eco",
+    "km": "poh.333.eco"
    },
-   "say": {
-    "en": "A press made in a phone's own secure chip, with the exact words on its screen. The app isn't out yet.",
-    "km": "ការចុចដែលធ្វើក្នុងបន្ទះឈីបសុវត្ថិភាពរបស់ទូរសព្ទ ដោយមានពាក្យពិតប្រាកដនៅលើអេក្រង់។ កម្មវិធីនេះមិនទាន់ចេញទេ។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "poh"
+     ],
+     "name": {
+      "en": "The B-PoH℠ app",
+      "km": "កម្មវិធី B-PoH℠"
+     },
+     "say": {
+      "en": "A press made in a phone's own secure chip, with the exact words on its screen. The app isn't out yet.",
+      "km": "ការចុចដែលធ្វើក្នុងបន្ទះឈីបសុវត្ថិភាពរបស់ទូរសព្ទ ដោយមានពាក្យពិតប្រាកដនៅលើអេក្រង់។ កម្មវិធីនេះមិនទាន់ចេញទេ។"
+     }
+    }
+   ]
   },
   {
-   "id": "bmail",
-   "pages": [
-    "bmail"
-   ],
+   "id": "humankind",
    "name": {
-    "en": "B-Mail thanks",
-    "km": "ការអរគុណតាម B-Mail"
+    "en": "humankind.333.eco",
+    "km": "humankind.333.eco"
    },
-   "say": {
-    "en": "Sign a mail, check one, and thank the person who signed it.",
-    "km": "ចុះហត្ថលេខាលើសំបុត្រ ពិនិត្យសំបុត្រ ហើយអរគុណអ្នកដែលបានចុះហត្ថលេខា។"
-   }
+   "parts": [
+    {
+     "pages": [
+      "forest"
+     ],
+     "name": {
+      "en": "Forest of Humankind",
+      "km": "ព្រៃឈើនៃមនុស្សជាតិ"
+     },
+     "say": {
+      "en": "An ordinary day, dawn, and night, when Tonsay™ holds the moon.",
+      "km": "ថ្ងៃធម្មតា ពេលព្រឹកព្រលឹម និងពេលយប់ ពេលដែល Tonsay™ កាន់ព្រះចន្ទ។"
+     }
+    }
+   ]
   },
   {
-   "id": "minors",
-   "pages": [
-    "minors"
-   ],
-   "name": {
-    "en": "@names a parent pays for",
-    "km": "@name ដែលឪពុកម្តាយបង់ប្រាក់ឱ្យ"
-   },
-   "say": {
-    "en": "For people under 18: the teen's, the parent's and the guardian's Settings.",
-    "km": "សម្រាប់អ្នកអាយុក្រោម 18 ឆ្នាំ៖ ការកំណត់របស់ក្មេងជំទង់ ឪពុកម្តាយ និងអាណាព្យាបាល។"
-   }
-  },
-  {
-   "id": "kinship",
-   "pages": [
-    "kinship"
-   ],
-   "name": {
-    "en": "Family",
-    "km": "គ្រួសារ"
-   },
-   "say": {
-    "en": "Two people link as parent and child with their own passkeys, and a relative confirms it.",
-    "km": "មនុស្សពីរនាក់ភ្ជាប់គ្នាជាឪពុកម្តាយ និងកូន ដោយប្រើ passkey ផ្ទាល់ខ្លួន ហើយសាច់ញាតិម្នាក់បញ្ជាក់។"
-   }
-  },
-  {
-   "id": "forest",
-   "pages": [
-    "forest"
-   ],
-   "name": {
-    "en": "Forest of Humankind",
-    "km": "ព្រៃឈើនៃមនុស្សជាតិ"
-   },
-   "say": {
-    "en": "An ordinary day, dawn, and night, when Tonsay™ holds the moon.",
-    "km": "ថ្ងៃធម្មតា ពេលព្រឹកព្រលឹម និងពេលយប់ ពេលដែល Tonsay™ កាន់ព្រះចន្ទ។"
-   }
-  },
-  {
-   "id": "bskill",
-   "pages": [
-    "bskill"
-   ],
-   "name": {
-    "en": "B-Studio's presses",
-    "km": "ការចុចរបស់ B-Studio"
-   },
-   "say": {
-    "en": "Sign a B-Skill version, or your own version of someone's.",
-    "km": "ចុះហត្ថលេខាលើកំណែ B-Skill ឬកំណែរបស់អ្នកពី B-Skill របស់អ្នកដទៃ។"
-   }
-  },
-  {
-   "id": "vault",
-   "pages": [
-    "vault"
-   ],
-   "name": {
-    "en": "B-Vault",
-    "km": "B-Vault"
-   },
-   "say": {
-    "en": "Files locked with your passkey.",
-    "km": "ឯកសារដែលចាក់សោដោយ passkey របស់អ្នក។"
-   }
-  },
-  {
-   "id": "library",
+   "id": "corpus",
    "pages": [
     "library",
     "library-reader"
@@ -328,5 +379,9 @@
  "small": {
   "en": "These are drawings. They charge nobody, and nothing here is live. Prices are placeholders. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.",
   "km": "ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ ហើយគ្មានអ្វីនៅទីនេះដំណើរការពិតឡើយ។ តម្លៃទាំងអស់គ្រាន់តែជាគំរូ។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។ ទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។"
+ },
+ "media": {
+  "register": "M-0086",
+  "credit": "333.eco"
  }
 }
